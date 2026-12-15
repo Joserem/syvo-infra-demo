@@ -1,5 +1,5 @@
 /**
- * GB Locações — Allocations & Project Completion API Service
+ * SYVO Infra — Allocations & Project Completion API Service
  * 
  * Camada de integração com a API REST real de Alocações Operacionais,
  * Desmobilizações, Transferências, Designações de Operadores e Encerramento de Obras (Go + PostgreSQL).

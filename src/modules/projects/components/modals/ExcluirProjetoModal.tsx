@@ -91,7 +91,7 @@ export const ExcluirProjetoModal: React.FC<ExcluirProjetoModalProps> = ({
 
         <div className="p-4 rounded-xl bg-neutral-50 border border-neutral-200/80 space-y-2.5">
           <p className="text-neutral-600 leading-relaxed font-medium">
-            Tem certeza que deseja remover a obra abaixo do sistema GB Locações?
+            Tem certeza que deseja remover a obra abaixo do sistema SYVO Infra?
           </p>
           <div className="pt-2 border-t border-neutral-200/60 font-medium space-y-1.5">
             <div className="flex items-center gap-2">

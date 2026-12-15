@@ -51,7 +51,7 @@ export const AnexarDocumentoColaboradorModal: React.FC<AnexarDocumentoColaborado
   // Accordion state for optional additional fields
   const [isAdditionalOpen, setIsAdditionalOpen] = useState(false);
   const [expiryDate, setExpiryDate] = useState('');
-  const [responsible, setResponsible] = useState('RH & Departamento Pessoal GB');
+  const [responsible, setResponsible] = useState('RH & Departamento Pessoal SYVO');
   const [notes, setNotes] = useState('');
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
 
@@ -181,7 +181,7 @@ export const AnexarDocumentoColaboradorModal: React.FC<AnexarDocumentoColaborado
         uploadDate: todayStr,
         expiryDate: expiryDate ? expiryDate : undefined,
         status,
-        responsible: responsible.trim() || 'RH & Departamento Pessoal GB',
+        responsible: responsible.trim() || 'RH & Departamento Pessoal SYVO',
         notes: notes.trim() ? notes.trim() : undefined,
         url: fileDataUrl || undefined,
         file: selectedFile,
@@ -215,7 +215,7 @@ export const AnexarDocumentoColaboradorModal: React.FC<AnexarDocumentoColaborado
         {/* Header */}
         <div className="flex items-center justify-between px-6 py-4 border-b border-neutral-100 bg-neutral-50/50">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-orange-500/10 border border-orange-200 flex items-center justify-center text-orange-600">
+            <div className="w-10 h-10 rounded-xl bg-[#000819]/10 border border-[#d5dde2] flex items-center justify-center text-[#354b60]">
               <FolderCheck className="w-5 h-5" />
             </div>
             <div>
@@ -251,7 +251,7 @@ export const AnexarDocumentoColaboradorModal: React.FC<AnexarDocumentoColaborado
             <select
               value={subCategory}
               onChange={(e) => setSubCategory(e.target.value as CollaboratorDocSubcategory)}
-              className="w-full px-3.5 py-2.5 border border-neutral-300 rounded-xl text-xs font-medium text-neutral-900 bg-white focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-600 transition-all cursor-pointer"
+              className="w-full px-3.5 py-2.5 border border-neutral-300 rounded-xl text-xs font-medium text-neutral-900 bg-white focus:outline-none focus:ring-2 focus:ring-[#354b60]/20 focus:border-[#354b60] transition-all cursor-pointer"
             >
               {CATEGORIAS_COLABORADOR.map((cat) => (
                 <option key={cat.id} value={cat.id}>
@@ -272,7 +272,7 @@ export const AnexarDocumentoColaboradorModal: React.FC<AnexarDocumentoColaborado
               placeholder="Ex: CNH Categoria D, Comprovante de Residência"
               value={title} 
               onChange={e => setTitle(e.target.value)}
-              className="w-full px-3.5 py-2.5 border border-neutral-300 rounded-xl text-xs font-medium text-neutral-900 focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-600 transition-all placeholder:text-neutral-400"
+              className="w-full px-3.5 py-2.5 border border-neutral-300 rounded-xl text-xs font-medium text-neutral-900 focus:outline-none focus:ring-2 focus:ring-[#354b60]/20 focus:border-[#354b60] transition-all placeholder:text-neutral-400"
             />
           </div>
 
@@ -296,15 +296,15 @@ export const AnexarDocumentoColaboradorModal: React.FC<AnexarDocumentoColaborado
               onClick={() => fileInputRef.current?.click()}
               className={`border-2 border-dashed rounded-xl p-4 text-center transition-all cursor-pointer ${
                 isDragging 
-                  ? 'border-orange-500 bg-orange-50/50' 
+                  ? 'border-[#000819] bg-[#f0f5f7]' 
                   : selectedFile
                     ? 'border-emerald-300 bg-emerald-50/20'
-                    : 'border-neutral-300 hover:border-orange-400 hover:bg-neutral-50/80 bg-neutral-50/30'
+                    : 'border-neutral-300 hover:border-[#354b60] hover:bg-neutral-50/80 bg-neutral-50/30'
               }`}
             >
               {!selectedFile ? (
                 <div className="flex flex-col items-center justify-center gap-1.5 py-1">
-                  <div className="w-9 h-9 rounded-xl bg-orange-100 text-orange-600 flex items-center justify-center">
+                  <div className="w-9 h-9 rounded-xl bg-[#f0f5f7] text-[#354b60] flex items-center justify-center">
                     <Upload className="w-4 h-4" />
                   </div>
                   <p className="text-xs font-semibold text-neutral-800">
@@ -317,7 +317,7 @@ export const AnexarDocumentoColaboradorModal: React.FC<AnexarDocumentoColaborado
               ) : (
                 <div className="flex items-center justify-between bg-white p-3 rounded-lg border border-neutral-200">
                   <div className="flex items-center gap-2.5 min-w-0">
-                    <div className="w-8 h-8 rounded-lg bg-orange-50 text-orange-600 flex items-center justify-center shrink-0">
+                    <div className="w-8 h-8 rounded-lg bg-[#f0f5f7] text-[#354b60] flex items-center justify-center shrink-0">
                       {selectedFileType === 'PDF' ? (
                         <FileText className="w-4 h-4" />
                       ) : (
@@ -381,7 +381,7 @@ export const AnexarDocumentoColaboradorModal: React.FC<AnexarDocumentoColaborado
                         type="date" 
                         value={expiryDate} 
                         onChange={e => setExpiryDate(e.target.value)}
-                        className="w-full pl-9 pr-3 py-2 border border-neutral-300 rounded-xl text-xs font-medium text-neutral-800 focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-600 transition-all bg-white"
+                        className="w-full pl-9 pr-3 py-2 border border-neutral-300 rounded-xl text-xs font-medium text-neutral-800 focus:outline-none focus:ring-2 focus:ring-[#354b60]/20 focus:border-[#354b60] transition-all bg-white"
                       />
                     </div>
                   </div>
@@ -393,10 +393,10 @@ export const AnexarDocumentoColaboradorModal: React.FC<AnexarDocumentoColaborado
                     </label>
                     <input 
                       type="text" 
-                      placeholder="Ex: RH & Departamento Pessoal GB"
+                      placeholder="Ex: RH & Departamento Pessoal SYVO"
                       value={responsible} 
                       onChange={e => setResponsible(e.target.value)}
-                      className="w-full px-3 py-2 border border-neutral-300 rounded-xl text-xs font-medium text-neutral-800 focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-600 transition-all bg-white"
+                      className="w-full px-3 py-2 border border-neutral-300 rounded-xl text-xs font-medium text-neutral-800 focus:outline-none focus:ring-2 focus:ring-[#354b60]/20 focus:border-[#354b60] transition-all bg-white"
                     />
                   </div>
 
@@ -410,7 +410,7 @@ export const AnexarDocumentoColaboradorModal: React.FC<AnexarDocumentoColaborado
                       placeholder="Observações ou anotações internas complementares."
                       value={notes} 
                       onChange={e => setNotes(e.target.value)}
-                      className="w-full px-3 py-2 border border-neutral-300 rounded-xl text-xs font-medium text-neutral-800 focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-600 transition-all bg-white resize-none placeholder:text-neutral-400"
+                      className="w-full px-3 py-2 border border-neutral-300 rounded-xl text-xs font-medium text-neutral-800 focus:outline-none focus:ring-2 focus:ring-[#354b60]/20 focus:border-[#354b60] transition-all bg-white resize-none placeholder:text-neutral-400"
                     />
                   </div>
                 </motion.div>
@@ -433,7 +433,7 @@ export const AnexarDocumentoColaboradorModal: React.FC<AnexarDocumentoColaborado
             type="button"
             onClick={handleSubmit}
             disabled={isSubmitting}
-            className="px-5 py-2 text-xs font-semibold text-white bg-orange-600 hover:bg-orange-700 rounded-xl transition-all shadow-xs active:scale-95 cursor-pointer flex items-center gap-1.5 disabled:opacity-50 disabled:pointer-events-none"
+            className="px-5 py-2 text-xs font-semibold text-white bg-[#000819] hover:bg-[#354b60] rounded-xl transition-all shadow-xs active:scale-95 cursor-pointer flex items-center gap-1.5 disabled:opacity-50 disabled:pointer-events-none"
           >
             {isSubmitting ? (
               <>

@@ -80,7 +80,7 @@ export const EditarUsuarioModal: React.FC<EditarUsuarioModalProps> = ({
       const result = await updateSystemUser(user.id, {
         name: cleanName,
         email: cleanEmail,
-        department: department.trim() || 'Operações GB',
+        department: department.trim() || 'Operações SYVO',
         role,
         status
       });
@@ -161,7 +161,7 @@ export const EditarUsuarioModal: React.FC<EditarUsuarioModalProps> = ({
                   placeholder="Nome do usuário"
                   value={name}
                   onChange={(e) => setName(e.target.value)}
-                  className="w-full pl-9 pr-3 py-2.5 rounded-xl border border-neutral-200 text-xs text-neutral-900 font-medium focus:border-[#FF5100] focus:ring-2 focus:ring-[#FF5100]/20 outline-none transition-all"
+                  className="w-full pl-9 pr-3 py-2.5 rounded-xl border border-neutral-200 text-xs text-neutral-900 font-medium focus:border-[#000819] focus:ring-2 focus:ring-[#354b60]/20 outline-none transition-all"
                 />
               </div>
             </div>
@@ -175,10 +175,10 @@ export const EditarUsuarioModal: React.FC<EditarUsuarioModalProps> = ({
                 <input
                   type="email"
                   required
-                  placeholder="email@gblocacoes.com.br"
+                  placeholder="email@syvoinfra.example.com"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  className="w-full pl-9 pr-3 py-2.5 rounded-xl border border-neutral-200 text-xs text-neutral-900 font-medium focus:border-[#FF5100] focus:ring-2 focus:ring-[#FF5100]/20 outline-none transition-all"
+                  className="w-full pl-9 pr-3 py-2.5 rounded-xl border border-neutral-200 text-xs text-neutral-900 font-medium focus:border-[#000819] focus:ring-2 focus:ring-[#354b60]/20 outline-none transition-all"
                 />
               </div>
             </div>
@@ -197,7 +197,7 @@ export const EditarUsuarioModal: React.FC<EditarUsuarioModalProps> = ({
                   placeholder="Ex: Almoxarifado / Frota"
                   value={department}
                   onChange={(e) => setDepartment(e.target.value)}
-                  className="w-full pl-9 pr-3 py-2.5 rounded-xl border border-neutral-200 text-xs text-neutral-900 font-medium focus:border-[#FF5100] focus:ring-2 focus:ring-[#FF5100]/20 outline-none transition-all"
+                  className="w-full pl-9 pr-3 py-2.5 rounded-xl border border-neutral-200 text-xs text-neutral-900 font-medium focus:border-[#000819] focus:ring-2 focus:ring-[#354b60]/20 outline-none transition-all"
                 />
               </div>
             </div>
@@ -210,7 +210,7 @@ export const EditarUsuarioModal: React.FC<EditarUsuarioModalProps> = ({
                 value={status}
                 disabled={isCurrentUser}
                 onChange={(e) => setStatus(e.target.value as UserStatus)}
-                className={`w-full px-3 py-2.5 rounded-xl border border-neutral-200 text-xs text-neutral-900 font-semibold focus:border-[#FF5100] focus:ring-2 focus:ring-[#FF5100]/20 outline-none transition-all cursor-pointer bg-white ${
+                className={`w-full px-3 py-2.5 rounded-xl border border-neutral-200 text-xs text-neutral-900 font-semibold focus:border-[#000819] focus:ring-2 focus:ring-[#354b60]/20 outline-none transition-all cursor-pointer bg-white ${
                   isCurrentUser ? 'opacity-60 cursor-not-allowed bg-neutral-50' : ''
                 }`}
               >
@@ -306,7 +306,7 @@ export const EditarUsuarioModal: React.FC<EditarUsuarioModalProps> = ({
             <button
               type="submit"
               disabled={isSubmitting}
-              className="px-5 py-2.5 rounded-xl bg-[#FF5100] hover:bg-[#E84900] active:scale-95 text-white text-xs font-bold shadow-xs transition-all flex items-center gap-2 cursor-pointer disabled:opacity-50"
+              className="px-5 py-2.5 rounded-xl bg-[#000819] hover:bg-[#354b60] active:scale-95 text-white text-xs font-bold shadow-xs transition-all flex items-center gap-2 cursor-pointer disabled:opacity-50"
             >
               <Save className="w-4 h-4" />
               <span>{isSubmitting ? 'Salvando...' : 'Salvar Alterações'}</span>

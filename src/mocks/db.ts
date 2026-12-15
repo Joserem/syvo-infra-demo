@@ -47,7 +47,7 @@ export interface DemoDb {
 export const DEMO_SESSION_USER: SystemUser = {
   id: 'usr-demo-001',
   name: 'Usuário Demo',
-  email: 'demo@locadora.example.com',
+  email: 'demo@syvoinfra.example.com',
   username: 'demo',
   role: 'administrador',
   status: 'ativo',
@@ -88,7 +88,7 @@ function createSeededDb(): DemoDb {
     {
       id: 'usr-demo-002',
       name: 'Mariana Costa',
-      email: 'mariana.costa@locadora.example.com',
+      email: 'mariana.costa@syvoinfra.example.com',
       username: 'mariana.costa',
       role: 'gestor',
       status: 'ativo',
@@ -100,7 +100,7 @@ function createSeededDb(): DemoDb {
     {
       id: 'usr-demo-003',
       name: 'Rafael Almeida',
-      email: 'rafael.almeida@locadora.example.com',
+      email: 'rafael.almeida@syvoinfra.example.com',
       username: 'rafael.almeida',
       role: 'operacional',
       status: 'ativo',
@@ -112,7 +112,7 @@ function createSeededDb(): DemoDb {
     {
       id: 'usr-demo-004',
       name: 'Camila Ferreira',
-      email: 'camila.ferreira@locadora.example.com',
+      email: 'camila.ferreira@syvoinfra.example.com',
       username: 'camila.ferreira',
       role: 'gestor',
       status: 'inativo',
@@ -495,7 +495,7 @@ function createSeededDb(): DemoDb {
   const teamMembers: TeamMemberDTO[] = teamSpecs.map((spec, idx) => {
     const id = `tm-${String(idx + 1).padStart(3, '0')}`;
     const name = faker.person.fullName();
-    const email = faker.internet.email({ firstName: name.split(' ')[0], lastName: name.split(' ').slice(-1)[0], provider: 'equipe.example.com' }).toLowerCase();
+    const email = faker.internet.email({ firstName: name.split(' ')[0], lastName: name.split(' ').slice(-1)[0], provider: 'syvoinfra.example.com' }).toLowerCase();
     const cpf = formatCpf(faker.string.numeric(11));
     return {
       id,

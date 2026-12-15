@@ -90,7 +90,7 @@ export const NovaRecorrenciaModal: React.FC<NovaRecorrenciaModalProps> = ({
       {/* Header */}
       <div className="flex items-center justify-between px-6 py-4 border-b border-neutral-200">
         <div className="flex items-center gap-2.5">
-          <div className={`p-2 rounded-lg ${isRec ? 'bg-emerald-50 text-emerald-600' : 'bg-orange-50 text-orange-600'}`}>
+          <div className={`p-2 rounded-lg ${isRec ? 'bg-emerald-50 text-emerald-600' : 'bg-[#f0f5f7] text-[#354b60]'}`}>
             <Repeat className="w-5 h-5" />
           </div>
           <div>
@@ -329,7 +329,7 @@ export const NovaRecorrenciaModal: React.FC<NovaRecorrenciaModalProps> = ({
                   name="recStatus" 
                   checked={form.status === 'ativa'} 
                   onChange={() => setForm({ ...form, status: 'ativa' })}
-                  className="text-orange-600"
+                  className="text-[#354b60]"
                 />
                 <span className="text-xs font-semibold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">
                   Ativa (Gera lançamentos automáticos)
@@ -342,7 +342,7 @@ export const NovaRecorrenciaModal: React.FC<NovaRecorrenciaModalProps> = ({
                   name="recStatus" 
                   checked={form.status === 'inativa'} 
                   onChange={() => setForm({ ...form, status: 'inativa' })}
-                  className="text-orange-600"
+                  className="text-[#354b60]"
                 />
                 <span className="text-xs font-semibold text-neutral-600 bg-neutral-100 px-2 py-0.5 rounded border border-neutral-200">
                   Inativa (Pausada temporariamente)
@@ -387,7 +387,7 @@ export const NovaRecorrenciaModal: React.FC<NovaRecorrenciaModalProps> = ({
         <button
           type="submit"
           disabled={isSubmitting}
-          className={`px-5 py-2 text-xs font-semibold text-white bg-orange-600 hover:bg-orange-700 active:scale-95 rounded-lg transition-all shadow-xs flex items-center gap-1.5 cursor-pointer ${
+          className={`px-5 py-2 text-xs font-semibold text-white bg-[#000819] hover:bg-[#354b60] active:scale-95 rounded-lg transition-all shadow-xs flex items-center gap-1.5 cursor-pointer ${
             isSubmitting ? 'opacity-70 cursor-not-allowed' : ''
           }`}
         >

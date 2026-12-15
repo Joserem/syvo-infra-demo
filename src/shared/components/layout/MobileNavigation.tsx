@@ -73,14 +73,14 @@ export const MobileNavigation: React.FC = () => {
             onClick={() => navigateTo('overview')}
             className={`flex flex-col items-center justify-center py-1 px-2 min-w-[56px] rounded-xl transition-all active:scale-95 ${
               activeTab === 'overview'
-                ? 'text-orange-600 font-bold'
+                ? 'text-[#354b60] font-bold'
                 : 'text-neutral-500 hover:text-neutral-800'
             }`}
           >
             <div className="relative">
               <LayoutDashboard className={`w-5 h-5 transition-transform ${activeTab === 'overview' ? 'scale-110' : ''}`} />
               {activeTab === 'overview' && (
-                <span className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-1.5 h-1.5 bg-orange-600 rounded-full" />
+                <span className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-1.5 h-1.5 bg-[#000819] rounded-full" />
               )}
             </div>
             <span className="text-[10px] tracking-tight mt-1 leading-tight font-medium">Início</span>
@@ -91,14 +91,14 @@ export const MobileNavigation: React.FC = () => {
             onClick={() => navigateTo('finance')}
             className={`flex flex-col items-center justify-center py-1 px-2 min-w-[56px] rounded-xl transition-all active:scale-95 ${
               activeTab === 'finance'
-                ? 'text-orange-600 font-bold'
+                ? 'text-[#354b60] font-bold'
                 : 'text-neutral-500 hover:text-neutral-800'
             }`}
           >
             <div className="relative">
               <Wallet className={`w-5 h-5 transition-transform ${activeTab === 'finance' ? 'scale-110' : ''}`} />
               {activeTab === 'finance' && (
-                <span className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-1.5 h-1.5 bg-orange-600 rounded-full" />
+                <span className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-1.5 h-1.5 bg-[#000819] rounded-full" />
               )}
             </div>
             <span className="text-[10px] tracking-tight mt-1 leading-tight font-medium">Financeiro</span>
@@ -110,7 +110,7 @@ export const MobileNavigation: React.FC = () => {
             className="flex flex-col items-center justify-center -mt-5 transition-transform active:scale-90"
             aria-label="Ações Rápidas"
           >
-            <div className="w-12 h-12 rounded-full bg-orange-600 text-white flex items-center justify-center shadow-lg shadow-orange-600/30 border-2 border-white">
+            <div className="w-12 h-12 rounded-full bg-[#000819] text-white flex items-center justify-center shadow-lg shadow-[#000819]/25 border-2 border-white">
               <Plus className="w-6 h-6 stroke-[2.5]" />
             </div>
             <span className="text-[9px] text-neutral-600 font-semibold mt-0.5">Novo</span>
@@ -121,19 +121,19 @@ export const MobileNavigation: React.FC = () => {
             onClick={() => navigateTo('projects')}
             className={`flex flex-col items-center justify-center py-1 px-2 min-w-[56px] rounded-xl transition-all active:scale-95 ${
               activeTab === 'projects'
-                ? 'text-orange-600 font-bold'
+                ? 'text-[#354b60] font-bold'
                 : 'text-neutral-500 hover:text-neutral-800'
             }`}
           >
             <div className="relative">
               <Building2 className={`w-5 h-5 transition-transform ${activeTab === 'projects' ? 'scale-110' : ''}`} />
               {activeProjectsCount > 0 && (
-                <span className="absolute -top-1 -right-1.5 min-w-[14px] h-[14px] bg-orange-600 text-white rounded-full text-[9px] font-bold flex items-center justify-center px-0.5">
+                <span className="absolute -top-1 -right-1.5 min-w-[14px] h-[14px] bg-[#000819] text-white rounded-full text-[9px] font-bold flex items-center justify-center px-0.5">
                   {activeProjectsCount}
                 </span>
               )}
               {activeTab === 'projects' && (
-                <span className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-1.5 h-1.5 bg-orange-600 rounded-full" />
+                <span className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-1.5 h-1.5 bg-[#000819] rounded-full" />
               )}
             </div>
             <span className="text-[10px] tracking-tight mt-1 leading-tight font-medium">Obras</span>
@@ -144,14 +144,14 @@ export const MobileNavigation: React.FC = () => {
             onClick={() => setIsMoreMenuOpen(true)}
             className={`flex flex-col items-center justify-center py-1 px-2 min-w-[56px] rounded-xl transition-all active:scale-95 ${
               isMoreMenuOpen || ['machines', 'maintenance', 'team', 'documents', 'reports', 'settings', 'users'].includes(activeTab)
-                ? 'text-orange-600 font-bold'
+                ? 'text-[#354b60] font-bold'
                 : 'text-neutral-500 hover:text-neutral-800'
             }`}
           >
             <div className="relative">
               <Menu className="w-5 h-5" />
               {['machines', 'maintenance', 'team', 'documents', 'reports', 'settings', 'users'].includes(activeTab) && (
-                <span className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-1.5 h-1.5 bg-orange-600 rounded-full" />
+                <span className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-1.5 h-1.5 bg-[#000819] rounded-full" />
               )}
             </div>
             <span className="text-[10px] tracking-tight mt-1 leading-tight font-medium">Mais</span>
@@ -231,14 +231,14 @@ export const MobileNavigation: React.FC = () => {
 
               <button
                 onClick={() => handleActionClick('nova_manutencao')}
-                className="p-3.5 rounded-xl bg-orange-50/80 border border-orange-200 text-left flex items-start gap-3 active:scale-95 transition-all"
+                className="p-3.5 rounded-xl bg-[#f0f5f7] border border-[#d5dde2] text-left flex items-start gap-3 active:scale-95 transition-all"
               >
-                <div className="w-8 h-8 rounded-lg bg-orange-600 text-white flex items-center justify-center shrink-0 shadow-xs">
+                <div className="w-8 h-8 rounded-lg bg-[#000819] text-white flex items-center justify-center shrink-0 shadow-xs">
                   <Wrench className="w-4 h-4" />
                 </div>
                 <div>
-                  <p className="text-xs font-bold text-orange-950 leading-tight">Manutenção</p>
-                  <p className="text-[10px] text-orange-700 mt-0.5">Preventiva ou reparo</p>
+                  <p className="text-xs font-bold text-[#000819] leading-tight">Manutenção</p>
+                  <p className="text-[10px] text-[#354b60] mt-0.5">Preventiva ou reparo</p>
                 </div>
               </button>
 
@@ -288,14 +288,14 @@ export const MobileNavigation: React.FC = () => {
             <div className="flex items-center justify-between pb-3 border-b border-neutral-100">
               <div className="flex items-center gap-3">
                 <div className="w-11 h-11 rounded-full bg-neutral-900 text-white flex items-center justify-center font-bold text-sm shadow-md">
-                  {currentUser?.initials || 'GB'}
+                  {currentUser?.initials || 'SY'}
                 </div>
                 <div>
                   <h4 className="text-sm font-bold text-neutral-900 leading-tight">
                     {currentUser?.name || 'Gabriel Barbosa'}
                   </h4>
                   <p className="text-xs text-neutral-500 capitalize leading-tight mt-0.5">
-                    {currentUser?.role || 'Administrador'} • GB Locações
+                    {currentUser?.role || 'Administrador'} • SYVO Infra
                   </p>
                 </div>
               </div>
@@ -318,13 +318,13 @@ export const MobileNavigation: React.FC = () => {
                 onClick={() => navigateTo('machines')}
                 className={`w-full flex items-center justify-between p-3 rounded-xl text-left transition-all active:scale-[0.98] ${
                   activeTab === 'machines'
-                    ? 'bg-orange-50 text-orange-700 font-bold border border-orange-200'
+                    ? 'bg-[#f0f5f7] text-[#354b60] font-bold border border-[#d5dde2]'
                     : 'hover:bg-neutral-50 text-neutral-800'
                 }`}
               >
                 <div className="flex items-center gap-3">
                   <div className={`w-8 h-8 rounded-lg flex items-center justify-center ${
-                    activeTab === 'machines' ? 'bg-orange-600 text-white' : 'bg-neutral-100 text-neutral-600'
+                    activeTab === 'machines' ? 'bg-[#000819] text-white' : 'bg-neutral-100 text-neutral-600'
                   }`}>
                     <Truck className="w-4 h-4" />
                   </div>
@@ -342,13 +342,13 @@ export const MobileNavigation: React.FC = () => {
                 onClick={() => navigateTo('maintenance')}
                 className={`w-full flex items-center justify-between p-3 rounded-xl text-left transition-all active:scale-[0.98] ${
                   activeTab === 'maintenance'
-                    ? 'bg-orange-50 text-orange-700 font-bold border border-orange-200'
+                    ? 'bg-[#f0f5f7] text-[#354b60] font-bold border border-[#d5dde2]'
                     : 'hover:bg-neutral-50 text-neutral-800'
                 }`}
               >
                 <div className="flex items-center gap-3">
                   <div className={`w-8 h-8 rounded-lg flex items-center justify-center ${
-                    activeTab === 'maintenance' ? 'bg-orange-600 text-white' : 'bg-neutral-100 text-neutral-600'
+                    activeTab === 'maintenance' ? 'bg-[#000819] text-white' : 'bg-neutral-100 text-neutral-600'
                   }`}>
                     <Wrench className="w-4 h-4" />
                   </div>
@@ -368,13 +368,13 @@ export const MobileNavigation: React.FC = () => {
                 onClick={() => navigateTo('team')}
                 className={`w-full flex items-center justify-between p-3 rounded-xl text-left transition-all active:scale-[0.98] ${
                   activeTab === 'team'
-                    ? 'bg-orange-50 text-orange-700 font-bold border border-orange-200'
+                    ? 'bg-[#f0f5f7] text-[#354b60] font-bold border border-[#d5dde2]'
                     : 'hover:bg-neutral-50 text-neutral-800'
                 }`}
               >
                 <div className="flex items-center gap-3">
                   <div className={`w-8 h-8 rounded-lg flex items-center justify-center ${
-                    activeTab === 'team' ? 'bg-orange-600 text-white' : 'bg-neutral-100 text-neutral-600'
+                    activeTab === 'team' ? 'bg-[#000819] text-white' : 'bg-neutral-100 text-neutral-600'
                   }`}>
                     <Users className="w-4 h-4" />
                   </div>
@@ -390,13 +390,13 @@ export const MobileNavigation: React.FC = () => {
                 onClick={() => navigateTo('documents')}
                 className={`w-full flex items-center justify-between p-3 rounded-xl text-left transition-all active:scale-[0.98] ${
                   activeTab === 'documents'
-                    ? 'bg-orange-50 text-orange-700 font-bold border border-orange-200'
+                    ? 'bg-[#f0f5f7] text-[#354b60] font-bold border border-[#d5dde2]'
                     : 'hover:bg-neutral-50 text-neutral-800'
                 }`}
               >
                 <div className="flex items-center gap-3">
                   <div className={`w-8 h-8 rounded-lg flex items-center justify-center ${
-                    activeTab === 'documents' ? 'bg-orange-600 text-white' : 'bg-neutral-100 text-neutral-600'
+                    activeTab === 'documents' ? 'bg-[#000819] text-white' : 'bg-neutral-100 text-neutral-600'
                   }`}>
                     <FolderCheck className="w-4 h-4" />
                   </div>
@@ -412,13 +412,13 @@ export const MobileNavigation: React.FC = () => {
                 onClick={() => navigateTo('reports')}
                 className={`w-full flex items-center justify-between p-3 rounded-xl text-left transition-all active:scale-[0.98] ${
                   activeTab === 'reports'
-                    ? 'bg-orange-50 text-orange-700 font-bold border border-orange-200'
+                    ? 'bg-[#f0f5f7] text-[#354b60] font-bold border border-[#d5dde2]'
                     : 'hover:bg-neutral-50 text-neutral-800'
                 }`}
               >
                 <div className="flex items-center gap-3">
                   <div className={`w-8 h-8 rounded-lg flex items-center justify-center ${
-                    activeTab === 'reports' ? 'bg-orange-600 text-white' : 'bg-neutral-100 text-neutral-600'
+                    activeTab === 'reports' ? 'bg-[#000819] text-white' : 'bg-neutral-100 text-neutral-600'
                   }`}>
                     <BarChart3 className="w-4 h-4" />
                   </div>
@@ -435,13 +435,13 @@ export const MobileNavigation: React.FC = () => {
                   onClick={() => navigateTo('users')}
                   className={`w-full flex items-center justify-between p-3 rounded-xl text-left transition-all active:scale-[0.98] ${
                     activeTab === 'users' || activeTab === 'settings'
-                      ? 'bg-orange-50 text-orange-700 font-bold border border-orange-200'
+                      ? 'bg-[#f0f5f7] text-[#354b60] font-bold border border-[#d5dde2]'
                       : 'hover:bg-neutral-50 text-neutral-800'
                   }`}
                 >
                   <div className="flex items-center gap-3">
                     <div className={`w-8 h-8 rounded-lg flex items-center justify-center ${
-                      activeTab === 'users' || activeTab === 'settings' ? 'bg-orange-600 text-white' : 'bg-neutral-100 text-neutral-600'
+                      activeTab === 'users' || activeTab === 'settings' ? 'bg-[#000819] text-white' : 'bg-neutral-100 text-neutral-600'
                     }`}>
                       <UserCog className="w-4 h-4" />
                     </div>

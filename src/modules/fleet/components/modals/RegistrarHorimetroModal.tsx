@@ -45,7 +45,7 @@ export const RegistrarHorimetroModal: React.FC<RegistrarHorimetroModalProps> = (
     <form onSubmit={handleSubmit} className="flex flex-col h-full overflow-hidden">
       <div className="flex items-center justify-between px-6 py-4 border-b border-neutral-200">
         <div className="flex items-center gap-2.5">
-          <div className="p-2 rounded-lg bg-orange-50 text-orange-600">
+          <div className="p-2 rounded-lg bg-[#f0f5f7] text-[#354b60]">
             <Clock className="w-5 h-5" />
           </div>
           <div>
@@ -83,7 +83,7 @@ export const RegistrarHorimetroModal: React.FC<RegistrarHorimetroModalProps> = (
             </div>
             <div>
               <p className="text-[11px] text-neutral-500">Próxima Revisão</p>
-              <p className="text-base font-bold text-orange-600 font-mono">{selectedMachine.nextServiceEstimatedHours}h</p>
+              <p className="text-base font-bold text-[#354b60] font-mono">{selectedMachine.nextServiceEstimatedHours}h</p>
             </div>
             <div>
               <p className="text-[11px] text-neutral-500">Horas a Lançar</p>
@@ -101,7 +101,7 @@ export const RegistrarHorimetroModal: React.FC<RegistrarHorimetroModalProps> = (
               min={selectedMachine?.currentHours || 0}
               value={reading} 
               onChange={e => setReading(Number(e.target.value))}
-              className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs font-bold text-neutral-900 focus:border-orange-500 outline-none"
+              className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs font-bold text-neutral-900 focus:border-[#000819] outline-none"
             />
           </div>
           <div>
@@ -149,7 +149,7 @@ export const RegistrarHorimetroModal: React.FC<RegistrarHorimetroModalProps> = (
         </button>
         <button
           type="submit"
-          className="px-5 py-2 text-xs font-semibold text-white bg-orange-600 hover:bg-orange-700 rounded-lg transition-colors shadow-xs"
+          className="px-5 py-2 text-xs font-semibold text-white bg-[#000819] hover:bg-[#354b60] rounded-lg transition-colors shadow-xs"
         >
           Confirmar Leitura
         </button>

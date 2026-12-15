@@ -83,7 +83,7 @@ export const ExcluirMaquinaModal: React.FC<ExcluirMaquinaModalProps> = ({ machin
           </p>
           <div className="pt-2 border-t border-neutral-200/60 font-medium space-y-1">
             <p className="text-sm font-bold text-neutral-900">
-              <span className="font-mono text-orange-600 mr-2">[{machine.code}]</span>
+              <span className="font-mono text-[#354b60] mr-2">[{machine.code}]</span>
               {machine.name}
             </p>
             <p className="text-neutral-500">

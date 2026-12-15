@@ -1,5 +1,5 @@
 /**
- * GB Locações — Configurações e Variantes de Animação Centralizadas
+ * SYVO Infra — Configurações e Variantes de Animação Centralizadas
  * Easing premium: [0.22, 1, 0.36, 1]
  * Prioridade: GPU-accelerated (transform, opacity) com respeito a prefers-reduced-motion
  */

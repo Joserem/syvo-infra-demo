@@ -10,7 +10,8 @@ import { motion, useReducedMotion } from 'motion/react';
 import { useApp } from '@/context/AppContext';
 import { canManageUsers } from '@/shared/security/permissions';
 import { PREMIUM_EASING } from '@/shared/animations/motionVariants';
-import logoGb from '@/assets/logogb.jpeg';
+import logoInfra from '@/assets/logoinfra.png';
+import { BRAND } from '@/brand';
 
 export const Header: React.FC = () => {
   const { 
@@ -97,18 +98,18 @@ export const Header: React.FC = () => {
               setSelectedOperatorId(null);
               setActiveTab('overview');
             }}
-            className="w-10 h-10 rounded-xl overflow-hidden bg-neutral-950 flex items-center justify-center shadow-xs border border-white/10 active:scale-95 transition-all cursor-pointer"
-            title="GB Locações"
-            aria-label="GB Locações"
+            className="w-10 h-10 rounded-xl overflow-hidden bg-[#000819] flex items-center justify-center shadow-xs active:scale-95 transition-all cursor-pointer"
+            title={BRAND.name}
+            aria-label={BRAND.name}
             style={{
               opacity: isLoginTransitioning ? 0 : 1,
               transition: 'opacity 0.15s ease-out',
             }}
           >
             <img 
-              src={logoGb} 
-              alt="GB Locações" 
-              className="w-full h-full object-cover"
+              src={logoInfra} 
+              alt={BRAND.name} 
+              className="w-full h-full object-contain"
             />
           </button>
         </div>
@@ -124,7 +125,7 @@ export const Header: React.FC = () => {
               className="inline-flex items-center gap-1.5 py-1.5 px-3 rounded-xl bg-white hover:bg-neutral-100 text-neutral-800 text-xs font-semibold shadow-xs border border-neutral-200/80 active:scale-95 transition-all cursor-pointer"
               aria-label="Voltar"
             >
-              <ArrowLeft className="w-3.5 h-3.5 text-[#FF5100]" />
+              <ArrowLeft className="w-3.5 h-3.5 text-[#354b60]" />
               <span>Voltar</span>
             </button>
             <span className="text-neutral-300">/</span>
@@ -189,7 +190,7 @@ export const Header: React.FC = () => {
             >
               <div className="px-4 py-2.5 border-b border-neutral-100">
                 <p className="text-xs font-bold text-neutral-900">{currentUser?.name || 'Aasds'}</p>
-                <p className="text-[11px] text-neutral-500 truncate">{currentUser?.email || 'admin@gblocacoes.com.br'}</p>
+                <p className="text-[11px] text-neutral-500 truncate">{currentUser?.email || BRAND.email}</p>
                 <span className="inline-block mt-1.5 text-[10px] uppercase font-bold px-2 py-0.5 rounded-full bg-neutral-100 text-neutral-700 tracking-wider">
                   {currentUser?.role || 'Administrador'}
                 </span>

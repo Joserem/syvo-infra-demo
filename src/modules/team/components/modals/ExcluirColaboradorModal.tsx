@@ -73,7 +73,7 @@ export const ExcluirColaboradorModal: React.FC<ExcluirColaboradorModalProps> = (
 
         <div className="p-4 rounded-xl bg-neutral-50 border border-neutral-200/80 space-y-2">
           <p className="text-neutral-600 leading-relaxed">
-            Tem certeza que deseja remover o colaborador abaixo da equipe ativa da GB Locações?
+            Tem certeza que deseja remover o colaborador abaixo da equipe ativa da SYVO Infra?
           </p>
           <div className="pt-2 border-t border-neutral-200/60 font-medium space-y-1">
             <p className="text-sm font-bold text-neutral-900">

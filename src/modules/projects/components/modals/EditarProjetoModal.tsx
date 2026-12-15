@@ -97,7 +97,7 @@ export const EditarProjetoModal: React.FC<EditarProjetoModalProps> = ({ project,
       {/* Header */}
       <div className="flex items-center justify-between px-6 py-4 border-b border-neutral-200 bg-neutral-50/60">
         <div className="flex items-center gap-2.5">
-          <div className="p-2 rounded-xl bg-orange-50 text-orange-600 border border-orange-200">
+          <div className="p-2 rounded-xl bg-[#f0f5f7] text-[#354b60] border border-[#d5dde2]">
             <Building2 className="w-5 h-5" />
           </div>
           <div>
@@ -137,7 +137,7 @@ export const EditarProjetoModal: React.FC<EditarProjetoModalProps> = ({ project,
               type="text" 
               value={name} 
               onChange={e => setName(e.target.value)}
-              className="w-full px-3.5 py-2.5 border border-neutral-300 rounded-xl text-xs font-semibold text-neutral-900 focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-600 transition-all placeholder:text-neutral-400"
+              className="w-full px-3.5 py-2.5 border border-neutral-300 rounded-xl text-xs font-semibold text-neutral-900 focus:outline-none focus:ring-2 focus:ring-[#354b60]/20 focus:border-[#354b60] transition-all placeholder:text-neutral-400"
             />
           </div>
 
@@ -151,7 +151,7 @@ export const EditarProjetoModal: React.FC<EditarProjetoModalProps> = ({ project,
                 type="text" 
                 value={client} 
                 onChange={e => setClient(e.target.value)}
-                className="w-full px-3.5 py-2.5 border border-neutral-300 rounded-xl text-xs font-medium text-neutral-900 focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-600 transition-all placeholder:text-neutral-400"
+                className="w-full px-3.5 py-2.5 border border-neutral-300 rounded-xl text-xs font-medium text-neutral-900 focus:outline-none focus:ring-2 focus:ring-[#354b60]/20 focus:border-[#354b60] transition-all placeholder:text-neutral-400"
               />
             </div>
 
@@ -163,7 +163,7 @@ export const EditarProjetoModal: React.FC<EditarProjetoModalProps> = ({ project,
                 type="text" 
                 value={code} 
                 onChange={e => setCode(e.target.value)}
-                className="w-full px-3.5 py-2.5 border border-neutral-300 rounded-xl text-xs font-mono text-neutral-800 focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-600 transition-all placeholder:text-neutral-400"
+                className="w-full px-3.5 py-2.5 border border-neutral-300 rounded-xl text-xs font-mono text-neutral-800 focus:outline-none focus:ring-2 focus:ring-[#354b60]/20 focus:border-[#354b60] transition-all placeholder:text-neutral-400"
               />
             </div>
           </div>
@@ -281,7 +281,7 @@ export const EditarProjetoModal: React.FC<EditarProjetoModalProps> = ({ project,
                 value={contractValue} 
                 onChange={setContractValue}
                 disabled={isSubmitting}
-                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs font-semibold text-neutral-900 focus:outline-none focus:ring-1 focus:ring-orange-500 focus:border-orange-500 transition-all placeholder:text-neutral-400 disabled:opacity-50"
+                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs font-semibold text-neutral-900 focus:outline-none focus:ring-1 focus:ring-[#354b60] focus:border-[#000819] transition-all placeholder:text-neutral-400 disabled:opacity-50"
               />
             </div>
             <div>
@@ -291,7 +291,7 @@ export const EditarProjetoModal: React.FC<EditarProjetoModalProps> = ({ project,
                 value={budgetLimit} 
                 onChange={setBudgetLimit}
                 disabled={isSubmitting}
-                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs text-neutral-900 focus:outline-none focus:ring-1 focus:ring-orange-500 focus:border-orange-500 transition-all placeholder:text-neutral-400 disabled:opacity-50"
+                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs text-neutral-900 focus:outline-none focus:ring-1 focus:ring-[#354b60] focus:border-[#000819] transition-all placeholder:text-neutral-400 disabled:opacity-50"
               />
             </div>
           </div>
@@ -341,7 +341,7 @@ export const EditarProjetoModal: React.FC<EditarProjetoModalProps> = ({ project,
         <button
           type="submit"
           disabled={isSubmitting}
-          className="px-5 py-2 text-xs font-semibold text-white bg-orange-600 hover:bg-orange-700 active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed rounded-lg transition-all shadow-xs flex items-center gap-1.5 cursor-pointer"
+          className="px-5 py-2 text-xs font-semibold text-white bg-[#000819] hover:bg-[#354b60] active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed rounded-lg transition-all shadow-xs flex items-center gap-1.5 cursor-pointer"
         >
           {isSubmitting ? (
             <>

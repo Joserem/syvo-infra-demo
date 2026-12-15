@@ -352,11 +352,11 @@ export const OverviewDashboard: React.FC = () => {
     const operandoPct = total > 0 ? Math.round((operando / total) * 100) : 0;
 
     const data = [
-      { name: 'Em Operação (Obras)', value: operando, color: '#0CB889' },
-      { name: 'Disponível', value: disponivel, color: '#3478F6' },
+      { name: 'Em Operação (Obras)', value: operando, color: '#000819' },
+      { name: 'Disponível', value: disponivel, color: '#354b60' },
       { name: 'Em Manutenção', value: manutencao, color: '#F59E0B' },
-      { name: 'Reservada / Mobilização', value: reservada, color: '#8B5CF6' },
-      { name: 'Indisponível', value: indisponivel, color: '#64748B' }
+      { name: 'Reservada / Mobilização', value: reservada, color: '#7e878f' },
+      { name: 'Indisponível', value: indisponivel, color: '#b8c4cc' }
     ].filter(d => d.value > 0);
 
     return {
@@ -420,7 +420,7 @@ export const OverviewDashboard: React.FC = () => {
           iconBg = 'bg-blue-50 text-[#3478F6]';
         } else if (act.type === 'manutencao') {
           Icon = Wrench;
-          iconBg = 'bg-orange-50 text-[#FF5100]';
+          iconBg = 'bg-[#f0f5f7] text-[#354b60]';
         } else if (act.type === 'documento') {
           Icon = FileText;
           iconBg = 'bg-purple-50 text-[#8B5CF6]';
@@ -483,7 +483,7 @@ export const OverviewDashboard: React.FC = () => {
             Olá, {userFirstName}!
           </h1>
           <p className="text-xs sm:text-sm text-[#64748B] mt-1">
-            Aqui está o panorama consolidado em tempo real da GB Locações.
+            Aqui está o panorama consolidado em tempo real da SYVO Infra.
           </p>
         </div>
 
@@ -492,7 +492,7 @@ export const OverviewDashboard: React.FC = () => {
           <button
             id="dashboard-new-project-btn"
             onClick={() => openModal('novo_projeto')}
-            className="flex-1 md:flex-initial h-11 px-3 sm:px-5 rounded-xl bg-[#FF5100] hover:bg-[#E84900] text-white text-xs sm:text-sm font-semibold shadow-xs flex items-center justify-center gap-1.5 sm:gap-2 transition-all active:scale-95 cursor-pointer whitespace-nowrap min-h-[44px]"
+            className="flex-1 md:flex-initial h-11 px-3 sm:px-5 rounded-xl bg-[#000819] hover:bg-[#354b60] text-white text-xs sm:text-sm font-semibold shadow-xs flex items-center justify-center gap-1.5 sm:gap-2 transition-all active:scale-95 cursor-pointer whitespace-nowrap min-h-[44px]"
           >
             <Plus className="w-4 h-4 stroke-[2.5] shrink-0" />
             <span>Nova Obra</span>
@@ -516,7 +516,7 @@ export const OverviewDashboard: React.FC = () => {
             className="md:hidden w-11 h-11 min-w-[44px] min-h-[44px] rounded-xl bg-white hover:bg-neutral-50 active:scale-95 border border-[#E6EDF5] shadow-xs flex items-center justify-center shrink-0 transition-all cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
           >
             <RefreshCw 
-              className={`w-4 h-4 text-[#FF5100] transition-transform ${isRefreshing ? 'animate-spin' : ''}`} 
+              className={`w-4 h-4 text-[#354b60] transition-transform ${isRefreshing ? 'animate-spin' : ''}`} 
             />
           </button>
         </div>
@@ -618,9 +618,9 @@ export const OverviewDashboard: React.FC = () => {
             {/* Card 1 Alternativo Operacional: Total da Frota */}
             <div 
               onClick={() => setActiveTab('machines')}
-              className="bg-white rounded-2xl p-5 border border-[#E6EDF5] hover:border-orange-200 shadow-xs flex items-center gap-4 h-[124px] cursor-pointer transition-all"
+              className="bg-white rounded-2xl p-5 border border-[#E6EDF5] hover:border-[#354b60]/40 shadow-xs flex items-center gap-4 h-[124px] cursor-pointer transition-all"
             >
-              <div className="w-12 h-12 rounded-2xl bg-orange-50 text-[#FF5100] flex items-center justify-center shrink-0">
+              <div className="w-12 h-12 rounded-2xl bg-[#f0f5f7] text-[#354b60] flex items-center justify-center shrink-0">
                 <Truck className="w-6 h-6 stroke-[2.2]" />
               </div>
               <div className="flex-1 min-w-0">
@@ -702,9 +702,9 @@ export const OverviewDashboard: React.FC = () => {
         {/* Card 4: Máquinas em Operação */}
         <div 
           onClick={() => setActiveTab('machines')}
-          className="bg-white rounded-2xl p-5 border border-[#E6EDF5] hover:border-orange-200 shadow-xs flex items-center gap-4 h-[124px] cursor-pointer transition-all group"
+          className="bg-white rounded-2xl p-5 border border-[#E6EDF5] hover:border-[#354b60]/40 shadow-xs flex items-center gap-4 h-[124px] cursor-pointer transition-all group"
         >
-          <div className="w-12 h-12 rounded-2xl bg-orange-50 text-[#FF5100] flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+          <div className="w-12 h-12 rounded-2xl bg-[#f0f5f7] text-[#354b60] flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
             <Truck className="w-6 h-6 stroke-[2.2]" />
           </div>
           <div className="flex-1 min-w-0">
@@ -728,7 +728,7 @@ export const OverviewDashboard: React.FC = () => {
             <div className="flex items-center gap-2 mt-2">
               <div className="flex-1 h-1.5 bg-neutral-100 rounded-full overflow-hidden">
                 <div 
-                  className="h-full bg-[#FF5100] rounded-full transition-all duration-500" 
+                  className="h-full bg-[#000819] rounded-full transition-all duration-500" 
                   style={{ width: `${operationalSummary.machinePct}%` }}
                 />
               </div>
@@ -752,7 +752,7 @@ export const OverviewDashboard: React.FC = () => {
           {/* Header */}
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-orange-50 text-[#FF5100] flex items-center justify-center shrink-0">
+              <div className="w-10 h-10 rounded-xl bg-[#f0f5f7] text-[#354b60] flex items-center justify-center shrink-0">
                 <TrendingUp className="w-5 h-5" />
               </div>
               <div>
@@ -780,7 +780,7 @@ export const OverviewDashboard: React.FC = () => {
                     periodFilterRef.current = nextVal;
                     setPeriodFilter(nextVal);
                   }}
-                  className="pl-3 pr-8 py-1.5 bg-white text-xs font-semibold text-neutral-700 rounded-xl border border-neutral-200/90 hover:border-neutral-300 focus:border-[#FF5100] outline-none transition-all appearance-none cursor-pointer"
+                  className="pl-3 pr-8 py-1.5 bg-white text-xs font-semibold text-neutral-700 rounded-xl border border-neutral-200/90 hover:border-neutral-300 focus:border-[#000819] outline-none transition-all appearance-none cursor-pointer"
                 >
                   <option value="este_mes">
                     Mês Atual ({formatMonthYearBR(calendarRef.year, calendarRef.month)})
@@ -817,7 +817,7 @@ export const OverviewDashboard: React.FC = () => {
                   <span>Despesas</span>
                 </span>
                 <span className="flex items-center gap-1.5 text-neutral-600">
-                  <span className="w-2.5 h-2.5 rounded-full bg-[#FF5100]" />
+                  <span className="w-2.5 h-2.5 rounded-full bg-[#354b60]" />
                   <span>Resultado</span>
                 </span>
               </div>
@@ -868,9 +868,9 @@ export const OverviewDashboard: React.FC = () => {
                       <Line 
                         type="monotone" 
                         dataKey="resultado" 
-                        stroke="#FF5100" 
+                        stroke="#354b60" 
                         strokeWidth={2.5} 
-                        dot={{ r: 4, fill: '#FF5100', strokeWidth: 2, stroke: '#FFFFFF' }}
+                        dot={{ r: 4, fill: '#354b60', strokeWidth: 2, stroke: '#FFFFFF' }}
                         activeDot={{ r: 6 }}
                         isAnimationActive={true}
                         animationDuration={900}
@@ -883,7 +883,7 @@ export const OverviewDashboard: React.FC = () => {
             </>
           ) : (
             <div className="h-64 sm:h-72 lg:h-80 w-full flex flex-col items-center justify-center text-center p-6 bg-neutral-50/50 rounded-xl border border-neutral-200">
-              <Truck className="w-10 h-10 text-orange-500 mb-2" />
+              <Truck className="w-10 h-10 text-[#354b60] mb-2" />
               <p className="text-sm font-semibold text-neutral-800">
                 Acompanhamento Operacional da Frota
               </p>
@@ -899,7 +899,7 @@ export const OverviewDashboard: React.FC = () => {
           {/* Header */}
           <div className="flex items-center justify-between mb-2">
             <div className="flex items-center gap-2.5">
-              <div className="w-8 h-8 rounded-lg bg-orange-50 text-[#FF5100] flex items-center justify-center shrink-0">
+              <div className="w-8 h-8 rounded-lg bg-[#f0f5f7] text-[#354b60] flex items-center justify-center shrink-0">
                 <Truck className="w-4 h-4" />
               </div>
               <h2 className="text-base font-bold text-[#101828]">
@@ -908,7 +908,7 @@ export const OverviewDashboard: React.FC = () => {
             </div>
             <button
               onClick={() => setActiveTab('machines')}
-              className="text-xs text-[#FF5100] hover:text-[#E84900] font-semibold flex items-center gap-0.5 cursor-pointer"
+              className="text-xs text-[#354b60] hover:text-[#354b60] font-semibold flex items-center gap-0.5 cursor-pointer"
             >
               Ver frota <ChevronRight className="w-3.5 h-3.5" />
             </button>
@@ -962,7 +962,7 @@ export const OverviewDashboard: React.FC = () => {
           <div className="space-y-2 pt-2 border-t border-neutral-100 text-xs">
             <div className="flex items-center justify-between text-[#64748B]">
               <span className="flex items-center gap-2">
-                <span className="w-2.5 h-2.5 rounded-full bg-[#0CB889] shrink-0" />
+                <span className="w-2.5 h-2.5 rounded-full bg-[#000819] shrink-0" />
                 <span>Em Operação (Obras)</span>
               </span>
               <span className="font-bold text-[#101828] font-mono">
@@ -972,7 +972,7 @@ export const OverviewDashboard: React.FC = () => {
 
             <div className="flex items-center justify-between text-[#64748B]">
               <span className="flex items-center gap-2">
-                <span className="w-2.5 h-2.5 rounded-full bg-[#3478F6] shrink-0" />
+                <span className="w-2.5 h-2.5 rounded-full bg-[#354b60] shrink-0" />
                 <span>Disponível</span>
               </span>
               <span className="font-bold text-[#101828] font-mono">
@@ -993,7 +993,7 @@ export const OverviewDashboard: React.FC = () => {
             {fleetAvailability.reservada > 0 && (
               <div className="flex items-center justify-between text-[#64748B]">
                 <span className="flex items-center gap-2">
-                  <span className="w-2.5 h-2.5 rounded-full bg-[#8B5CF6] shrink-0" />
+                  <span className="w-2.5 h-2.5 rounded-full bg-[#7e878f] shrink-0" />
                   <span>Reservada / Mobilização</span>
                 </span>
                 <span className="font-bold text-[#101828] font-mono">
@@ -1016,7 +1016,7 @@ export const OverviewDashboard: React.FC = () => {
         <div className="bg-white rounded-2xl p-5 sm:p-6 border border-[#E6EDF5] shadow-xs flex flex-col justify-between">
           <div className="flex items-center justify-between mb-4">
             <div className="flex items-center gap-2.5">
-              <div className="w-8 h-8 rounded-lg bg-orange-50 text-[#FF5100] flex items-center justify-center shrink-0">
+              <div className="w-8 h-8 rounded-lg bg-[#f0f5f7] text-[#354b60] flex items-center justify-center shrink-0">
                 <Wrench className="w-4 h-4" />
               </div>
               <h2 className="text-base font-bold text-[#101828]">
@@ -1025,7 +1025,7 @@ export const OverviewDashboard: React.FC = () => {
             </div>
             <button
               onClick={() => setActiveTab('maintenance')}
-              className="text-xs text-[#FF5100] hover:text-[#E84900] font-semibold flex items-center gap-0.5 cursor-pointer"
+              className="text-xs text-[#354b60] hover:text-[#354b60] font-semibold flex items-center gap-0.5 cursor-pointer"
             >
               Ver todas <ChevronRight className="w-3.5 h-3.5" />
             </button>
@@ -1111,7 +1111,7 @@ export const OverviewDashboard: React.FC = () => {
         <div className="bg-white rounded-2xl p-5 sm:p-6 border border-[#E6EDF5] shadow-xs flex flex-col justify-between">
           <div className="flex items-center justify-between mb-4">
             <div className="flex items-center gap-2.5">
-              <div className="w-8 h-8 rounded-lg bg-orange-50 text-[#FF5100] flex items-center justify-center shrink-0">
+              <div className="w-8 h-8 rounded-lg bg-[#f0f5f7] text-[#354b60] flex items-center justify-center shrink-0">
                 <Bell className="w-4 h-4" />
               </div>
               <h2 className="text-base font-bold text-[#101828]">
@@ -1120,7 +1120,7 @@ export const OverviewDashboard: React.FC = () => {
             </div>
             <button
               onClick={() => setActiveTab(canViewFinancial ? 'finance' : 'machines')}
-              className="text-xs text-[#FF5100] hover:text-[#E84900] font-semibold flex items-center gap-0.5 cursor-pointer"
+              className="text-xs text-[#354b60] hover:text-[#354b60] font-semibold flex items-center gap-0.5 cursor-pointer"
             >
               Ver todas <ChevronRight className="w-3.5 h-3.5" />
             </button>

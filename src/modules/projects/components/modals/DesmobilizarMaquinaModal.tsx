@@ -120,7 +120,7 @@ export const DesmobilizarMaquinaModal: React.FC<DesmobilizarMaquinaModalProps> =
                   type="checkbox"
                   checked={hasSpecificLocation}
                   onChange={(e) => setHasSpecificLocation(e.target.checked)}
-                  className="rounded text-orange-600 focus:ring-orange-500 w-3.5 h-3.5"
+                  className="rounded text-[#354b60] focus:ring-[#354b60] w-3.5 h-3.5"
                 />
                 <span>Informar localização específica</span>
               </label>
@@ -134,7 +134,7 @@ export const DesmobilizarMaquinaModal: React.FC<DesmobilizarMaquinaModalProps> =
                     <select
                       value={locationType}
                       onChange={(e) => handleLocationTypeChange(e.target.value as LocationType)}
-                      className="w-full px-2.5 py-2 text-xs bg-white border border-neutral-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500 font-medium"
+                      className="w-full px-2.5 py-2 text-xs bg-white border border-neutral-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#354b60]/20 focus:border-[#000819] font-medium"
                     >
                       <option value="galpao">Galpão / Pátio</option>
                       <option value="oficina">Oficina Mecânica</option>
@@ -148,8 +148,8 @@ export const DesmobilizarMaquinaModal: React.FC<DesmobilizarMaquinaModalProps> =
                       type="text"
                       value={locationName}
                       onChange={(e) => setLocationName(e.target.value)}
-                      placeholder="Ex: Pátio Central, Oficina GB..."
-                      className="w-full px-2.5 py-2 text-xs bg-white border border-neutral-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500 placeholder:text-neutral-400"
+                      placeholder="Ex: Pátio Central, Oficina SYVO..."
+                      className="w-full px-2.5 py-2 text-xs bg-white border border-neutral-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#354b60]/20 focus:border-[#000819] placeholder:text-neutral-400"
                     />
                   </div>
                 </div>
@@ -216,7 +216,7 @@ export const DesmobilizarMaquinaModal: React.FC<DesmobilizarMaquinaModalProps> =
               onChange={(e) => setNotes(e.target.value)}
               placeholder="Ex: Fim das atividades no canteiro, encaminhada para revisão periódica..."
               rows={2}
-              className="w-full px-3 py-2 text-xs bg-white border border-neutral-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500 transition-all placeholder:text-neutral-400 resize-none"
+              className="w-full px-3 py-2 text-xs bg-white border border-neutral-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#354b60]/20 focus:border-[#000819] transition-all placeholder:text-neutral-400 resize-none"
             />
           </div>
 

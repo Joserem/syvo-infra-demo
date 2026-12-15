@@ -104,7 +104,7 @@ export const DesmobilizarColaboradorModal: React.FC<DesmobilizarColaboradorModal
               onChange={(e) => setNotes(e.target.value)}
               placeholder="Ex: Conclusão das atividades de campo, liberação para escala..."
               rows={2}
-              className="w-full px-3 py-2 text-xs bg-white border border-neutral-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500 transition-all placeholder:text-neutral-400 resize-none"
+              className="w-full px-3 py-2 text-xs bg-white border border-neutral-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#354b60]/20 focus:border-[#000819] transition-all placeholder:text-neutral-400 resize-none"
             />
           </div>
 

@@ -24,7 +24,7 @@ export const MovimentarMaquinaModal: React.FC<MovimentarMaquinaModalProps> = ({
 
   const [destType, setDestType] = useState<LocationType>('projeto');
   const [projectId, setProjectId] = useState(projects[0]?.id || '');
-  const [customDestName, setCustomDestName] = useState('Galpão GB Locações (Matriz)');
+  const [customDestName, setCustomDestName] = useState('Galpão SYVO Infra (Matriz)');
   const [operatorId, setOperatorId] = useState(selectedMachine?.currentOperatorId || '');
   const [notes, setNotes] = useState('Transferência com prancha transportadora');
 
@@ -37,9 +37,9 @@ export const MovimentarMaquinaModal: React.FC<MovimentarMaquinaModalProps> = ({
       const p = projects.find(item => item.id === projectId);
       finalDestName = p ? p.name : 'Projeto';
     } else if (destType === 'galpao') {
-      finalDestName = 'Galpão GB Locações (Matriz)';
+      finalDestName = 'Galpão SYVO Infra (Matriz)';
     } else if (destType === 'oficina') {
-      finalDestName = 'Oficina Central GB';
+      finalDestName = 'Oficina Central SYVO';
     }
 
     onSubmit(machineId, destType, finalDestName, destType === 'projeto' ? projectId : undefined, operatorId, notes);
@@ -102,7 +102,7 @@ export const MovimentarMaquinaModal: React.FC<MovimentarMaquinaModalProps> = ({
               className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs bg-white font-medium"
             >
               <option value="projeto">Obra / Projeto Ativo</option>
-              <option value="galpao">Galpão Central / Pátio GB</option>
+              <option value="galpao">Galpão Central / Pátio SYVO</option>
               <option value="oficina">Oficina Mecânica Interna / Externa</option>
               <option value="terceiros">Terceiros / Outros</option>
             </select>

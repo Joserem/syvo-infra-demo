@@ -73,7 +73,7 @@ export const HistoricoVersoesModal: React.FC<HistoricoVersoesModalProps> = ({
       {/* Header */}
       <div className="flex items-center justify-between px-6 py-4 border-b border-neutral-200">
         <div className="flex items-center gap-2.5">
-          <div className="p-2 rounded-xl bg-orange-50 text-orange-600">
+          <div className="p-2 rounded-xl bg-[#f0f5f7] text-[#354b60]">
             <History className="w-5 h-5" />
           </div>
           <div>
@@ -98,7 +98,7 @@ export const HistoricoVersoesModal: React.FC<HistoricoVersoesModalProps> = ({
       <div className="flex-1 overflow-y-auto p-6 space-y-4 text-xs text-neutral-700">
         {isLoading && (
           <div className="py-12 flex flex-col items-center justify-center gap-2 text-neutral-500">
-            <Loader2 className="w-6 h-6 animate-spin text-orange-500" />
+            <Loader2 className="w-6 h-6 animate-spin text-[#354b60]" />
             <span className="text-xs">Carregando histórico de versões...</span>
           </div>
         )}
@@ -170,9 +170,9 @@ export const HistoricoVersoesModal: React.FC<HistoricoVersoesModalProps> = ({
                         <button
                           type="button"
                           onClick={() => onDownload(ver.id, ver.fileName || `${ver.title}.${ver.fileExtension || 'pdf'}`)}
-                          className="px-2.5 py-1 text-[11px] font-semibold text-orange-700 bg-orange-50 hover:bg-orange-100 border border-orange-200 rounded-lg flex items-center gap-1 transition-colors cursor-pointer"
+                          className="px-2.5 py-1 text-[11px] font-semibold text-[#354b60] bg-[#f0f5f7] hover:bg-[#f0f5f7] border border-[#d5dde2] rounded-lg flex items-center gap-1 transition-colors cursor-pointer"
                         >
-                          <Download className="w-3.5 h-3.5 text-orange-600" />
+                          <Download className="w-3.5 h-3.5 text-[#354b60]" />
                           <span>Baixar</span>
                         </button>
                       </div>

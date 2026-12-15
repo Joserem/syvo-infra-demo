@@ -371,7 +371,7 @@ export const ProjectsModule: React.FC = () => {
     if (isLoadingDetail && !liveProject) {
       return (
         <div className="flex flex-col items-center justify-center py-24 space-y-3">
-          <Loader2 className="w-8 h-8 animate-spin text-orange-600" />
+          <Loader2 className="w-8 h-8 animate-spin text-[#354b60]" />
           <p className="text-xs font-semibold text-neutral-600">Consultando ficha detalhada da obra...</p>
         </div>
       );
@@ -560,7 +560,7 @@ export const ProjectsModule: React.FC = () => {
                 onClick={() => setActiveProjectTab(tab.id as ProjectTab)}
                 className={`px-4 py-2 rounded-t-lg transition-colors flex items-center gap-2 whitespace-nowrap relative cursor-pointer ${
                   isActive 
-                    ? 'text-orange-600 font-bold bg-orange-50/40' 
+                    ? 'text-[#354b60] font-bold bg-[#f0f5f7]/40' 
                     : 'text-neutral-600 hover:text-neutral-900 hover:bg-neutral-50'
                 }`}
               >
@@ -568,7 +568,7 @@ export const ProjectsModule: React.FC = () => {
                 {typeof tab.count === 'number' && (
                   <span className={`px-1.5 py-0.2 rounded-full text-[10px] font-bold ${
                     isActive 
-                      ? 'bg-orange-600 text-white' 
+                      ? 'bg-[#000819] text-white' 
                       : tab.count > 0 ? 'bg-neutral-200 text-neutral-800' : 'bg-neutral-100 text-neutral-400'
                   }`}>
                     {tab.count}
@@ -577,7 +577,7 @@ export const ProjectsModule: React.FC = () => {
                 {isActive && (
                   <motion.div
                     layoutId="project-tab-indicator"
-                    className="absolute bottom-0 left-0 right-0 h-0.5 bg-[#FF5100]"
+                    className="absolute bottom-0 left-0 right-0 h-0.5 bg-[#000819]"
                     transition={tabIndicatorTransition}
                   />
                 )}
@@ -644,7 +644,7 @@ export const ProjectsModule: React.FC = () => {
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
                   <div className="bg-white p-5 rounded-xl border border-neutral-200/80 shadow-xs space-y-4">
                     <h3 className="text-sm font-bold text-neutral-900 flex items-center gap-2">
-                      <FileText className="w-4 h-4 text-orange-600" />
+                      <FileText className="w-4 h-4 text-[#354b60]" />
                       <span>Escopo & Descrição Técnica</span>
                     </h3>
                     <p className="text-xs text-neutral-700 leading-relaxed bg-neutral-50/60 p-3.5 rounded-lg border border-neutral-100 min-h-[72px]">
@@ -671,7 +671,7 @@ export const ProjectsModule: React.FC = () => {
 
                   <div className="bg-white p-5 rounded-xl border border-neutral-200/80 shadow-xs space-y-4">
                     <h3 className="text-sm font-bold text-neutral-900 flex items-center gap-2">
-                      <Briefcase className="w-4 h-4 text-orange-600" />
+                      <Briefcase className="w-4 h-4 text-[#354b60]" />
                       <span>Observações & Dados Administrativos</span>
                     </h3>
                     <p className="text-xs text-neutral-700 leading-relaxed bg-neutral-50/60 p-3.5 rounded-lg border border-neutral-100 min-h-[72px]">
@@ -707,9 +707,9 @@ export const ProjectsModule: React.FC = () => {
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 bg-white p-4 rounded-xl border border-neutral-200/80 shadow-xs">
                   <div>
                     <h3 className="text-sm font-bold text-neutral-900 flex items-center gap-2">
-                      <Truck className="w-4 h-4 text-orange-600" />
+                      <Truck className="w-4 h-4 text-[#354b60]" />
                       <span>Máquinas Mobilizadas no Canteiro</span>
-                      <span className="px-2 py-0.5 rounded-full text-xs font-bold bg-orange-50 text-orange-700 border border-orange-100">
+                      <span className="px-2 py-0.5 rounded-full text-xs font-bold bg-[#f0f5f7] text-[#354b60] border border-[#d5dde2]">
                         {projectMachines.length}
                       </span>
                     </h3>
@@ -721,7 +721,7 @@ export const ProjectsModule: React.FC = () => {
                   {canPerformAllocation && currentProject.status !== 'concluida' && (
                     <button
                       onClick={() => setIsAlocarMaquinaOpen(true)}
-                      className="px-3.5 py-2 bg-orange-600 hover:bg-orange-700 active:scale-95 text-white rounded-xl text-xs font-semibold flex items-center gap-1.5 transition-all shadow-xs cursor-pointer self-start sm:self-auto"
+                      className="px-3.5 py-2 bg-[#000819] hover:bg-[#354b60] active:scale-95 text-white rounded-xl text-xs font-semibold flex items-center gap-1.5 transition-all shadow-xs cursor-pointer self-start sm:self-auto"
                     >
                       <Plus className="w-4 h-4" />
                       <span>Alocar Máquina</span>
@@ -731,7 +731,7 @@ export const ProjectsModule: React.FC = () => {
 
                 {isLoadingAllocations ? (
                   <div className="bg-white p-12 rounded-xl border border-neutral-200/80 text-center space-y-3">
-                    <Loader2 className="w-6 h-6 animate-spin text-orange-600 mx-auto" />
+                    <Loader2 className="w-6 h-6 animate-spin text-[#354b60] mx-auto" />
                     <p className="text-xs text-neutral-500">Carregando máquinas mobilizadas nesta obra...</p>
                   </div>
                 ) : allocationsError ? (
@@ -751,7 +751,7 @@ export const ProjectsModule: React.FC = () => {
                     {canPerformAllocation && currentProject.status !== 'concluida' && (
                       <button
                         onClick={() => setIsAlocarMaquinaOpen(true)}
-                        className="mt-2 px-4 py-2 bg-orange-600 hover:bg-orange-700 text-white rounded-xl text-xs font-semibold inline-flex items-center gap-1.5 transition-all cursor-pointer"
+                        className="mt-2 px-4 py-2 bg-[#000819] hover:bg-[#354b60] text-white rounded-xl text-xs font-semibold inline-flex items-center gap-1.5 transition-all cursor-pointer"
                       >
                         <Plus className="w-4 h-4" />
                         <span>Alocar Máquina na Obra</span>
@@ -815,7 +815,7 @@ export const ProjectsModule: React.FC = () => {
                               <button
                                 type="button"
                                 onClick={() => setDesignateMachineTarget(m)}
-                                className="px-2.5 py-1 text-[11px] font-semibold text-orange-700 hover:text-orange-800 hover:bg-orange-50 rounded-lg transition-colors cursor-pointer"
+                                className="px-2.5 py-1 text-[11px] font-semibold text-[#354b60] hover:text-[#000819] hover:bg-[#f0f5f7] rounded-lg transition-colors cursor-pointer"
                               >
                                 {m.activeOperator ? 'Alterar / Desvincular' : 'Designar'}
                               </button>
@@ -880,9 +880,9 @@ export const ProjectsModule: React.FC = () => {
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 bg-white p-4 rounded-xl border border-neutral-200/80 shadow-xs">
                   <div>
                     <h3 className="text-sm font-bold text-neutral-900 flex items-center gap-2">
-                      <Users className="w-4 h-4 text-orange-600" />
+                      <Users className="w-4 h-4 text-[#354b60]" />
                       <span>Profissionais Alocados no Canteiro</span>
-                      <span className="px-2 py-0.5 rounded-full text-xs font-bold bg-orange-50 text-orange-700 border border-orange-100">
+                      <span className="px-2 py-0.5 rounded-full text-xs font-bold bg-[#f0f5f7] text-[#354b60] border border-[#d5dde2]">
                         {projectTeam.length}
                       </span>
                     </h3>
@@ -894,7 +894,7 @@ export const ProjectsModule: React.FC = () => {
                   {canPerformAllocation && currentProject.status !== 'concluida' && (
                     <button
                       onClick={() => setIsAlocarColaboradorOpen(true)}
-                      className="px-3.5 py-2 bg-orange-600 hover:bg-orange-700 active:scale-95 text-white rounded-xl text-xs font-semibold flex items-center gap-1.5 transition-all shadow-xs cursor-pointer self-start sm:self-auto"
+                      className="px-3.5 py-2 bg-[#000819] hover:bg-[#354b60] active:scale-95 text-white rounded-xl text-xs font-semibold flex items-center gap-1.5 transition-all shadow-xs cursor-pointer self-start sm:self-auto"
                     >
                       <Plus className="w-4 h-4" />
                       <span>Adicionar Colaborador</span>
@@ -904,7 +904,7 @@ export const ProjectsModule: React.FC = () => {
 
                 {isLoadingAllocations ? (
                   <div className="bg-white p-12 rounded-xl border border-neutral-200/80 text-center space-y-3">
-                    <Loader2 className="w-6 h-6 animate-spin text-orange-600 mx-auto" />
+                    <Loader2 className="w-6 h-6 animate-spin text-[#354b60] mx-auto" />
                     <p className="text-xs text-neutral-500">Carregando equipe em campo nesta obra...</p>
                   </div>
                 ) : allocationsError ? (
@@ -924,7 +924,7 @@ export const ProjectsModule: React.FC = () => {
                     {canPerformAllocation && currentProject.status !== 'concluida' && (
                       <button
                         onClick={() => setIsAlocarColaboradorOpen(true)}
-                        className="mt-2 px-4 py-2 bg-orange-600 hover:bg-orange-700 text-white rounded-xl text-xs font-semibold inline-flex items-center gap-1.5 transition-all cursor-pointer"
+                        className="mt-2 px-4 py-2 bg-[#000819] hover:bg-[#354b60] text-white rounded-xl text-xs font-semibold inline-flex items-center gap-1.5 transition-all cursor-pointer"
                       >
                         <Plus className="w-4 h-4" />
                         <span>Adicionar Colaborador na Obra</span>
@@ -941,7 +941,7 @@ export const ProjectsModule: React.FC = () => {
                         <div className="space-y-3">
                           <div className="flex items-start justify-between gap-2">
                             <div className="flex items-center gap-3">
-                              <div className="w-10 h-10 rounded-xl bg-orange-50 text-orange-600 border border-orange-100 flex items-center justify-center font-bold text-sm shrink-0">
+                              <div className="w-10 h-10 rounded-xl bg-[#f0f5f7] text-[#354b60] border border-[#d5dde2] flex items-center justify-center font-bold text-sm shrink-0">
                                 {t.memberName.substring(0, 2).toUpperCase()}
                               </div>
                               <div>
@@ -988,7 +988,7 @@ export const ProjectsModule: React.FC = () => {
                               <button
                                 type="button"
                                 onClick={() => setDesignateTeamTarget(t)}
-                                className="px-2.5 py-1 text-[11px] font-semibold text-orange-700 hover:text-orange-800 hover:bg-orange-50 rounded-lg transition-colors cursor-pointer"
+                                className="px-2.5 py-1 text-[11px] font-semibold text-[#354b60] hover:text-[#000819] hover:bg-[#f0f5f7] rounded-lg transition-colors cursor-pointer"
                               >
                                 {t.assignedMachine ? 'Alterar' : 'Vincular Máquina'}
                               </button>
@@ -1071,7 +1071,7 @@ export const ProjectsModule: React.FC = () => {
               <div className="bg-white p-6 rounded-xl border border-neutral-200/80 shadow-xs space-y-4">
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 pb-3 border-b border-neutral-100">
                   <div className="flex items-center gap-3">
-                    <div className="p-2 rounded-lg bg-orange-50 text-orange-600">
+                    <div className="p-2 rounded-lg bg-[#f0f5f7] text-[#354b60]">
                       <FileText className="w-5 h-5" />
                     </div>
                     <div>
@@ -1084,7 +1084,7 @@ export const ProjectsModule: React.FC = () => {
                     <button
                       type="button"
                       onClick={() => setIsAttachingDoc(true)}
-                      className="px-3.5 py-2 bg-orange-600 hover:bg-orange-700 text-white rounded-lg text-xs font-bold flex items-center gap-1.5 transition-all shadow-xs cursor-pointer self-start sm:self-auto"
+                      className="px-3.5 py-2 bg-[#000819] hover:bg-[#354b60] text-white rounded-lg text-xs font-bold flex items-center gap-1.5 transition-all shadow-xs cursor-pointer self-start sm:self-auto"
                     >
                       <Plus className="w-3.5 h-3.5" />
                       <span>Anexar Documento</span>
@@ -1113,7 +1113,7 @@ export const ProjectsModule: React.FC = () => {
                             <button
                               type="button"
                               onClick={() => setIsAttachingDoc(true)}
-                              className="mt-3 px-3.5 py-1.5 bg-orange-600 hover:bg-orange-700 text-white rounded-lg text-xs font-bold inline-flex items-center gap-1.5 transition-colors cursor-pointer"
+                              className="mt-3 px-3.5 py-1.5 bg-[#000819] hover:bg-[#354b60] text-white rounded-lg text-xs font-bold inline-flex items-center gap-1.5 transition-colors cursor-pointer"
                             >
                               <Plus className="w-3.5 h-3.5" />
                               <span>Anexar Primeiro Documento</span>
@@ -1185,11 +1185,11 @@ export const ProjectsModule: React.FC = () => {
                                       type="button"
                                       onClick={() => handleDownloadDoc(doc)}
                                       disabled={downloadingDocId === doc.id}
-                                      className="p-1.5 text-neutral-500 hover:text-orange-600 rounded-lg hover:bg-neutral-100 transition-colors cursor-pointer disabled:opacity-50"
+                                      className="p-1.5 text-neutral-500 hover:text-[#354b60] rounded-lg hover:bg-neutral-100 transition-colors cursor-pointer disabled:opacity-50"
                                       title="Baixar arquivo"
                                     >
                                       {downloadingDocId === doc.id ? (
-                                        <Loader2 className="w-4 h-4 animate-spin text-orange-600" />
+                                        <Loader2 className="w-4 h-4 animate-spin text-[#354b60]" />
                                       ) : (
                                         <Download className="w-4 h-4" />
                                       )}
@@ -1369,7 +1369,7 @@ export const ProjectsModule: React.FC = () => {
             <div className="bg-white rounded-2xl shadow-xl border border-neutral-200 max-w-2xl w-full z-10 overflow-hidden flex flex-col max-h-[90vh]">
               <div className="flex items-center justify-between px-6 py-4 border-b border-neutral-200 bg-neutral-50/60">
                 <div className="flex items-center gap-2.5">
-                  <FileText className="w-5 h-5 text-orange-600" />
+                  <FileText className="w-5 h-5 text-[#354b60]" />
                   <div>
                     <h3 className="text-sm font-bold text-neutral-900">{previewingDoc.title}</h3>
                     <p className="text-xs text-neutral-500">{previewingDoc.fileType} • {previewingDoc.fileSize}</p>
@@ -1386,7 +1386,7 @@ export const ProjectsModule: React.FC = () => {
               <div className="p-6 flex-1 overflow-y-auto">
                 {isLoadingDocPreview ? (
                   <div className="h-[350px] flex flex-col items-center justify-center gap-2 text-neutral-500">
-                    <Loader2 className="w-7 h-7 animate-spin text-orange-600" />
+                    <Loader2 className="w-7 h-7 animate-spin text-[#354b60]" />
                     <span className="text-xs">Carregando visualização...</span>
                   </div>
                 ) : previewBlobUrl ? (
@@ -1413,7 +1413,7 @@ export const ProjectsModule: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => handleDownloadDoc(previewingDoc)}
-                  className="px-4 py-2 bg-orange-600 hover:bg-orange-700 text-white text-xs font-bold rounded-lg flex items-center gap-1.5 cursor-pointer"
+                  className="px-4 py-2 bg-[#000819] hover:bg-[#354b60] text-white text-xs font-bold rounded-lg flex items-center gap-1.5 cursor-pointer"
                 >
                   <Download className="w-3.5 h-3.5" />
                   <span>Baixar Arquivo</span>
@@ -1436,14 +1436,14 @@ export const ProjectsModule: React.FC = () => {
             <span>Gestão de Obras</span>
           </h2>
           <p className="text-xs text-neutral-500 mt-0.5">
-            Acompanhe o cadastro e a administração dos contratos e canteiros operacionais da GB Locações
+            Acompanhe o cadastro e a administração dos contratos e canteiros operacionais da SYVO Infra
           </p>
         </div>
 
         {canEdit && (
           <button
             onClick={() => openModal('novo_projeto')}
-            className="w-full sm:w-auto justify-center px-4 py-2 bg-orange-600 hover:bg-orange-700 active:scale-95 text-white rounded-lg text-xs font-semibold flex items-center gap-1.5 transition-all shadow-xs cursor-pointer"
+            className="w-full sm:w-auto justify-center px-4 py-2 bg-[#000819] hover:bg-[#354b60] active:scale-95 text-white rounded-lg text-xs font-semibold flex items-center gap-1.5 transition-all shadow-xs cursor-pointer"
           >
             <Plus className="w-4 h-4" />
             <span>Nova Obra</span>
@@ -1511,7 +1511,7 @@ export const ProjectsModule: React.FC = () => {
               placeholder="Buscar obra, cliente, gestor ou código..."
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
-              className="pl-8 pr-3 py-1.5 rounded-lg border border-neutral-200 text-xs text-neutral-800 outline-none w-full focus:border-orange-500 focus:ring-1 focus:ring-orange-500/20"
+              className="pl-8 pr-3 py-1.5 rounded-lg border border-neutral-200 text-xs text-neutral-800 outline-none w-full focus:border-[#000819] focus:ring-1 focus:ring-[#354b60]/20"
             />
           </div>
 
@@ -1543,7 +1543,7 @@ export const ProjectsModule: React.FC = () => {
               <select
                 value={cityFilter}
                 onChange={(e) => setCityFilter(e.target.value)}
-                className="px-3 py-1.5 rounded-lg border border-neutral-200 text-xs text-neutral-700 bg-white font-medium outline-none cursor-pointer focus:border-orange-500"
+                className="px-3 py-1.5 rounded-lg border border-neutral-200 text-xs text-neutral-700 bg-white font-medium outline-none cursor-pointer focus:border-[#000819]"
               >
                 <option value="todas">Todas as Cidades</option>
                 {uniqueCities.map(city => (
@@ -1562,7 +1562,7 @@ export const ProjectsModule: React.FC = () => {
       {/* Loading State */}
       {isLoadingProjects && (
         <div className="bg-white p-12 rounded-xl border border-neutral-200/80 text-center space-y-3">
-          <Loader2 className="w-6 h-6 animate-spin text-orange-600 mx-auto" />
+          <Loader2 className="w-6 h-6 animate-spin text-[#354b60] mx-auto" />
           <p className="text-xs font-semibold text-neutral-600">Sincronizando obras com o banco de dados...</p>
         </div>
       )}
@@ -1570,7 +1570,7 @@ export const ProjectsModule: React.FC = () => {
       {/* Empty State: Zero Obras no Sistema */}
       {!isLoadingProjects && projects.length === 0 && (
         <div className="bg-white p-12 rounded-xl border border-neutral-200/80 shadow-xs text-center space-y-4 max-w-md mx-auto my-8">
-          <div className="p-3.5 bg-orange-50 text-orange-600 rounded-2xl w-fit mx-auto border border-orange-200">
+          <div className="p-3.5 bg-[#f0f5f7] text-[#354b60] rounded-2xl w-fit mx-auto border border-[#d5dde2]">
             <Building2 className="w-8 h-8" />
           </div>
           <div className="space-y-1.5">
@@ -1582,7 +1582,7 @@ export const ProjectsModule: React.FC = () => {
           {canEdit && (
             <button
               onClick={() => openModal('novo_projeto')}
-              className="px-4 py-2 bg-orange-600 hover:bg-orange-700 active:scale-95 text-white rounded-lg text-xs font-semibold inline-flex items-center gap-1.5 transition-all shadow-xs cursor-pointer"
+              className="px-4 py-2 bg-[#000819] hover:bg-[#354b60] active:scale-95 text-white rounded-lg text-xs font-semibold inline-flex items-center gap-1.5 transition-all shadow-xs cursor-pointer"
             >
               <Plus className="w-4 h-4" />
               <span>Cadastrar Primeira Obra</span>
@@ -1627,7 +1627,7 @@ export const ProjectsModule: React.FC = () => {
               <div
                 key={p.id}
                 onClick={() => setSelectedProjectId(p.id)}
-                className="bg-white rounded-xl border border-neutral-200/80 hover:border-orange-300 hover:shadow-md transition-all p-5 flex flex-col justify-between cursor-pointer group relative"
+                className="bg-white rounded-xl border border-neutral-200/80 hover:border-[#354b60]/60 hover:shadow-md transition-all p-5 flex flex-col justify-between cursor-pointer group relative"
               >
                 <div>
                   <div className="flex items-start justify-between gap-2 mb-2">
@@ -1635,7 +1635,7 @@ export const ProjectsModule: React.FC = () => {
                       <span className="font-mono text-[10px] font-bold text-neutral-500 bg-neutral-100 px-1.5 py-0.5 rounded">
                         {p.code}
                       </span>
-                      <h3 className="text-base font-bold text-neutral-900 group-hover:text-orange-600 transition-colors mt-1 truncate">
+                      <h3 className="text-base font-bold text-neutral-900 group-hover:text-[#354b60] transition-colors mt-1 truncate">
                         {p.name}
                       </h3>
                     </div>
@@ -1673,7 +1673,7 @@ export const ProjectsModule: React.FC = () => {
                               }}
                               className="w-full text-left px-3.5 py-2 hover:bg-neutral-50 flex items-center gap-2 text-neutral-800 cursor-pointer"
                             >
-                              <ArrowUpRight className="w-3.5 h-3.5 text-orange-600" />
+                              <ArrowUpRight className="w-3.5 h-3.5 text-[#354b60]" />
                               <span>Ver Ficha</span>
                             </button>
 
@@ -1747,7 +1747,7 @@ export const ProjectsModule: React.FC = () => {
                   <span className="font-mono text-neutral-700 font-semibold text-[11px]">
                     {p.contractValue && p.contractValue > 0 ? formatBRL(p.contractValue) : 'Sem valor contr.'}
                   </span>
-                  <span className="font-semibold text-orange-600 group-hover:translate-x-0.5 transition-transform flex items-center gap-0.5">
+                  <span className="font-semibold text-[#354b60] group-hover:translate-x-0.5 transition-transform flex items-center gap-0.5">
                     Ver Ficha <ArrowUpRight className="w-3.5 h-3.5" />
                   </span>
                 </div>
@@ -1780,7 +1780,7 @@ export const ProjectsModule: React.FC = () => {
                 onClick={() => setCurrentPage(page)}
                 className={`w-7 h-7 rounded-lg font-semibold transition-colors cursor-pointer ${
                   currentPage === page
-                    ? 'bg-orange-600 text-white'
+                    ? 'bg-[#000819] text-white'
                     : 'text-neutral-700 hover:bg-neutral-100 border border-neutral-200'
                 }`}
               >

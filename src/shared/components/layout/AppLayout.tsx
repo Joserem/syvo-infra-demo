@@ -14,7 +14,7 @@ interface AppLayoutProps {
 export const AppLayout: React.FC<AppLayoutProps> = ({ children }) => {
   return (
     <div
-      className="flex flex-col h-screen w-full text-neutral-900 overflow-hidden font-sans antialiased selection:bg-[#FF5100] selection:text-white relative"
+      className="flex flex-col h-screen w-full text-neutral-900 overflow-hidden font-sans antialiased selection:bg-[#000819] selection:text-white relative"
       style={{ backgroundColor: 'var(--system-bg)' }}
     >
       <DemoBanner />

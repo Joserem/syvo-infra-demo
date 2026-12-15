@@ -113,7 +113,7 @@ export interface MachinesListResponse {
 }
 
 /**
- * GB Locações — Machines & Fleet API Service
+ * SYVO Infra — Machines & Fleet API Service
  * 
  * Camada de comunicação com a API real de Máquinas e Frota em Go e PostgreSQL.
  */

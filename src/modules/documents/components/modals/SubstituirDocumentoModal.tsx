@@ -100,7 +100,7 @@ export const SubstituirDocumentoModal: React.FC<SubstituirDocumentoModalProps> =
       {/* Header */}
       <div className="flex items-center justify-between px-6 py-4 border-b border-neutral-200">
         <div className="flex items-center gap-2.5">
-          <div className="p-2 rounded-xl bg-orange-50 text-orange-600">
+          <div className="p-2 rounded-xl bg-[#f0f5f7] text-[#354b60]">
             <RefreshCw className="w-5 h-5" />
           </div>
           <div>
@@ -173,10 +173,10 @@ export const SubstituirDocumentoModal: React.FC<SubstituirDocumentoModalProps> =
             onDrop={handleDrop}
             className={`border-2 border-dashed rounded-xl p-4 text-center transition-all cursor-pointer ${
               isDragging 
-                ? 'border-orange-500 bg-orange-50/50' 
+                ? 'border-[#000819] bg-[#f0f5f7]' 
                 : selectedFile
                   ? 'border-emerald-400 bg-emerald-50/40'
-                  : 'border-neutral-300 hover:border-orange-400 hover:bg-neutral-50/50'
+                  : 'border-neutral-300 hover:border-[#354b60] hover:bg-neutral-50/50'
             }`}
           >
             {selectedFile ? (
@@ -221,7 +221,7 @@ export const SubstituirDocumentoModal: React.FC<SubstituirDocumentoModalProps> =
             placeholder="Ex: Renovação anual de apólice de seguro / Correção de ART"
             value={reason} 
             onChange={e => setReason(e.target.value)}
-            className="w-full px-3.5 py-2.5 border border-neutral-300 rounded-xl text-xs font-medium text-neutral-900 placeholder:text-neutral-400 focus:border-orange-500 outline-none transition-all"
+            className="w-full px-3.5 py-2.5 border border-neutral-300 rounded-xl text-xs font-medium text-neutral-900 placeholder:text-neutral-400 focus:border-[#000819] outline-none transition-all"
           />
         </div>
 
@@ -267,7 +267,7 @@ export const SubstituirDocumentoModal: React.FC<SubstituirDocumentoModalProps> =
         <button
           type="submit"
           disabled={isSubmitting}
-          className="px-5 py-2 text-xs font-bold text-white bg-orange-600 hover:bg-orange-700 active:scale-95 rounded-lg transition-all shadow-xs cursor-pointer flex items-center gap-1.5 disabled:opacity-60"
+          className="px-5 py-2 text-xs font-bold text-white bg-[#000819] hover:bg-[#354b60] active:scale-95 rounded-lg transition-all shadow-xs cursor-pointer flex items-center gap-1.5 disabled:opacity-60"
         >
           {isSubmitting ? (
             <>

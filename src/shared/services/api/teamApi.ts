@@ -87,7 +87,7 @@ export interface TeamMembersListResponse {
 }
 
 /**
- * GB Locações — Team & Operators API Service
+ * SYVO Infra — Team & Operators API Service
  * 
  * Camada de comunicação com a API real de Equipe e Operadores em Go e PostgreSQL.
  */

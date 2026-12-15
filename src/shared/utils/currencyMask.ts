@@ -1,6 +1,6 @@
 /**
  * Utilitários para Máscara e Formatação Monetária Brasileira (BRL)
- * Sistema de Gestão Empresarial GB Locações
+ * Sistema de Gestão Empresarial SYVO Infra
  */
 
 /**

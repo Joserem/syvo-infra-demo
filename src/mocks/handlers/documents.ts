@@ -18,8 +18,8 @@ function computeExpiryStatus(expiryDate?: string): { expiryStatus: BackendDocExp
 }
 
 function buildSamplePdfBytes(title: string, code: string): Uint8Array {
-  const safeText = `${code} - ${title}`.replace(/[^\x20-\x7E]/g, '?');
-  const content = `BT /F1 14 Tf 50 750 Td (${safeText}) Tj 0 -24 Td /F1 10 Tf (Documento gerado em ambiente de demonstracao.) Tj ET`;
+  const safeText = `SYVO Infra | ${code} - ${title}`.replace(/[^\x20-\x7E]/g, '?');
+  const content = `BT /F1 14 Tf 50 750 Td (${safeText}) Tj 0 -24 Td /F1 10 Tf (SYVO Infra - Documento gerado em ambiente de demonstracao.) Tj ET`;
   const pdf = `%PDF-1.4
 1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
 2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj

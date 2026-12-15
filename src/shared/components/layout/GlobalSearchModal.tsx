@@ -186,7 +186,7 @@ export const GlobalSearchModal: React.FC = () => {
           {!results ? (
             <div className="py-8 text-center">
               <p className="text-sm font-medium text-neutral-600">
-                Busca unificada do ecossistema GB Locações
+                Busca unificada do ecossistema SYVO Infra
               </p>
               <p className="text-xs text-neutral-400 mt-1">
                 Digite um código (ex: CAT 320, PRJ-01), cliente, fornecedor ou documento
@@ -214,7 +214,7 @@ export const GlobalSearchModal: React.FC = () => {
               {results.machines.length > 0 && (
                 <div>
                   <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-neutral-500 mb-2">
-                    <Truck className="w-3.5 h-3.5 text-orange-600" />
+                    <Truck className="w-3.5 h-3.5 text-[#354b60]" />
                     <span>Máquinas e Equipamentos ({results.machines.length})</span>
                   </div>
                   <div className="space-y-1">
@@ -222,18 +222,18 @@ export const GlobalSearchModal: React.FC = () => {
                       <button
                         key={m.id}
                         onClick={() => navigateToMachine(m.id)}
-                        className="w-full flex items-center justify-between p-2.5 rounded-lg hover:bg-orange-50/60 border border-transparent hover:border-orange-200 text-left transition-colors group"
+                        className="w-full flex items-center justify-between p-2.5 rounded-lg hover:bg-[#f0f5f7]/60 border border-transparent hover:border-[#354b60]/40 text-left transition-colors group"
                       >
                         <div className="flex items-center gap-3">
                           <span className="font-mono text-xs font-semibold px-2 py-0.5 bg-neutral-100 rounded text-neutral-700">
                             {m.code}
                           </span>
                           <div>
-                            <p className="text-sm font-medium text-neutral-900 group-hover:text-orange-950">{m.name}</p>
+                            <p className="text-sm font-medium text-neutral-900 group-hover:text-[#000819]">{m.name}</p>
                             <p className="text-xs text-neutral-500">Local: {m.locationName} • {m.currentHours}h</p>
                           </div>
                         </div>
-                        <ArrowRight className="w-4 h-4 text-neutral-300 group-hover:text-orange-600 transition-colors" />
+                        <ArrowRight className="w-4 h-4 text-neutral-300 group-hover:text-[#354b60] transition-colors" />
                       </button>
                     ))}
                   </div>
@@ -350,7 +350,7 @@ export const GlobalSearchModal: React.FC = () => {
         {/* Footer */}
         <div className="px-4 py-2.5 bg-neutral-50 border-t border-neutral-100 flex items-center justify-between text-xs text-neutral-500">
           <span>Pressione <strong>ESC</strong> para fechar</span>
-          <span>GB Locações ERP v2.4</span>
+          <span>SYVO Infra ERP v2.4</span>
         </div>
           </motion.div>
         </div>

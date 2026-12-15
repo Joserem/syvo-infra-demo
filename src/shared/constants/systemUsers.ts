@@ -19,11 +19,11 @@ export const INITIAL_SYSTEM_USERS: SystemUser[] = [
   {
     id: 'USR-01',
     name: 'Gabriel Barbosa',
-    email: 'admin@gblocacoes.com.br',
+    email: 'admin@syvoinfra.example.com',
     username: 'admin',
     role: 'administrador',
     status: 'ativo',
-    initials: 'GB',
+    initials: 'SY',
     department: 'Diretoria & Gestão Geral',
     createdAt: '2025-01-15T08:00:00Z',
     lastLoginAt: '2026-10-22T10:15:00Z',
@@ -32,11 +32,11 @@ export const INITIAL_SYSTEM_USERS: SystemUser[] = [
   {
     id: 'USR-02',
     name: 'Gabriel Barbosa (Master)',
-    email: 'gabriel@gblocacoes.com.br',
+    email: 'gabriel@syvoinfra.example.com',
     username: 'gabriel',
     role: 'administrador',
     status: 'ativo',
-    initials: 'GB',
+    initials: 'SY',
     department: 'Diretoria Executiva',
     createdAt: '2025-01-15T08:00:00Z',
     lastLoginAt: '2026-10-21T18:30:00Z',
@@ -45,7 +45,7 @@ export const INITIAL_SYSTEM_USERS: SystemUser[] = [
   {
     id: 'USR-03',
     name: 'Patrícia Mendes',
-    email: 'financeiro@gblocacoes.com.br',
+    email: 'financeiro@syvoinfra.example.com',
     username: 'financeiro',
     role: 'gestor',
     status: 'ativo',
@@ -58,7 +58,7 @@ export const INITIAL_SYSTEM_USERS: SystemUser[] = [
   {
     id: 'USR-04',
     name: 'Carlos Eduardo Lima',
-    email: 'operacional@gblocacoes.com.br',
+    email: 'operacional@syvoinfra.example.com',
     username: 'operacoes',
     role: 'operacional',
     status: 'ativo',
@@ -71,7 +71,7 @@ export const INITIAL_SYSTEM_USERS: SystemUser[] = [
   {
     id: 'USR-05',
     name: 'Mariana Souza',
-    email: 'mariana@gblocacoes.com.br',
+    email: 'mariana@syvoinfra.example.com',
     username: 'mariana',
     role: 'gestor',
     status: 'ativo',
@@ -84,7 +84,7 @@ export const INITIAL_SYSTEM_USERS: SystemUser[] = [
   {
     id: 'USR-06',
     name: 'Roberto Albuquerque',
-    email: 'roberto@gblocacoes.com.br',
+    email: 'roberto@syvoinfra.example.com',
     username: 'roberto',
     role: 'operacional',
     status: 'inativo',

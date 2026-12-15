@@ -107,12 +107,12 @@ export const VisualizarDocumentoModal: React.FC<VisualizarDocumentoModalProps> =
         {/* Header - sem UUID */}
         <div className="flex items-center justify-between px-6 py-4 border-b border-neutral-100 bg-neutral-50/60">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-orange-500/10 border border-orange-200 flex items-center justify-center text-orange-600 shrink-0">
+            <div className="w-10 h-10 rounded-xl bg-[#000819]/10 border border-[#d5dde2] flex items-center justify-center text-[#354b60] shrink-0">
               {isImage ? <ImageIcon className="w-5 h-5" /> : <FileText className="w-5 h-5" />}
             </div>
             <div className="min-w-0">
               <div className="flex items-center gap-2 flex-wrap">
-                <span className="text-[11px] font-semibold text-orange-700 bg-orange-50 px-2 py-0.5 rounded border border-orange-200">
+                <span className="text-[11px] font-semibold text-[#354b60] bg-[#f0f5f7] px-2 py-0.5 rounded border border-[#d5dde2]">
                   {categoryLabel}
                 </span>
                 <span className={`text-[10px] font-semibold px-2 py-0.5 rounded-full ${
@@ -147,7 +147,7 @@ export const VisualizarDocumentoModal: React.FC<VisualizarDocumentoModalProps> =
           {/* Document Preview Canvas */}
           {isLoadingBlob ? (
             <div className="h-[360px] rounded-xl border border-neutral-200 bg-neutral-50 flex flex-col items-center justify-center gap-2 text-neutral-500">
-              <Loader2 className="w-7 h-7 animate-spin text-orange-600" />
+              <Loader2 className="w-7 h-7 animate-spin text-[#354b60]" />
               <span className="text-xs font-semibold">Carregando visualização segura...</span>
             </div>
           ) : previewSource ? (
@@ -229,7 +229,7 @@ export const VisualizarDocumentoModal: React.FC<VisualizarDocumentoModalProps> =
               <div className="bg-white p-2.5 rounded-lg border border-neutral-200/60 sm:col-span-2">
                 <span className="text-[10px] text-neutral-400 block font-medium">Responsável / Emissor</span>
                 <strong className="text-neutral-800 text-xs mt-0.5 block truncate">
-                  {document.responsible || 'RH & Departamento Pessoal GB'}
+                  {document.responsible || 'RH & Departamento Pessoal SYVO'}
                 </strong>
               </div>
             </div>
@@ -277,7 +277,7 @@ export const VisualizarDocumentoModal: React.FC<VisualizarDocumentoModalProps> =
             <button
               type="button"
               onClick={() => onDownload(document)}
-              className="px-4 py-2 text-xs font-semibold text-white bg-orange-600 hover:bg-orange-700 rounded-lg transition-all shadow-xs flex items-center gap-1.5 cursor-pointer active:scale-95"
+              className="px-4 py-2 text-xs font-semibold text-white bg-[#000819] hover:bg-[#354b60] rounded-lg transition-all shadow-xs flex items-center gap-1.5 cursor-pointer active:scale-95"
             >
               <Download className="w-3.5 h-3.5" />
               <span>Baixar Documento</span>

@@ -308,7 +308,7 @@ export const ReportsModule: React.FC = () => {
     if (selectedReport === 'dre') {
       const isCaixa = regimeFilter === 'caixa';
       fileName = `Resultado_Financeiro_${isCaixa ? 'Caixa' : 'Competencia'}_${periodFilter}.csv`;
-      csvContent += `GB Locações - ${isCaixa ? 'Demonstrativo Gerencial de Resultado de Caixa' : 'Demonstrativo de Resultado do Exercício (DRE Gerencial)'}\n`;
+      csvContent += `SYVO Infra - ${isCaixa ? 'Demonstrativo Gerencial de Resultado de Caixa' : 'Demonstrativo de Resultado do Exercício (DRE Gerencial)'}\n`;
       csvContent += `Período de Apuração;${periodFilter};Regime;${isCaixa ? 'Regime de Caixa (Efetivamente Liquidado)' : 'Regime de Competência'}\n\n`;
       
       csvContent += `INDICADORES PRINCIPAIS DO PERÍODO;Valor (R$)\n`;
@@ -341,7 +341,7 @@ export const ReportsModule: React.FC = () => {
       }
     } else {
       fileName = `Rentabilidade_Obras_GB_Locacoes_${new Date().toISOString().slice(0, 10)}.csv`;
-      csvContent += `GB Locações - Comparativo de Rentabilidade por Obra\n`;
+      csvContent += `SYVO Infra - Comparativo de Rentabilidade por Obra\n`;
       csvContent += `Data de Emissão;${new Date().toLocaleDateString('pt-BR')}\n\n`;
       csvContent += `Código;Obra;Cliente;Status;Contrato Global (R$);Receita Reconhecida (R$);Custos Vinculados (R$);Resultado Líquido (R$);Margem (%)\n`;
       rentabilidadeObras.list.forEach(p => {
@@ -405,16 +405,16 @@ export const ReportsModule: React.FC = () => {
               onClick={() => setSelectedReport(tab.id as any)}
               className={`px-4 py-2.5 rounded-t-lg transition-colors whitespace-nowrap cursor-pointer relative flex items-center gap-2 ${
                 isActive 
-                  ? 'text-orange-600 font-bold bg-orange-50/40' 
+                  ? 'text-[#354b60] font-bold bg-[#f0f5f7]/40' 
                   : 'text-neutral-600 hover:text-neutral-900 hover:bg-neutral-50'
               }`}
             >
-              <Icon className={`w-3.5 h-3.5 ${isActive ? 'text-orange-600' : 'text-neutral-400'}`} />
+              <Icon className={`w-3.5 h-3.5 ${isActive ? 'text-[#354b60]' : 'text-neutral-400'}`} />
               <span>{tab.label}</span>
               {isActive && (
                 <motion.div
                   layoutId="reports-tab-indicator"
-                  className="absolute bottom-0 left-0 right-0 h-0.5 bg-[#FF5100]"
+                  className="absolute bottom-0 left-0 right-0 h-0.5 bg-[#000819]"
                   transition={tabIndicatorTransition}
                 />
               )}
@@ -446,7 +446,7 @@ export const ReportsModule: React.FC = () => {
                 <select
                   value={periodFilter}
                   onChange={(e) => setPeriodFilter(e.target.value)}
-                  className="px-3 py-1.5 bg-neutral-50 text-xs font-semibold text-neutral-800 rounded-lg border border-neutral-300 focus:border-orange-500 outline-none cursor-pointer"
+                  className="px-3 py-1.5 bg-neutral-50 text-xs font-semibold text-neutral-800 rounded-lg border border-neutral-300 focus:border-[#000819] outline-none cursor-pointer"
                 >
                   <option value="2026-10">Outubro / 2026 (Mês Atual)</option>
                   <option value="2026-09">Setembro / 2026</option>
@@ -482,7 +482,7 @@ export const ReportsModule: React.FC = () => {
                     onClick={() => setRegimeFilter('competencia')}
                     className={`px-3 py-1.5 text-xs font-semibold rounded-md transition-all cursor-pointer ${
                       regimeFilter === 'competencia'
-                        ? 'bg-white text-orange-600 shadow-xs'
+                        ? 'bg-white text-[#354b60] shadow-xs'
                         : 'text-neutral-600 hover:text-neutral-900'
                     }`}
                   >
@@ -555,17 +555,17 @@ export const ReportsModule: React.FC = () => {
                     Resultado de Caixa
                   </span>
                   <div className={`w-8 h-8 rounded-lg flex items-center justify-center shrink-0 ${
-                    financialIndicators.resultadoCaixa >= 0 ? 'bg-orange-50 text-orange-600' : 'bg-rose-50 text-rose-600'
+                    financialIndicators.resultadoCaixa >= 0 ? 'bg-[#f0f5f7] text-[#354b60]' : 'bg-rose-50 text-rose-600'
                   }`}>
                     <Wallet className="w-4 h-4" />
                   </div>
                 </div>
                 <p className={`text-xl sm:text-2xl font-bold font-mono mt-2 ${
-                  financialIndicators.resultadoCaixa >= 0 ? 'text-orange-600' : 'text-rose-600'
+                  financialIndicators.resultadoCaixa >= 0 ? 'text-[#354b60]' : 'text-rose-600'
                 }`}>
                   {formatBRL(financialIndicators.resultadoCaixa)}
                 </p>
-                <p className="text-[11px] text-orange-600 font-medium mt-1 truncate">
+                <p className="text-[11px] text-[#354b60] font-medium mt-1 truncate">
                   Recebimentos (-) Despesas pagas
                 </p>
               </div>
@@ -612,12 +612,12 @@ export const ReportsModule: React.FC = () => {
                   <p className="text-xs text-neutral-500">
                     {regimeFilter === 'caixa' 
                       ? 'Apuração financeira com base em liquidações efetivadas' 
-                      : 'Apuração contábil por competência do período'} • GB Locações
+                      : 'Apuração contábil por competência do período'} • SYVO Infra
                   </p>
                 </div>
                 <div className="text-right">
                   <span className="text-xs text-neutral-400">Eficiência Operacional</span>
-                  <p className="text-lg font-bold text-orange-600 font-mono">
+                  <p className="text-lg font-bold text-[#354b60] font-mono">
                     {regimeFilter === 'caixa' 
                       ? `${financialIndicators.margemCaixaPct.toFixed(1)}%` 
                       : `${financialIndicators.margemCompPct.toFixed(1)}%`}
@@ -658,9 +658,9 @@ export const ReportsModule: React.FC = () => {
                       <span className="font-mono text-rose-600">({formatBRL(financialIndicators.despesasOperacionaisCaixa)})</span>
                     </div>
 
-                    <div className="flex justify-between py-3.5 bg-orange-50 px-4 rounded-lg font-bold text-neutral-900 text-sm border border-orange-200">
-                      <span className="text-orange-950">(=) RESULTADO DE CAIXA DO PERÍODO</span>
-                      <span className="font-mono text-orange-700 text-base">{formatBRL(financialIndicators.resultadoCaixa)}</span>
+                    <div className="flex justify-between py-3.5 bg-[#f0f5f7] px-4 rounded-lg font-bold text-neutral-900 text-sm border border-[#d5dde2]">
+                      <span className="text-[#000819]">(=) RESULTADO DE CAIXA DO PERÍODO</span>
+                      <span className="font-mono text-[#354b60] text-base">{formatBRL(financialIndicators.resultadoCaixa)}</span>
                     </div>
                   </>
                 ) : (
@@ -695,9 +695,9 @@ export const ReportsModule: React.FC = () => {
                       <span className="font-mono text-rose-600">({formatBRL(financialIndicators.despesasOperacionaisComp)})</span>
                     </div>
 
-                    <div className="flex justify-between py-3.5 bg-orange-50 px-4 rounded-lg font-bold text-neutral-900 text-sm border border-orange-200">
-                      <span className="text-orange-950">(=) RESULTADO LÍQUIDO DO EXERCÍCIO</span>
-                      <span className="font-mono text-orange-700 text-base">{formatBRL(financialIndicators.resultadoCompetencia)}</span>
+                    <div className="flex justify-between py-3.5 bg-[#f0f5f7] px-4 rounded-lg font-bold text-neutral-900 text-sm border border-[#d5dde2]">
+                      <span className="text-[#000819]">(=) RESULTADO LÍQUIDO DO EXERCÍCIO</span>
+                      <span className="font-mono text-[#354b60] text-base">{formatBRL(financialIndicators.resultadoCompetencia)}</span>
                     </div>
                   </>
                 )}
@@ -731,7 +731,7 @@ export const ReportsModule: React.FC = () => {
 
               <div className="bg-white p-4 rounded-xl border border-neutral-200/80 shadow-xs">
                 <span className="text-xs text-neutral-500 font-medium">Margem Média Ponderada</span>
-                <p className="text-xl font-bold text-orange-600 font-mono mt-1">{rentabilidadeObras.margemMedia.toFixed(1)}%</p>
+                <p className="text-xl font-bold text-[#354b60] font-mono mt-1">{rentabilidadeObras.margemMedia.toFixed(1)}%</p>
                 <p className="text-[11px] text-neutral-400 mt-0.5">Rentabilidade sobre receita reconhecida</p>
               </div>
             </div>
@@ -846,7 +846,7 @@ export const ReportsModule: React.FC = () => {
                         {formatBRL(rentabilidadeObras.totalResultado)}
                       </td>
                       <td className="py-3 px-3 text-right font-mono">
-                        <span className="px-2 py-0.5 rounded bg-orange-100 text-orange-800">
+                        <span className="px-2 py-0.5 rounded bg-[#f0f5f7] text-[#000819]">
                           {rentabilidadeObras.margemMedia.toFixed(1)}%
                         </span>
                       </td>

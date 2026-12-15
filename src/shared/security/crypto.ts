@@ -1,5 +1,5 @@
 /**
- * GB Locações - Módulo de Segurança Criptográfica
+ * SYVO Infra - Módulo de Segurança Criptográfica
  * 
  * Em ambiente de produção integrado ao backend Go, o hashing seguro é executado
  * exclusivamente no servidor utilizando Argon2id (RFC 9106 / golang.org/x/crypto/argon2),

@@ -106,7 +106,7 @@ export const NovoDocumentoModal: React.FC<NovoDocumentoModalProps> = ({
     fileName: initialData?.title ? `${initialData.title}.${(initialData.fileType || 'pdf').toLowerCase()}` : '',
     issueDate: initialData?.uploadDate || new Date().toISOString().split('T')[0],
     expiryDate: initialData?.expiryDate || '',
-    responsible: initialData?.responsible || 'Administração GB Locações',
+    responsible: initialData?.responsible || 'Administração SYVO Infra',
     notes: initialData?.notes || ''
   });
 
@@ -190,7 +190,7 @@ export const NovoDocumentoModal: React.FC<NovoDocumentoModalProps> = ({
       return;
     }
 
-    let relName = 'Geral (GB Locações)';
+    let relName = 'Geral (SYVO Infra)';
     if (categoryUnified === 'maquinas') {
       const m = machines.find(item => item.id === form.relatedId);
       if (m) relName = `${m.name} (${m.code})`;
@@ -254,7 +254,7 @@ export const NovoDocumentoModal: React.FC<NovoDocumentoModalProps> = ({
       {/* Header */}
       <div className="flex items-center justify-between px-6 py-4 border-b border-neutral-200">
         <div className="flex items-center gap-2.5">
-          <div className="p-2 rounded-xl bg-orange-50 text-orange-600">
+          <div className="p-2 rounded-xl bg-[#f0f5f7] text-[#354b60]">
             <FolderCheck className="w-5 h-5" />
           </div>
           <div>
@@ -298,7 +298,7 @@ export const NovoDocumentoModal: React.FC<NovoDocumentoModalProps> = ({
             placeholder="Ex: Contrato de Locação Cyrela ou Laudo NR-12 CAT 320"
             value={form.title} 
             onChange={e => setForm({ ...form, title: e.target.value })}
-            className="w-full px-3.5 py-2.5 border border-neutral-300 rounded-xl text-xs font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-orange-500 outline-none transition-all"
+            className="w-full px-3.5 py-2.5 border border-neutral-300 rounded-xl text-xs font-semibold text-neutral-900 placeholder:text-neutral-400 focus:border-[#000819] outline-none transition-all"
           />
         </div>
 
@@ -312,7 +312,7 @@ export const NovoDocumentoModal: React.FC<NovoDocumentoModalProps> = ({
             placeholder="Ex: Contrato assinado com aditivo de seguro ou Laudo de conformidade mecânica"
             value={form.description} 
             onChange={e => setForm({ ...form, description: e.target.value })}
-            className="w-full px-3.5 py-2 border border-neutral-300 rounded-xl text-xs text-neutral-800 placeholder:text-neutral-400 focus:border-orange-500 outline-none transition-all"
+            className="w-full px-3.5 py-2 border border-neutral-300 rounded-xl text-xs text-neutral-800 placeholder:text-neutral-400 focus:border-[#000819] outline-none transition-all"
           />
         </div>
 
@@ -338,11 +338,11 @@ export const NovoDocumentoModal: React.FC<NovoDocumentoModalProps> = ({
                   onClick={() => handleCategoryChange(cat.id as any)}
                   className={`p-2.5 rounded-xl border text-center flex flex-col items-center gap-1.5 transition-all cursor-pointer ${
                     isSelected 
-                      ? 'border-orange-500 bg-orange-50 text-orange-700 font-bold shadow-xs' 
+                      ? 'border-[#000819] bg-[#f0f5f7] text-[#354b60] font-bold shadow-xs' 
                       : 'border-neutral-200 bg-white hover:bg-neutral-50 text-neutral-700 font-medium'
                   }`}
                 >
-                  <Icon className={`w-4 h-4 ${isSelected ? 'text-orange-600' : 'text-neutral-400'}`} />
+                  <Icon className={`w-4 h-4 ${isSelected ? 'text-[#354b60]' : 'text-neutral-400'}`} />
                   <span className="text-[11px] truncate w-full">{cat.label}</span>
                 </button>
               );
@@ -416,7 +416,7 @@ export const NovoDocumentoModal: React.FC<NovoDocumentoModalProps> = ({
           {categoryUnified === 'gerais' && (
             <div className="p-2.5 bg-white rounded-lg border border-neutral-200 text-xs text-neutral-600 flex items-center gap-2">
               <Folder className="w-4 h-4 text-neutral-400 shrink-0" />
-              <span>Documento institucional ou administrativo geral da GB Locações (sem vínculo com ativo específico).</span>
+              <span>Documento institucional ou administrativo geral da SYVO Infra (sem vínculo com ativo específico).</span>
             </div>
           )}
         </div>
@@ -450,10 +450,10 @@ export const NovoDocumentoModal: React.FC<NovoDocumentoModalProps> = ({
               onDrop={handleDrop}
               className={`border-2 border-dashed rounded-xl p-4 text-center transition-all cursor-pointer ${
                 isDragging 
-                  ? 'border-orange-500 bg-orange-50/50' 
+                  ? 'border-[#000819] bg-[#f0f5f7]' 
                   : selectedFile
                     ? 'border-emerald-400 bg-emerald-50/40'
-                    : 'border-neutral-300 hover:border-orange-400 hover:bg-neutral-50/50'
+                    : 'border-neutral-300 hover:border-[#354b60] hover:bg-neutral-50/50'
               }`}
             >
               {selectedFile ? (
@@ -547,7 +547,7 @@ export const NovoDocumentoModal: React.FC<NovoDocumentoModalProps> = ({
         <button
           type="submit"
           disabled={isSubmitting}
-          className="px-5 py-2 text-xs font-bold text-white bg-orange-600 hover:bg-orange-700 active:scale-95 rounded-lg transition-all shadow-xs cursor-pointer flex items-center gap-1.5 disabled:opacity-60"
+          className="px-5 py-2 text-xs font-bold text-white bg-[#000819] hover:bg-[#354b60] active:scale-95 rounded-lg transition-all shadow-xs cursor-pointer flex items-center gap-1.5 disabled:opacity-60"
         >
           {isSubmitting ? (
             <>

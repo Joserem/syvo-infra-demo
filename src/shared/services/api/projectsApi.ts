@@ -98,7 +98,7 @@ export interface ProjectsListResponse {
 }
 
 /**
- * GB Locações — Projects & Works API Service
+ * SYVO Infra — Projects & Works API Service
  * 
  * Camada de comunicação com a API REST real de Gestão de Obras (Go + PostgreSQL).
  */

@@ -385,7 +385,7 @@ export const FinanceModule: React.FC = () => {
               Gestão Financeira & Fluxo de Caixa
             </h1>
             {isLoadingFinancial && (
-              <Loader2 className="w-4 h-4 text-orange-600 animate-spin" />
+              <Loader2 className="w-4 h-4 text-[#354b60] animate-spin" />
             )}
           </div>
           <p className="text-xs text-neutral-500 mt-1">
@@ -404,7 +404,7 @@ export const FinanceModule: React.FC = () => {
           </button>
 
           <div className="flex items-center gap-2 px-3 py-1">
-            <Calendar className="w-4 h-4 text-orange-600 shrink-0" />
+            <Calendar className="w-4 h-4 text-[#354b60] shrink-0" />
             <div className="text-center">
               <span className="text-sm font-bold text-neutral-900 block leading-tight">
                 {MONTH_NAMES[selectedMonth - 1]} {selectedYear}
@@ -426,7 +426,7 @@ export const FinanceModule: React.FC = () => {
           {!isCurrentMonthSelected && (
             <button
               onClick={handleResetToCurrentMonth}
-              className="ml-1 px-2.5 py-1.5 text-[11px] font-semibold text-orange-700 bg-orange-100/70 hover:bg-orange-100 rounded-lg transition-colors flex items-center gap-1 cursor-pointer"
+              className="ml-1 px-2.5 py-1.5 text-[11px] font-semibold text-[#354b60] bg-[#f0f5f7]/70 hover:bg-[#f0f5f7] rounded-lg transition-colors flex items-center gap-1 cursor-pointer"
               title="Voltar ao mês atual"
             >
               <RotateCcw className="w-3 h-3" />
@@ -527,14 +527,14 @@ export const FinanceModule: React.FC = () => {
                 onClick={() => setActiveTab(tab.id as MainFinanceTab)}
                 className={`px-3.5 py-2 sm:py-2.5 rounded-t-lg transition-colors flex items-center gap-1.5 whitespace-nowrap shrink-0 cursor-pointer relative ${
                   isActive 
-                    ? 'text-orange-600 font-bold bg-orange-50/40' 
+                    ? 'text-[#354b60] font-bold bg-[#f0f5f7]/40' 
                     : 'text-neutral-600 hover:text-neutral-900 hover:bg-neutral-50'
                 }`}
               >
                 <span className="relative z-10">{tab.label}</span>
                 {tab.count !== undefined && (
                   <span className={`text-[10px] px-1.5 py-0.5 rounded-full font-semibold relative z-10 transition-colors ${
-                    isActive ? 'bg-orange-200/80 text-orange-900' : 'bg-neutral-100 text-neutral-600'
+                    isActive ? 'bg-[#354b60]/15 text-[#000819]' : 'bg-neutral-100 text-neutral-600'
                   }`}>
                     {tab.count}
                   </span>
@@ -542,7 +542,7 @@ export const FinanceModule: React.FC = () => {
                 {isActive && (
                   <motion.div
                     layoutId="finance-main-tab-indicator"
-                    className="absolute bottom-0 left-0 right-0 h-0.5 bg-[#FF5100]"
+                    className="absolute bottom-0 left-0 right-0 h-0.5 bg-[#000819]"
                     transition={tabIndicatorTransition}
                   />
                 )}
@@ -576,7 +576,7 @@ export const FinanceModule: React.FC = () => {
           {canManage && activeTab === 'recorrencias' && (
             <button
               onClick={() => openModal('nova_recorrencia', { type: recurrenceSubTab === 'despesas' ? 'despesa' : 'receita' })}
-              className="px-3.5 py-1.5 rounded-lg bg-orange-600 hover:bg-orange-700 text-white text-xs font-semibold flex items-center gap-1.5 shadow-xs transition-colors cursor-pointer"
+              className="px-3.5 py-1.5 rounded-lg bg-[#000819] hover:bg-[#354b60] text-white text-xs font-semibold flex items-center gap-1.5 shadow-xs transition-colors cursor-pointer"
             >
               <Plus className="w-3.5 h-3.5" />
               <span>+ Nova Regra Recorrente</span>
@@ -703,7 +703,7 @@ export const FinanceModule: React.FC = () => {
                       <td className="py-3 px-3 text-neutral-600">{getCategoryLabel(item.category)}</td>
                       <td className="py-3 px-3">
                         {item.originType === 'recorrente' || item.recurrenceId ? (
-                          <span className="inline-flex items-center gap-1 text-[10px] font-semibold text-orange-700 bg-orange-50 px-2 py-0.5 rounded border border-orange-200">
+                          <span className="inline-flex items-center gap-1 text-[10px] font-semibold text-[#354b60] bg-[#f0f5f7] px-2 py-0.5 rounded border border-[#d5dde2]">
                             <Repeat className="w-3 h-3" />
                             Recorrente
                           </span>
@@ -777,7 +777,7 @@ export const FinanceModule: React.FC = () => {
                               <button
                                 type="button"
                                 onClick={handleClearAllFilters}
-                                className="px-3 py-1 rounded-lg bg-orange-50 hover:bg-orange-100 text-orange-700 text-xs font-semibold transition-colors cursor-pointer"
+                                className="px-3 py-1 rounded-lg bg-[#f0f5f7] hover:bg-[#f0f5f7] text-[#354b60] text-xs font-semibold transition-colors cursor-pointer"
                               >
                                 Limpar filtros
                               </button>
@@ -921,7 +921,7 @@ export const FinanceModule: React.FC = () => {
                       <td className="py-3 px-3 text-neutral-600">
                         {prj ? (
                           <span className="inline-flex items-center gap-1 font-medium text-neutral-800">
-                            <Building2 className="w-3 h-3 text-orange-600" />
+                            <Building2 className="w-3 h-3 text-[#354b60]" />
                             {prj.name}
                           </span>
                         ) : '-'}
@@ -1015,7 +1015,7 @@ export const FinanceModule: React.FC = () => {
                               <button
                                 type="button"
                                 onClick={handleClearAllFilters}
-                                className="px-3 py-1 rounded-lg bg-orange-50 hover:bg-orange-100 text-orange-700 text-xs font-semibold transition-colors cursor-pointer"
+                                className="px-3 py-1 rounded-lg bg-[#f0f5f7] hover:bg-[#f0f5f7] text-[#354b60] text-xs font-semibold transition-colors cursor-pointer"
                               >
                                 Limpar filtros
                               </button>
@@ -1245,7 +1245,7 @@ export const FinanceModule: React.FC = () => {
                               <button
                                 type="button"
                                 onClick={handleClearAllFilters}
-                                className="px-3 py-1 rounded-lg bg-orange-50 hover:bg-orange-100 text-orange-700 text-xs font-semibold transition-colors cursor-pointer"
+                                className="px-3 py-1 rounded-lg bg-[#f0f5f7] hover:bg-[#f0f5f7] text-[#354b60] text-xs font-semibold transition-colors cursor-pointer"
                               >
                                 Limpar filtros
                               </button>
@@ -1490,7 +1490,7 @@ export const FinanceModule: React.FC = () => {
                         <p className="text-xs text-neutral-600 mt-0.5 leading-relaxed">{rec.description}</p>
                         
                         {prj && (
-                          <p className="text-[11px] text-orange-700 mt-1 flex items-center gap-1 font-medium">
+                          <p className="text-[11px] text-[#354b60] mt-1 flex items-center gap-1 font-medium">
                             <Building2 className="w-3 h-3" />
                             {prj.name}
                           </p>

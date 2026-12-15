@@ -12,7 +12,7 @@ interface AlterarStatusModalProps {
 export const AlterarStatusModal: React.FC<AlterarStatusModalProps> = ({ machine, onClose, onSubmit }) => {
   const [status, setStatus] = useState<MachineStatus>(machine.status);
   const [locationType, setLocationType] = useState<LocationType>(machine.locationType || 'galpao');
-  const [locationName, setLocationName] = useState(machine.locationName || 'Galpão GB Locações (Matriz)');
+  const [locationName, setLocationName] = useState(machine.locationName || 'Galpão SYVO Infra (Matriz)');
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
 
@@ -56,7 +56,7 @@ export const AlterarStatusModal: React.FC<AlterarStatusModalProps> = ({ machine,
     <form onSubmit={handleSubmit} className="flex flex-col h-full overflow-hidden">
       <div className="flex items-center justify-between px-6 py-4 border-b border-neutral-200">
         <div className="flex items-center gap-2.5">
-          <div className="p-2 rounded-lg bg-orange-50 text-orange-600">
+          <div className="p-2 rounded-lg bg-[#f0f5f7] text-[#354b60]">
             <RefreshCw className="w-5 h-5" />
           </div>
           <div>
@@ -146,7 +146,7 @@ export const AlterarStatusModal: React.FC<AlterarStatusModalProps> = ({ machine,
               onChange={e => {
                 const lt = e.target.value as LocationType;
                 setLocationType(lt);
-                if (lt === 'galpao') setLocationName('Galpão GB Locações (Matriz)');
+                if (lt === 'galpao') setLocationName('Galpão SYVO Infra (Matriz)');
                 if (lt === 'oficina') setLocationName('Oficina Mecânica Central');
               }}
               className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs bg-white font-medium text-neutral-900"
@@ -165,7 +165,7 @@ export const AlterarStatusModal: React.FC<AlterarStatusModalProps> = ({ machine,
               required
               value={locationName} 
               onChange={e => setLocationName(e.target.value)}
-              placeholder="Ex: Galpão GB Locações (Matriz)"
+              placeholder="Ex: Galpão SYVO Infra (Matriz)"
               className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs"
             />
           </div>
@@ -184,7 +184,7 @@ export const AlterarStatusModal: React.FC<AlterarStatusModalProps> = ({ machine,
         <button
           type="submit"
           disabled={isSubmitting}
-          className="px-5 py-2 text-xs font-semibold text-white bg-orange-600 hover:bg-orange-700 active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed rounded-lg transition-all shadow-xs flex items-center gap-1.5 cursor-pointer"
+          className="px-5 py-2 text-xs font-semibold text-white bg-[#000819] hover:bg-[#354b60] active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed rounded-lg transition-all shadow-xs flex items-center gap-1.5 cursor-pointer"
         >
           {isSubmitting ? (
             <>

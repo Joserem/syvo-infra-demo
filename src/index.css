@@ -1,25 +1,32 @@
 @import "tailwindcss";
 
 :root {
-  --system-bg: #EFF1F4;
-  --page-bg: var(--system-bg);
-  --sidebar-bg: #111B22;
-  --sidebar-bg-alt: #15212A;
-  --brand-orange: #FF5100;
-  --brand-orange-hover: #E84900;
-  --card-bg: #FFFFFF;
-  --card-border: #E6EDF5;
-  --text-primary: #101828;
-  --text-secondary: #64748B;
+  --brand-navy: #000819;
+  --brand-slate: #354b60;
+  --brand-gray: #7e878f;
+  --brand-bg: #f0f5f7;
+  --brand-white: #ffffff;
+  --brand-black: #000000;
+
+  --system-bg: var(--brand-bg);
+  --page-bg: var(--brand-bg);
+  --sidebar-bg: var(--brand-navy);
+  --sidebar-bg-alt: #0b162c;
+  --brand-primary: var(--brand-navy);
+  --brand-primary-hover: var(--brand-slate);
+  --card-bg: var(--brand-white);
+  --card-border: #d5dde2;
+  --text-primary: var(--brand-black);
+  --text-secondary: var(--brand-gray);
   --finance-green: #0CB889;
   --finance-red: #F43F5E;
-  --op-blue: #3478F6;
+  --op-blue: var(--brand-slate);
   --op-purple: #8B5CF6;
 }
 
 html, body, #root {
-  background-color: var(--system-bg) !important;
-  color: #101828;
+  background-color: var(--brand-bg) !important;
+  color: var(--brand-black);
   font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -30,29 +37,29 @@ html, body, #root {
 
 /* Sidebar flutuante com elevação sem vazamento de sombra para o lado direito */
 .sidebar-floating {
-  background-color: var(--sidebar-bg);
-  box-shadow: -10px 0 16px -6px rgba(0, 0, 0, 0.35), 0 16px 20px -6px rgba(0, 0, 0, 0.3);
+  background-color: var(--brand-navy);
+  box-shadow: -10px 0 16px -6px rgba(0, 8, 25, 0.35), 0 16px 20px -6px rgba(0, 8, 25, 0.3);
 }
 
 /* Recorte curvo da aba ativa da sidebar - 100% integrado à cor do sistema */
 .sidebar-active-cutout {
-  background-color: var(--system-bg) !important;
+  background-color: var(--brand-bg) !important;
   will-change: transform;
 }
 
 .sidebar-active-cutout::before,
 .sidebar-active-cutout::after {
-  background-color: var(--system-bg) !important;
+  background-color: var(--brand-bg) !important;
 }
 
 .sidebar-active-cutout svg,
 .sidebar-active-cutout svg path {
-  color: var(--system-bg) !important;
-  fill: var(--system-bg) !important;
+  color: var(--brand-bg) !important;
+  fill: var(--brand-bg) !important;
 }
 
 /* ============================================================
-   Micro-interações e Animações Fluidas GB Locações
+   Micro-interações e Animações Fluidas SYVO Infra
    ============================================================ */
 
 /* 1. Cards clicáveis com elevação suave */
@@ -63,7 +70,7 @@ html, body, #root {
 }
 .card-hover:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 25px -4px rgba(16, 24, 40, 0.08), 0 4px 6px -2px rgba(16, 24, 40, 0.03);
+  box-shadow: 0 10px 25px -4px rgba(0, 8, 25, 0.08), 0 4px 6px -2px rgba(0, 8, 25, 0.03);
 }
 .card-hover:active {
   transform: translateY(0) scale(0.995);

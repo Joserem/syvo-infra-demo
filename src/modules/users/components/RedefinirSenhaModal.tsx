@@ -160,7 +160,7 @@ export const RedefinirSenhaModal: React.FC<RedefinirSenhaModalProps> = ({
                 placeholder="Mínimo 6 caracteres"
                 value={newPassword}
                 onChange={(e) => setNewPassword(e.target.value)}
-                className="w-full pl-9 pr-10 py-2.5 rounded-xl border border-neutral-200 text-xs text-neutral-900 font-medium focus:border-[#FF5100] focus:ring-2 focus:ring-[#FF5100]/20 outline-none transition-all"
+                className="w-full pl-9 pr-10 py-2.5 rounded-xl border border-neutral-200 text-xs text-neutral-900 font-medium focus:border-[#000819] focus:ring-2 focus:ring-[#354b60]/20 outline-none transition-all"
               />
               <button
                 type="button"
@@ -185,7 +185,7 @@ export const RedefinirSenhaModal: React.FC<RedefinirSenhaModalProps> = ({
                 placeholder="Repita a nova senha"
                 value={confirmPassword}
                 onChange={(e) => setConfirmPassword(e.target.value)}
-                className="w-full pl-9 pr-3 py-2.5 rounded-xl border border-neutral-200 text-xs text-neutral-900 font-medium focus:border-[#FF5100] focus:ring-2 focus:ring-[#FF5100]/20 outline-none transition-all"
+                className="w-full pl-9 pr-3 py-2.5 rounded-xl border border-neutral-200 text-xs text-neutral-900 font-medium focus:border-[#000819] focus:ring-2 focus:ring-[#354b60]/20 outline-none transition-all"
               />
             </div>
           </div>
@@ -209,7 +209,7 @@ export const RedefinirSenhaModal: React.FC<RedefinirSenhaModalProps> = ({
             <button
               type="submit"
               disabled={isSubmitting}
-              className="px-4 py-2 rounded-xl bg-[#FF5100] hover:bg-[#E84900] active:scale-95 text-white text-xs font-bold shadow-xs transition-all flex items-center gap-2 cursor-pointer disabled:opacity-50"
+              className="px-4 py-2 rounded-xl bg-[#000819] hover:bg-[#354b60] active:scale-95 text-white text-xs font-bold shadow-xs transition-all flex items-center gap-2 cursor-pointer disabled:opacity-50"
             >
               <KeyRound className="w-4 h-4" />
               <span>{isSubmitting ? 'Atualizando...' : 'Confirmar Nova Senha'}</span>

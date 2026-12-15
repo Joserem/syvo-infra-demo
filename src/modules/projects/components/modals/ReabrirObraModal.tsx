@@ -56,7 +56,7 @@ export const ReabrirObraModal: React.FC<ReabrirObraModalProps> = ({
         {/* Header */}
         <div className="px-6 py-5 border-b border-neutral-100 flex items-center justify-between bg-neutral-50/50">
           <div className="flex items-center gap-3">
-            <div className="p-2.5 rounded-xl bg-orange-50 text-orange-600 border border-orange-100">
+            <div className="p-2.5 rounded-xl bg-[#f0f5f7] text-[#354b60] border border-[#d5dde2]">
               <RotateCcw className="w-5 h-5" />
             </div>
             <div>
@@ -101,7 +101,7 @@ export const ReabrirObraModal: React.FC<ReabrirObraModalProps> = ({
             <select
               value={targetStatus}
               onChange={(e) => setTargetStatus(e.target.value as ProjectStatus)}
-              className="w-full px-3.5 py-2.5 bg-white border border-neutral-200 rounded-xl text-sm text-neutral-800 focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500 transition-colors"
+              className="w-full px-3.5 py-2.5 bg-white border border-neutral-200 rounded-xl text-sm text-neutral-800 focus:outline-none focus:ring-2 focus:ring-[#354b60]/20 focus:border-[#000819] transition-colors"
             >
               <option value="em_andamento">Em Andamento</option>
               <option value="planejamento">Em Planejamento</option>
@@ -118,7 +118,7 @@ export const ReabrirObraModal: React.FC<ReabrirObraModalProps> = ({
               placeholder="Descreva detalhadamente o motivo da reabertura desta obra..."
               rows={3}
               required
-              className="w-full px-3.5 py-2.5 bg-white border border-neutral-200 rounded-xl text-sm text-neutral-800 placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500 transition-colors resize-none"
+              className="w-full px-3.5 py-2.5 bg-white border border-neutral-200 rounded-xl text-sm text-neutral-800 placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-[#354b60]/20 focus:border-[#000819] transition-colors resize-none"
             />
           </div>
 
@@ -135,7 +135,7 @@ export const ReabrirObraModal: React.FC<ReabrirObraModalProps> = ({
             <button
               type="submit"
               disabled={isSubmitting || !reason.trim()}
-              className="px-4 py-2 bg-orange-600 hover:bg-orange-700 text-white rounded-xl text-xs font-semibold shadow-sm transition-all flex items-center gap-2 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
+              className="px-4 py-2 bg-[#000819] hover:bg-[#354b60] text-white rounded-xl text-xs font-semibold shadow-sm transition-all flex items-center gap-2 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
             >
               {isSubmitting ? (
                 <>

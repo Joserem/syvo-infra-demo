@@ -2,7 +2,8 @@ import React, { useState, useLayoutEffect } from 'react';
 import { motion, useReducedMotion } from 'motion/react';
 import { useApp } from '@/context/AppContext';
 import { PREMIUM_EASING, LOGIN_LOGO_MOVE_DURATION } from '@/shared/animations/motionVariants';
-import logoGb from '@/assets/logogb.jpeg';
+import logoInfra from '@/assets/logoinfra.png';
+import { BRAND } from '@/brand';
 
 export const LoginDashboardTransition: React.FC = () => {
   const { 
@@ -83,9 +84,9 @@ export const LoginDashboardTransition: React.FC = () => {
       className="fixed inset-0 pointer-events-none z-50 overflow-hidden select-none"
       aria-hidden="true"
     >
-      {/* 1. Transição de fundo: Fundo quente do login dissipa suavemente para o fundo do sistema (#EFF1F4) */}
+      {/* 1. Transição de fundo: Fundo do login dissipa suavemente para o fundo do sistema (#f0f5f7) */}
       <motion.div
-        className="absolute inset-0 bg-stone-50/70"
+        className="absolute inset-0 bg-[#f0f5f7]/80"
         initial={{ opacity: 1 }}
         animate={{ opacity: 0 }}
         transition={{
@@ -94,20 +95,19 @@ export const LoginDashboardTransition: React.FC = () => {
         }}
       >
         <div 
-          className="absolute inset-0 bg-[radial-gradient(ellipse_80%_60%_at_50%_-15%,rgba(253,135,4,0.06),transparent)]" 
+          className="absolute inset-0 bg-[radial-gradient(ellipse_80%_60%_at_50%_-15%,rgba(53,75,96,0.08),transparent)]" 
         />
       </motion.div>
 
       {/* 2. Logo em Shared Element Transition (Sem duplicações, conservando proporção e ancorando perfeitamente) */}
       <motion.div
-        className="fixed rounded-2xl bg-neutral-950 flex items-center justify-center overflow-hidden border shadow-lg shadow-black/25 z-50 will-change-transform"
+        className="fixed rounded-2xl bg-[#000819] flex items-center justify-center overflow-hidden shadow-lg shadow-black/25 z-50 will-change-transform"
         initial={{
           top: loginTransitionStartRect.top,
           left: loginTransitionStartRect.left,
           width: loginTransitionStartRect.width,
           height: loginTransitionStartRect.height,
           padding: 8,
-          borderColor: 'rgb(38 38 38)', // neutral-800
         }}
         animate={{
           top: finalDest.top,
@@ -115,7 +115,6 @@ export const LoginDashboardTransition: React.FC = () => {
           width: finalDest.width,
           height: finalDest.height,
           padding: 0,
-          borderColor: 'rgba(255, 255, 255, 0.05)', // border-white/5 na sidebar
         }}
         transition={{
           duration: LOGIN_LOGO_MOVE_DURATION,
@@ -126,8 +125,8 @@ export const LoginDashboardTransition: React.FC = () => {
         }}
       >
         <img
-          src={logoGb}
-          alt="GB Locações"
+          src={logoInfra}
+          alt={BRAND.name}
           className="w-full h-full object-contain pointer-events-none select-none"
           style={{
             maxWidth: '100%',

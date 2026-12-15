@@ -107,7 +107,7 @@ export const DesignarOperadorModal: React.FC<DesignarOperadorModalProps> = ({
         {/* Header */}
         <div className="px-6 py-5 border-b border-neutral-100 flex items-center justify-between bg-neutral-50/50">
           <div className="flex items-center gap-3">
-            <div className="p-2.5 rounded-xl bg-orange-50 text-orange-600 border border-orange-100">
+            <div className="p-2.5 rounded-xl bg-[#f0f5f7] text-[#354b60] border border-[#d5dde2]">
               <UserCheck className="w-5 h-5" />
             </div>
             <div>
@@ -196,7 +196,7 @@ export const DesignarOperadorModal: React.FC<DesignarOperadorModalProps> = ({
                   <select
                     value={selectedTeamAllocId}
                     onChange={(e) => setSelectedTeamAllocId(e.target.value)}
-                    className="w-full px-3.5 py-2.5 bg-white border border-neutral-200 rounded-xl text-sm text-neutral-800 focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500 transition-colors"
+                    className="w-full px-3.5 py-2.5 bg-white border border-neutral-200 rounded-xl text-sm text-neutral-800 focus:outline-none focus:ring-2 focus:ring-[#354b60]/20 focus:border-[#000819] transition-colors"
                   >
                     <option value="">Selecione um colaborador...</option>
                     {projectTeam.map((member) => (
@@ -225,7 +225,7 @@ export const DesignarOperadorModal: React.FC<DesignarOperadorModalProps> = ({
                   <select
                     value={selectedMachineAllocId}
                     onChange={(e) => setSelectedMachineAllocId(e.target.value)}
-                    className="w-full px-3.5 py-2.5 bg-white border border-neutral-200 rounded-xl text-sm text-neutral-800 focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500 transition-colors"
+                    className="w-full px-3.5 py-2.5 bg-white border border-neutral-200 rounded-xl text-sm text-neutral-800 focus:outline-none focus:ring-2 focus:ring-[#354b60]/20 focus:border-[#000819] transition-colors"
                   >
                     <option value="">Selecione uma máquina...</option>
                     {projectMachines.map((m) => (
@@ -252,7 +252,7 @@ export const DesignarOperadorModal: React.FC<DesignarOperadorModalProps> = ({
                 onChange={(e) => setNotes(e.target.value)}
                 placeholder="Ex: Turno diurno, operador titular ou substituição..."
                 rows={2}
-                className="w-full px-3.5 py-2.5 bg-white border border-neutral-200 rounded-xl text-sm text-neutral-800 placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500 transition-colors resize-none"
+                className="w-full px-3.5 py-2.5 bg-white border border-neutral-200 rounded-xl text-sm text-neutral-800 placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-[#354b60]/20 focus:border-[#000819] transition-colors resize-none"
               />
             </div>
 
@@ -282,7 +282,7 @@ export const DesignarOperadorModal: React.FC<DesignarOperadorModalProps> = ({
                 <button
                   type="submit"
                   disabled={isSubmitting || (isFromMachine ? !selectedTeamAllocId : !selectedMachineAllocId)}
-                  className="px-4 py-2 bg-orange-600 hover:bg-orange-700 text-white rounded-xl text-xs font-medium shadow-sm transition-all flex items-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
+                  className="px-4 py-2 bg-[#000819] hover:bg-[#354b60] text-white rounded-xl text-xs font-medium shadow-sm transition-all flex items-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
                 >
                   {isSubmitting ? (
                     <>

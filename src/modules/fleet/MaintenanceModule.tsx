@@ -383,13 +383,13 @@ export const MaintenanceModule: React.FC = () => {
             className="p-2.5 text-neutral-600 hover:text-neutral-900 hover:bg-neutral-100 rounded-xl transition-colors cursor-pointer border border-neutral-200"
             title="Recarregar dados"
           >
-            <RefreshCw className={`w-4 h-4 ${isLoadingMaintenances ? 'animate-spin text-[#FF5100]' : ''}`} />
+            <RefreshCw className={`w-4 h-4 ${isLoadingMaintenances ? 'animate-spin text-[#354b60]' : ''}`} />
           </button>
 
           {canManage && (
             <button
               onClick={() => openModal('nova_manutencao')}
-              className="flex-1 sm:flex-none justify-center px-5 py-2.5 bg-[#FF5100] hover:bg-[#E84900] active:scale-95 text-white rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2 transition-all shadow-xs cursor-pointer"
+              className="flex-1 sm:flex-none justify-center px-5 py-2.5 bg-[#000819] hover:bg-[#354b60] active:scale-95 text-white rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2 transition-all shadow-xs cursor-pointer"
             >
               <Plus className="w-4 h-4 stroke-[2.5]" />
               <span>Registrar Manutenção</span>
@@ -420,12 +420,12 @@ export const MaintenanceModule: React.FC = () => {
 
         {/* Manutenções em andamento */}
         <div className="bg-white p-4 sm:p-5 rounded-2xl border border-neutral-200/80 shadow-xs flex items-center gap-3.5">
-          <div className="w-11 h-11 rounded-xl bg-orange-50 text-[#FF5100] flex items-center justify-center shrink-0">
+          <div className="w-11 h-11 rounded-xl bg-[#f0f5f7] text-[#354b60] flex items-center justify-center shrink-0">
             <Clock className="w-5 h-5" />
           </div>
           <div>
             <p className="text-[11px] font-semibold text-neutral-500 uppercase tracking-wider">Em Andamento</p>
-            <p className="text-xl sm:text-2xl font-bold text-[#FF5100] font-mono mt-0.5">
+            <p className="text-xl sm:text-2xl font-bold text-[#354b60] font-mono mt-0.5">
               {summary.ongoingMaintenances}
             </p>
           </div>
@@ -464,7 +464,7 @@ export const MaintenanceModule: React.FC = () => {
           onClick={() => setActiveView('os')}
           className={`px-4 py-2.5 rounded-t-lg transition-colors whitespace-nowrap cursor-pointer relative flex items-center gap-2 ${
             activeView === 'os'
-              ? 'text-[#FF5100] font-bold bg-orange-50/40'
+              ? 'text-[#354b60] font-bold bg-[#f0f5f7]/40'
               : 'text-neutral-600 hover:text-neutral-900 hover:bg-neutral-50'
           }`}
         >
@@ -476,7 +476,7 @@ export const MaintenanceModule: React.FC = () => {
           {activeView === 'os' && (
             <motion.div
               layoutId="maintenance-view-indicator"
-              className="absolute bottom-0 left-0 right-0 h-0.5 bg-[#FF5100]"
+              className="absolute bottom-0 left-0 right-0 h-0.5 bg-[#000819]"
               transition={tabIndicatorTransition}
             />
           )}
@@ -486,7 +486,7 @@ export const MaintenanceModule: React.FC = () => {
           onClick={() => setActiveView('custos')}
           className={`px-4 py-2.5 rounded-t-lg transition-colors whitespace-nowrap cursor-pointer relative flex items-center gap-2 ${
             activeView === 'custos'
-              ? 'text-[#FF5100] font-bold bg-orange-50/40'
+              ? 'text-[#354b60] font-bold bg-[#f0f5f7]/40'
               : 'text-neutral-600 hover:text-neutral-900 hover:bg-neutral-50'
           }`}
         >
@@ -498,7 +498,7 @@ export const MaintenanceModule: React.FC = () => {
           {activeView === 'custos' && (
             <motion.div
               layoutId="maintenance-view-indicator"
-              className="absolute bottom-0 left-0 right-0 h-0.5 bg-[#FF5100]"
+              className="absolute bottom-0 left-0 right-0 h-0.5 bg-[#000819]"
               transition={tabIndicatorTransition}
             />
           )}
@@ -520,7 +520,7 @@ export const MaintenanceModule: React.FC = () => {
               placeholder={activeView === 'os' ? "Buscar por OS (ex: OS-2026-001), máquina, oficina, técnico ou descrição..." : "Buscar máquina por código, modelo, categoria..."}
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
-              className="w-full pl-9 pr-4 py-2.5 rounded-xl border border-neutral-200 text-xs text-neutral-900 placeholder:text-neutral-400 focus:border-[#FF5100] outline-none transition-all"
+              className="w-full pl-9 pr-4 py-2.5 rounded-xl border border-neutral-200 text-xs text-neutral-900 placeholder:text-neutral-400 focus:border-[#000819] outline-none transition-all"
             />
           </div>
 
@@ -622,7 +622,7 @@ export const MaintenanceModule: React.FC = () => {
                     {isLoadingMaintenances && maintenances.length === 0 ? (
                       <tr>
                         <td colSpan={9} className="py-12 text-center text-neutral-400">
-                          <div className="w-8 h-8 border-2 border-orange-500/30 border-t-orange-500 rounded-full animate-spin mx-auto mb-2" />
+                          <div className="w-8 h-8 border-2 border-[#000819]/30 border-t-[#000819] rounded-full animate-spin mx-auto mb-2" />
                           <p className="font-semibold text-xs">Carregando ordens de serviço do servidor...</p>
                         </td>
                       </tr>
@@ -646,7 +646,7 @@ export const MaintenanceModule: React.FC = () => {
                           <tr key={mt.id} className="hover:bg-neutral-50/80 transition-colors group">
                             {/* Código OS */}
                             <td className="py-3.5 px-4 sm:px-6 font-mono font-bold text-neutral-900 whitespace-nowrap">
-                              <span className="text-[#FF5100]">
+                              <span className="text-[#354b60]">
                                 {mt.code || mt.maintenanceCode || 'OS-—'}
                               </span>
                               {mt.requiresMachineStop && (
@@ -665,7 +665,7 @@ export const MaintenanceModule: React.FC = () => {
                             <td className="py-3.5 px-4">
                               <button
                                 onClick={() => setSelectedMachineId(mt.machineId)}
-                                className="text-left group-hover:text-[#FF5100] transition-colors cursor-pointer"
+                                className="text-left group-hover:text-[#354b60] transition-colors cursor-pointer"
                               >
                                 <span className="font-mono font-bold text-[11px] text-neutral-600 bg-neutral-100 px-1.5 py-0.5 rounded mr-1.5">
                                   {mt.machineCode || mach?.code || 'MÁQ'}
@@ -846,7 +846,7 @@ export const MaintenanceModule: React.FC = () => {
                   </div>
                 )}
 
-                <span>GB Locações • Gestão de Equipamentos</span>
+                <span>SYVO Infra • Gestão de Equipamentos</span>
               </div>
             </motion.div>
           ) : (
@@ -906,7 +906,7 @@ export const MaintenanceModule: React.FC = () => {
                       {isLoadingCosts ? (
                         <tr>
                           <td colSpan={9} className="py-12 text-center text-neutral-400">
-                            <div className="w-8 h-8 border-2 border-orange-500/30 border-t-orange-500 rounded-full animate-spin mx-auto mb-2" />
+                            <div className="w-8 h-8 border-2 border-[#000819]/30 border-t-[#000819] rounded-full animate-spin mx-auto mb-2" />
                             <p className="font-semibold text-xs">Calculando consolidação de custos por máquina...</p>
                           </td>
                         </tr>
@@ -952,7 +952,7 @@ export const MaintenanceModule: React.FC = () => {
                               <div className="flex items-center justify-end gap-1.5">
                                 <button
                                   onClick={() => setSelectedMachineId(m.machineId)}
-                                  className="px-2.5 py-1 text-xs text-neutral-700 hover:text-orange-600 font-semibold rounded bg-neutral-100 hover:bg-neutral-200 transition-colors cursor-pointer inline-flex items-center gap-1"
+                                  className="px-2.5 py-1 text-xs text-neutral-700 hover:text-[#354b60] font-semibold rounded bg-neutral-100 hover:bg-neutral-200 transition-colors cursor-pointer inline-flex items-center gap-1"
                                   title="Ver ficha técnica da máquina"
                                 >
                                   <span>Ficha</span>
@@ -963,7 +963,7 @@ export const MaintenanceModule: React.FC = () => {
                                     setMachineFilter(m.machineId);
                                     setActiveView('os');
                                   }}
-                                  className="px-2.5 py-1 text-xs text-orange-700 hover:text-orange-800 font-semibold rounded bg-orange-50 hover:bg-orange-100 transition-colors cursor-pointer inline-flex items-center gap-1"
+                                  className="px-2.5 py-1 text-xs text-[#354b60] hover:text-[#000819] font-semibold rounded bg-[#f0f5f7] hover:bg-[#f0f5f7] transition-colors cursor-pointer inline-flex items-center gap-1"
                                   title="Filtrar ordens de serviço deste ativo"
                                 >
                                   <span>Ver OS</span>
@@ -1003,7 +1003,7 @@ export const MaintenanceModule: React.FC = () => {
 
                 <div className="px-6 py-3.5 bg-neutral-50/50 border-t border-neutral-100 flex items-center justify-between text-xs text-neutral-500">
                   <span>Valores consolidados a partir dos registros de manutenções cadastrados</span>
-                  <span>GB Locações • Gestão de Equipamentos</span>
+                  <span>SYVO Infra • Gestão de Equipamentos</span>
                 </div>
               </div>
             </motion.div>

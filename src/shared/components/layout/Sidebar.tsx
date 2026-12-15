@@ -16,7 +16,8 @@ import { useApp } from '@/context/AppContext';
 import { ActiveNavTab } from '@/shared/types';
 import { canManageUsers } from '@/shared/security/permissions';
 import { sidebarSpringTransition, PREMIUM_EASING } from '@/shared/animations/motionVariants';
-import logoGb from '@/assets/logogb.jpeg';
+import logoInfra from '@/assets/logoinfra.png';
+import { BRAND } from '@/brand';
 
 interface NavItemConfig {
   id: ActiveNavTab;
@@ -157,18 +158,18 @@ export const Sidebar: React.FC = () => {
         <button
           id="brand-logo-desktop"
           onClick={() => handleNavClick('overview')}
-          className="w-12 h-12 rounded-2xl overflow-hidden bg-neutral-950 flex items-center justify-center shadow-md shadow-black/30 hover:scale-105 active:scale-95 transition-all cursor-pointer border border-white/5"
-          title="GB Locações - Início"
-          aria-label="GB Locações - Início"
+          className="w-12 h-12 rounded-2xl overflow-hidden bg-[#000819] flex items-center justify-center hover:scale-105 active:scale-95 transition-all cursor-pointer outline-none focus:outline-none focus-visible:ring-2 focus-visible:ring-white/40"
+          title={`${BRAND.name} - Início`}
+          aria-label={`${BRAND.name} - Início`}
           style={{
             opacity: isLoginTransitioning ? 0 : 1,
             transition: 'opacity 0.15s ease-out',
           }}
         >
           <img 
-            src={logoGb} 
-            alt="GB Locações" 
-            className="w-full h-full object-cover"
+            src={logoInfra} 
+            alt={BRAND.name} 
+            className="w-full h-full object-contain"
           />
         </button>
       </div>
@@ -189,14 +190,14 @@ export const Sidebar: React.FC = () => {
               <button
                 id={`sidebar-nav-${item.id}`}
                 onClick={() => handleNavClick(item.id)}
-                className="w-full h-13 flex items-center justify-center relative z-20 group transition-all cursor-pointer active:scale-95"
+                className="w-full h-13 flex items-center justify-center relative z-20 group transition-all cursor-pointer active:scale-95 outline-none focus:outline-none focus-visible:ring-2 focus-visible:ring-white/40 rounded-xl"
                 aria-label={item.label}
               >
                 <Icon 
                   className={`w-6 h-6 transition-all duration-300 ease-out ${
                     isActive 
-                      ? 'text-[#FF5100] stroke-[2.3] scale-110' 
-                      : 'text-[#8A99A8] hover:text-white stroke-[1.8] group-hover:scale-105'
+                      ? 'text-[#000819] stroke-[2.3] scale-110' 
+                      : 'text-[#7e878f] group-hover:text-white stroke-[1.8] group-hover:scale-105'
                   }`} 
                 />
 
@@ -224,14 +225,14 @@ export const Sidebar: React.FC = () => {
             <button
               id="sidebar-nav-users"
               onClick={() => handleNavClick('users')}
-              className="w-full h-13 flex items-center justify-center relative z-20 group transition-all cursor-pointer active:scale-95"
+              className="w-full h-13 flex items-center justify-center relative z-20 group transition-all cursor-pointer active:scale-95 outline-none focus:outline-none focus-visible:ring-2 focus-visible:ring-white/40 rounded-xl"
               aria-label="Gestão de Usuários"
             >
               <UserCog 
                 className={`w-6 h-6 transition-all duration-300 ease-out ${
                   isUsersActive 
-                    ? 'text-[#FF5100] stroke-[2.3] scale-110' 
-                    : 'text-[#8A99A8] hover:text-white stroke-[1.8] group-hover:scale-105'
+                    ? 'text-[#000819] stroke-[2.3] scale-110' 
+                    : 'text-[#7e878f] group-hover:text-white stroke-[1.8] group-hover:scale-105'
                 }`} 
               />
 
@@ -252,7 +253,7 @@ export const Sidebar: React.FC = () => {
         <button
           id="sidebar-logout-btn"
           onClick={logout}
-          className="w-11 h-11 flex items-center justify-center rounded-xl text-[#8A99A8] hover:text-rose-400 hover:bg-white/5 active:scale-95 transition-all cursor-pointer relative group"
+          className="w-11 h-11 flex items-center justify-center rounded-xl text-[#7e878f] hover:text-rose-400 hover:bg-white/5 active:scale-95 transition-all cursor-pointer relative group outline-none focus:outline-none focus-visible:ring-2 focus-visible:ring-white/40"
           title="Sair do sistema"
           aria-label="Sair do sistema"
         >

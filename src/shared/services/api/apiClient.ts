@@ -1,5 +1,5 @@
 /**
- * GB Locações - Centralized API Client
+ * SYVO Infra - Centralized API Client
  * 
  * Camada de integração HTTP com o backend em Go e PostgreSQL.
  * Gerencia access tokens em memória, cookies HttpOnly de refresh token,

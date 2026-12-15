@@ -70,7 +70,7 @@ export const AlocarMaquinaModal: React.FC<AlocarMaquinaModalProps> = ({
         {/* Header */}
         <div className="px-6 py-5 border-b border-neutral-100 flex items-center justify-between bg-neutral-50/50">
           <div className="flex items-center gap-3">
-            <div className="p-2.5 rounded-xl bg-orange-50 text-orange-600 border border-orange-100">
+            <div className="p-2.5 rounded-xl bg-[#f0f5f7] text-[#354b60] border border-[#d5dde2]">
               <Truck className="w-5 h-5" />
             </div>
             <div>
@@ -116,7 +116,7 @@ export const AlocarMaquinaModal: React.FC<AlocarMaquinaModalProps> = ({
                 <select
                   value={selectedMachineId}
                   onChange={(e) => setSelectedMachineId(e.target.value)}
-                  className="w-full px-3 py-2.5 text-xs bg-white border border-neutral-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500 transition-all font-medium text-neutral-800"
+                  className="w-full px-3 py-2.5 text-xs bg-white border border-neutral-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#354b60]/20 focus:border-[#000819] transition-all font-medium text-neutral-800"
                   required
                 >
                   {availableMachines.map((m) => (
@@ -156,7 +156,7 @@ export const AlocarMaquinaModal: React.FC<AlocarMaquinaModalProps> = ({
                     <select
                       value={selectedOperatorId}
                       onChange={(e) => setSelectedOperatorId(e.target.value)}
-                      className="w-full px-3 py-2.5 text-xs bg-white border border-neutral-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500 transition-all font-medium text-neutral-800"
+                      className="w-full px-3 py-2.5 text-xs bg-white border border-neutral-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#354b60]/20 focus:border-[#000819] transition-all font-medium text-neutral-800"
                     >
                       <option value="">Nenhum operador designado no momento</option>
                       {projectTeam.map((op) => (
@@ -186,7 +186,7 @@ export const AlocarMaquinaModal: React.FC<AlocarMaquinaModalProps> = ({
                   <select
                     value={selectedOperatorId}
                     onChange={(e) => setSelectedOperatorId(e.target.value)}
-                    className="w-full px-3 py-2.5 text-xs bg-white border border-neutral-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500 transition-all font-medium text-neutral-800"
+                    className="w-full px-3 py-2.5 text-xs bg-white border border-neutral-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#354b60]/20 focus:border-[#000819] transition-all font-medium text-neutral-800"
                   >
                     <option value="">Nenhum operador designado no momento</option>
                     {availableOperators.map((op) => (
@@ -208,7 +208,7 @@ export const AlocarMaquinaModal: React.FC<AlocarMaquinaModalProps> = ({
                   onChange={(e) => setNotes(e.target.value)}
                   placeholder="Ex: Mobilizada para frente de terraplenagem do setor norte..."
                   rows={2}
-                  className="w-full px-3 py-2 text-xs bg-white border border-neutral-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500 transition-all placeholder:text-neutral-400 resize-none"
+                  className="w-full px-3 py-2 text-xs bg-white border border-neutral-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#354b60]/20 focus:border-[#000819] transition-all placeholder:text-neutral-400 resize-none"
                 />
               </div>
             </>
@@ -228,7 +228,7 @@ export const AlocarMaquinaModal: React.FC<AlocarMaquinaModalProps> = ({
               <button
                 type="submit"
                 disabled={isSubmitting || !selectedMachineId}
-                className="px-5 py-2 text-xs font-bold text-white bg-orange-600 hover:bg-orange-700 active:scale-95 disabled:opacity-50 disabled:pointer-events-none rounded-xl transition-all shadow-xs flex items-center gap-1.5 cursor-pointer"
+                className="px-5 py-2 text-xs font-bold text-white bg-[#000819] hover:bg-[#354b60] active:scale-95 disabled:opacity-50 disabled:pointer-events-none rounded-xl transition-all shadow-xs flex items-center gap-1.5 cursor-pointer"
               >
                 {isSubmitting ? (
                   <>

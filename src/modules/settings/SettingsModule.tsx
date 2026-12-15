@@ -3,7 +3,7 @@ import { UsersModule } from '@/modules/users';
 
 /**
  * SettingsModule foi integralmente substituído pelo módulo moderno de Gestão de Usuários e Acessos,
- * conforme especificação técnica da GB Locações.
+ * conforme especificação técnica da SYVO Infra.
  */
 export const SettingsModule: React.FC = () => {
   return <UsersModule />;

@@ -113,7 +113,7 @@ export const FinalizarObraModal: React.FC<FinalizarObraModalProps> = ({
         <div className="p-6 overflow-y-auto space-y-4 flex-1">
           {isLoading ? (
             <div className="py-12 flex flex-col items-center justify-center gap-3 text-neutral-500">
-              <Loader2 className="w-8 h-8 animate-spin text-orange-600" />
+              <Loader2 className="w-8 h-8 animate-spin text-[#354b60]" />
               <p className="text-xs">Verificando pendências de alocação da obra...</p>
             </div>
           ) : errorMessage ? (
@@ -204,7 +204,7 @@ export const FinalizarObraModal: React.FC<FinalizarObraModalProps> = ({
                         <button
                           type="button"
                           onClick={loadCompletionCheck}
-                          className="text-xs text-orange-600 hover:text-orange-700 flex items-center gap-1 font-medium cursor-pointer"
+                          className="text-xs text-[#354b60] hover:text-[#000819] flex items-center gap-1 font-medium cursor-pointer"
                         >
                           <RefreshCw className="w-3 h-3" /> Atualizar
                         </button>
@@ -234,7 +234,7 @@ export const FinalizarObraModal: React.FC<FinalizarObraModalProps> = ({
                                 <button
                                   type="button"
                                   onClick={() => onRequestTransferMachine(m)}
-                                  className="px-2.5 py-1 text-[11px] font-semibold text-orange-700 bg-orange-50 hover:bg-orange-100 rounded-lg transition-colors cursor-pointer"
+                                  className="px-2.5 py-1 text-[11px] font-semibold text-[#354b60] bg-[#f0f5f7] hover:bg-[#f0f5f7] rounded-lg transition-colors cursor-pointer"
                                 >
                                   Transferir
                                 </button>
@@ -256,7 +256,7 @@ export const FinalizarObraModal: React.FC<FinalizarObraModalProps> = ({
                         <button
                           type="button"
                           onClick={loadCompletionCheck}
-                          className="text-xs text-orange-600 hover:text-orange-700 flex items-center gap-1 font-medium cursor-pointer"
+                          className="text-xs text-[#354b60] hover:text-[#000819] flex items-center gap-1 font-medium cursor-pointer"
                         >
                           <RefreshCw className="w-3 h-3" /> Atualizar
                         </button>
@@ -287,7 +287,7 @@ export const FinalizarObraModal: React.FC<FinalizarObraModalProps> = ({
                                 <button
                                   type="button"
                                   onClick={() => onRequestTransferTeam(t)}
-                                  className="px-2.5 py-1 text-[11px] font-semibold text-orange-700 bg-orange-50 hover:bg-orange-100 rounded-lg transition-colors cursor-pointer"
+                                  className="px-2.5 py-1 text-[11px] font-semibold text-[#354b60] bg-[#f0f5f7] hover:bg-[#f0f5f7] rounded-lg transition-colors cursor-pointer"
                                 >
                                   Transferir
                                 </button>

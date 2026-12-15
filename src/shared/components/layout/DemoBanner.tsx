@@ -18,7 +18,7 @@ export const DemoBanner: React.FC = () => {
       className="w-full shrink-0 bg-stone-900 text-stone-200 border-b border-stone-800 px-3 sm:px-6 py-1.5 flex items-center justify-between gap-3 text-xs z-40"
     >
       <div className="flex items-center gap-2 min-w-0">
-        <span className="inline-block w-1.5 h-1.5 rounded-full bg-amber-400 shrink-0" />
+        <span className="inline-block w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0" />
         <span className="truncate font-medium tracking-tight">
           Ambiente de demonstração · dados fictícios
         </span>

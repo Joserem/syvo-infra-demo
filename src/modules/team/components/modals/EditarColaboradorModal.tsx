@@ -143,7 +143,7 @@ export const EditarColaboradorModal: React.FC<EditarColaboradorModalProps> = ({
       {/* Header */}
       <div className="flex items-center justify-between px-6 py-4 border-b border-neutral-200 shrink-0">
         <div className="flex items-center gap-2.5">
-          <div className="p-2 rounded-lg bg-orange-50 text-orange-600">
+          <div className="p-2 rounded-lg bg-[#f0f5f7] text-[#354b60]">
             <Users className="w-5 h-5" />
           </div>
           <div>
@@ -176,7 +176,7 @@ export const EditarColaboradorModal: React.FC<EditarColaboradorModalProps> = ({
         {/* Seção 1: Dados Principais */}
         <div className="space-y-3">
           <div className="flex items-center gap-2 text-xs font-bold text-neutral-900 border-b border-neutral-100 pb-1.5">
-            <User className="w-4 h-4 text-orange-600" />
+            <User className="w-4 h-4 text-[#354b60]" />
             <span>1. Informações Principais</span>
           </div>
 
@@ -188,7 +188,7 @@ export const EditarColaboradorModal: React.FC<EditarColaboradorModalProps> = ({
                 type="text" 
                 value={name} 
                 onChange={e => setName(e.target.value)}
-                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs font-semibold text-neutral-900 outline-none focus:border-orange-500"
+                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs font-semibold text-neutral-900 outline-none focus:border-[#000819]"
               />
             </div>
 
@@ -229,7 +229,7 @@ export const EditarColaboradorModal: React.FC<EditarColaboradorModalProps> = ({
                 placeholder="(00) 00000-0000"
                 value={phone} 
                 onChange={e => setPhone(e.target.value)}
-                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs outline-none focus:border-orange-500"
+                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs outline-none focus:border-[#000819]"
               />
             </div>
 
@@ -237,10 +237,10 @@ export const EditarColaboradorModal: React.FC<EditarColaboradorModalProps> = ({
               <label className="block text-neutral-600 font-medium mb-1">E-mail</label>
               <input 
                 type="email" 
-                placeholder="nome@gblocacoes.com.br"
+                placeholder="nome@syvoinfra.example.com"
                 value={email} 
                 onChange={e => setEmail(e.target.value)}
-                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs outline-none focus:border-orange-500"
+                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs outline-none focus:border-[#000819]"
               />
             </div>
           </div>
@@ -249,7 +249,7 @@ export const EditarColaboradorModal: React.FC<EditarColaboradorModalProps> = ({
         {/* Seção 2: Dados Pessoais & Contratuais */}
         <div className="space-y-3">
           <div className="flex items-center gap-2 text-xs font-bold text-neutral-900 border-b border-neutral-100 pb-1.5">
-            <FileText className="w-4 h-4 text-orange-600" />
+            <FileText className="w-4 h-4 text-[#354b60]" />
             <span>2. Dados Pessoais e Contratuais</span>
           </div>
 
@@ -261,7 +261,7 @@ export const EditarColaboradorModal: React.FC<EditarColaboradorModalProps> = ({
                 placeholder="000.000.000-00"
                 value={cpf} 
                 onChange={e => handleCpfChange(e.target.value)}
-                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs outline-none focus:border-orange-500 font-mono"
+                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs outline-none focus:border-[#000819] font-mono"
               />
             </div>
 
@@ -271,7 +271,7 @@ export const EditarColaboradorModal: React.FC<EditarColaboradorModalProps> = ({
                 type="date" 
                 value={admissionDate} 
                 onChange={e => setAdmissionDate(e.target.value)}
-                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs outline-none focus:border-orange-500"
+                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs outline-none focus:border-[#000819]"
               />
             </div>
           </div>
@@ -280,7 +280,7 @@ export const EditarColaboradorModal: React.FC<EditarColaboradorModalProps> = ({
         {/* Seção 3: Dados de Pagamento (Chave Pix) */}
         <div className="space-y-3">
           <div className="flex items-center gap-2 text-xs font-bold text-neutral-900 border-b border-neutral-100 pb-1.5">
-            <CreditCard className="w-4 h-4 text-orange-600" />
+            <CreditCard className="w-4 h-4 text-[#354b60]" />
             <span>3. Dados de Pagamento / Chave Pix</span>
           </div>
 
@@ -307,7 +307,7 @@ export const EditarColaboradorModal: React.FC<EditarColaboradorModalProps> = ({
                 placeholder="Informe a chave Pix"
                 value={pixKey}
                 onChange={e => setPixKey(e.target.value)}
-                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs font-mono outline-none focus:border-orange-500"
+                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs font-mono outline-none focus:border-[#000819]"
               />
             </div>
 
@@ -318,7 +318,7 @@ export const EditarColaboradorModal: React.FC<EditarColaboradorModalProps> = ({
                 placeholder="Nome do titular"
                 value={pixHolderName}
                 onChange={e => setPixHolderName(e.target.value)}
-                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs outline-none focus:border-orange-500"
+                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs outline-none focus:border-[#000819]"
               />
             </div>
           </div>
@@ -327,7 +327,7 @@ export const EditarColaboradorModal: React.FC<EditarColaboradorModalProps> = ({
         {/* Seção 4: Habilitações e CNH */}
         <div className="space-y-3">
           <div className="flex items-center gap-2 text-xs font-bold text-neutral-900 border-b border-neutral-100 pb-1.5">
-            <ShieldCheck className="w-4 h-4 text-orange-600" />
+            <ShieldCheck className="w-4 h-4 text-[#354b60]" />
             <span>4. Habilitações e Documentos Técnicos</span>
           </div>
 
@@ -339,7 +339,7 @@ export const EditarColaboradorModal: React.FC<EditarColaboradorModalProps> = ({
                 placeholder="Ex.: 12345678900"
                 value={cnhNumber}
                 onChange={e => setCnhNumber(e.target.value)}
-                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs font-mono outline-none focus:border-orange-500"
+                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs font-mono outline-none focus:border-[#000819]"
               />
             </div>
 
@@ -350,7 +350,7 @@ export const EditarColaboradorModal: React.FC<EditarColaboradorModalProps> = ({
                 placeholder="Ex.: B, C, D ou E"
                 value={cnhCategory}
                 onChange={e => setCnhCategory(e.target.value.toUpperCase())}
-                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs font-mono uppercase outline-none focus:border-orange-500"
+                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs font-mono uppercase outline-none focus:border-[#000819]"
               />
             </div>
 
@@ -360,7 +360,7 @@ export const EditarColaboradorModal: React.FC<EditarColaboradorModalProps> = ({
                 type="date"
                 value={cnhExpiry}
                 onChange={e => setCnhExpiry(e.target.value)}
-                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs outline-none focus:border-orange-500"
+                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs outline-none focus:border-[#000819]"
               />
             </div>
 
@@ -373,7 +373,7 @@ export const EditarColaboradorModal: React.FC<EditarColaboradorModalProps> = ({
                 placeholder="Ex.: NR-11, NR-12, NR-18, Operador de Retroescavadeira"
                 value={certificationsInput}
                 onChange={e => setCertificationsInput(e.target.value)}
-                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs outline-none focus:border-orange-500"
+                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs outline-none focus:border-[#000819]"
               />
             </div>
           </div>
@@ -387,7 +387,7 @@ export const EditarColaboradorModal: React.FC<EditarColaboradorModalProps> = ({
             placeholder="Anotações internas sobre o colaborador..."
             value={notes} 
             onChange={e => setNotes(e.target.value)}
-            className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs outline-none focus:border-orange-500 resize-none"
+            className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs outline-none focus:border-[#000819] resize-none"
           />
         </div>
       </div>
@@ -405,7 +405,7 @@ export const EditarColaboradorModal: React.FC<EditarColaboradorModalProps> = ({
         <button
           type="submit"
           disabled={isSubmitting}
-          className="px-5 py-2 text-xs font-semibold text-white bg-orange-600 hover:bg-orange-700 rounded-lg transition-colors shadow-xs cursor-pointer active:scale-95 disabled:opacity-50 flex items-center gap-1.5"
+          className="px-5 py-2 text-xs font-semibold text-white bg-[#000819] hover:bg-[#354b60] rounded-lg transition-colors shadow-xs cursor-pointer active:scale-95 disabled:opacity-50 flex items-center gap-1.5"
         >
           {isSubmitting ? (
             <>

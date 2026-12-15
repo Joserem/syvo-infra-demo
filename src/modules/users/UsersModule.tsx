@@ -61,7 +61,7 @@ export const UsersModule: React.FC = () => {
           </div>
           <h2 className="text-xl font-bold text-neutral-900">Acesso Restrito</h2>
           <p className="text-xs text-neutral-600 leading-relaxed">
-            Apenas usuários com perfil de <strong className="text-neutral-900">Administrador</strong> possuem autorização para visualizar e gerenciar os usuários e credenciais do sistema GB Locações.
+            Apenas usuários com perfil de <strong className="text-neutral-900">Administrador</strong> possuem autorização para visualizar e gerenciar os usuários e credenciais do sistema SYVO Infra.
           </p>
           <div className="pt-2">
             <span className="inline-block text-[11px] font-semibold text-neutral-500 bg-neutral-100 px-3 py-1 rounded-full">
@@ -174,7 +174,7 @@ export const UsersModule: React.FC = () => {
         <button
           id="btn-novo-usuario"
           onClick={() => setIsNovoModalOpen(true)}
-          className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-[#FF5100] hover:bg-[#E84900] active:scale-95 text-white font-bold text-xs md:text-sm shadow-xs transition-all cursor-pointer shrink-0"
+          className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-[#000819] hover:bg-[#354b60] active:scale-95 text-white font-bold text-xs md:text-sm shadow-xs transition-all cursor-pointer shrink-0"
         >
           <Plus className="w-4 h-4 stroke-[2.5]" />
           <span>Novo Usuário</span>
@@ -238,7 +238,7 @@ export const UsersModule: React.FC = () => {
             placeholder="Pesquisar por nome, e-mail corporativo ou departamento..."
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
-            className="w-full pl-9 pr-4 py-2.5 rounded-xl border border-neutral-200 text-xs text-neutral-900 placeholder:text-neutral-400 focus:border-[#FF5100] focus:ring-2 focus:ring-[#FF5100]/20 outline-none transition-all"
+            className="w-full pl-9 pr-4 py-2.5 rounded-xl border border-neutral-200 text-xs text-neutral-900 placeholder:text-neutral-400 focus:border-[#000819] focus:ring-2 focus:ring-[#354b60]/20 outline-none transition-all"
           />
         </div>
 
@@ -322,7 +322,7 @@ export const UsersModule: React.FC = () => {
                               )}
                             </div>
                             <span className="text-[11px] text-neutral-500 font-medium block">
-                              {user.department || 'Operações GB'}
+                              {user.department || 'Operações SYVO'}
                             </span>
                           </div>
                         </div>

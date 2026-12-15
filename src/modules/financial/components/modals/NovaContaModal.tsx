@@ -82,7 +82,7 @@ export const NovaContaModal: React.FC<NovaContaModalProps> = ({
             <h3 className="text-base font-bold text-neutral-900">
               {isRec ? 'Nova Conta a Receber (Receita)' : 'Nova Conta a Pagar (Despesa)'}
             </h3>
-            <p className="text-xs text-neutral-500">Lançamento financeiro no fluxo de caixa da GB Locações</p>
+            <p className="text-xs text-neutral-500">Lançamento financeiro no fluxo de caixa da SYVO Infra</p>
           </div>
         </div>
         <button type="button" onClick={onClose} disabled={isSubmitting} className="p-1.5 text-neutral-400 hover:text-neutral-700 rounded-lg">
@@ -231,14 +231,14 @@ export const NovaContaModal: React.FC<NovaContaModalProps> = ({
                 id="isRecur"
                 checked={form.isRecurring} 
                 onChange={e => setForm({ ...form, isRecurring: e.target.checked })}
-                className="rounded text-orange-600 cursor-pointer"
+                className="rounded text-[#354b60] cursor-pointer"
               />
               <span className="text-neutral-700 font-semibold select-none text-xs">
                 {isRec ? 'Tornar esta Receita Recorrente (Mensal)' : 'Tornar esta Despesa Recorrente (Mensal)'}
               </span>
             </label>
             {form.isRecurring && (
-              <p className="text-[11px] text-orange-700 bg-orange-50/80 p-2.5 rounded-lg border border-orange-200 mt-2 leading-relaxed">
+              <p className="text-[11px] text-[#354b60] bg-[#f0f5f7] p-2.5 rounded-lg border border-[#d5dde2] mt-2 leading-relaxed">
                 O sistema criará uma regra mensal ativa e gerará automaticamente as parcelas das competências futuras como <strong>Pendente</strong> para confirmação manual de recebimento/pagamento.
               </p>
             )}

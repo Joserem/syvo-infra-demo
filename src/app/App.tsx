@@ -19,8 +19,8 @@ const MainContent: React.FC = () => {
 
   if (isRestoringSession) {
     return (
-      <div className="min-h-screen w-full bg-stone-50/70 flex items-center justify-center">
-        <div className="w-8 h-8 border-2 border-stone-200 border-t-[#FD8704] rounded-full animate-spin" />
+      <div className="min-h-screen w-full bg-[#f0f5f7] flex items-center justify-center">
+        <div className="w-8 h-8 border-2 border-stone-200 border-t-[#000819] rounded-full animate-spin" />
       </div>
     );
   }

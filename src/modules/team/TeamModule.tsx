@@ -288,7 +288,7 @@ export const TeamModule: React.FC = () => {
               onClick={() => setSelectedOperatorId(null)}
               className="inline-flex items-center gap-1.5 text-xs text-neutral-500 hover:text-neutral-900 font-semibold transition-colors cursor-pointer group"
             >
-              <ArrowLeft className="w-4 h-4 text-neutral-400 group-hover:text-orange-600 transition-colors" />
+              <ArrowLeft className="w-4 h-4 text-neutral-400 group-hover:text-[#354b60] transition-colors" />
               <span>Voltar para Equipe e Operadores</span>
             </button>
 
@@ -308,7 +308,7 @@ export const TeamModule: React.FC = () => {
                   onClick={() => openModal('editar_colaborador', currentMember)}
                   className="px-3.5 py-1.5 bg-neutral-100 hover:bg-neutral-200 text-neutral-800 rounded-lg text-xs font-semibold flex items-center gap-1.5 transition-colors cursor-pointer"
                 >
-                  <Edit className="w-3.5 h-3.5 text-orange-600" />
+                  <Edit className="w-3.5 h-3.5 text-[#354b60]" />
                   <span>Editar Colaborador</span>
                 </button>
               )}
@@ -330,7 +330,7 @@ export const TeamModule: React.FC = () => {
 
           <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 pt-3 border-t border-neutral-100">
             <div className="flex items-start gap-3 sm:gap-4">
-              <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-orange-500/10 border border-orange-200 flex items-center justify-center text-orange-600 font-bold text-lg sm:text-xl shrink-0 shadow-xs">
+              <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-[#000819]/10 border border-[#d5dde2] flex items-center justify-center text-[#354b60] font-bold text-lg sm:text-xl shrink-0 shadow-xs">
                 {currentMember.name.substring(0, 2).toUpperCase()}
               </div>
               <div className="min-w-0">
@@ -344,7 +344,7 @@ export const TeamModule: React.FC = () => {
                   </span>
                 </div>
                 <p className="text-xs text-neutral-600 mt-1 flex flex-wrap items-center gap-2">
-                  <span className="font-semibold text-orange-600 bg-orange-50 px-2 py-0.5 rounded text-[11px]">
+                  <span className="font-semibold text-[#354b60] bg-[#f0f5f7] px-2 py-0.5 rounded text-[11px]">
                     {currentMember.role}
                   </span>
                   <span>•</span>
@@ -357,7 +357,7 @@ export const TeamModule: React.FC = () => {
               <div>
                 <span className="text-[11px] text-neutral-400 block font-medium">Obra / Canteiro</span>
                 <strong className="text-neutral-800 flex items-center gap-1.5 mt-0.5">
-                  <Building2 className={`w-3.5 h-3.5 ${activeMemberAlloc ? 'text-orange-600' : 'text-neutral-400'}`} />
+                  <Building2 className={`w-3.5 h-3.5 ${activeMemberAlloc ? 'text-[#354b60]' : 'text-neutral-400'}`} />
                   <span>
                     {activeMemberAlloc 
                       ? `${activeMemberAlloc.projectCode} — ${activeMemberAlloc.projectName}` 
@@ -394,14 +394,14 @@ export const TeamModule: React.FC = () => {
                 onClick={() => setActiveSubTab(tab.id as CollaboratorTab)}
                 className={`px-4 py-2.5 rounded-t-lg transition-colors whitespace-nowrap cursor-pointer flex items-center gap-2 relative ${
                   isActive 
-                    ? 'text-orange-600 font-bold bg-orange-50/40' 
+                    ? 'text-[#354b60] font-bold bg-[#f0f5f7]/40' 
                     : 'text-neutral-600 hover:text-neutral-900 hover:bg-neutral-50'
                 }`}
               >
                 <span>{tab.label}</span>
                 {tab.count !== undefined && (
                   <span className={`px-2 py-0.5 rounded-full text-[10px] font-bold transition-colors ${
-                    isActive ? 'bg-orange-600 text-white' : 'bg-neutral-100 text-neutral-600'
+                    isActive ? 'bg-[#000819] text-white' : 'bg-neutral-100 text-neutral-600'
                   }`}>
                     {tab.count}
                   </span>
@@ -409,7 +409,7 @@ export const TeamModule: React.FC = () => {
                 {isActive && (
                   <motion.div
                     layoutId="team-subtab-indicator"
-                    className="absolute bottom-0 left-0 right-0 h-0.5 bg-[#FF5100]"
+                    className="absolute bottom-0 left-0 right-0 h-0.5 bg-[#000819]"
                     transition={tabIndicatorTransition}
                   />
                 )}
@@ -439,7 +439,7 @@ export const TeamModule: React.FC = () => {
                 <div className="space-y-4">
                   <div className="flex items-center justify-between pb-3.5 border-b border-neutral-100">
                     <h3 className="text-sm font-bold text-neutral-900 flex items-center gap-2">
-                      <Users className="w-4 h-4 text-orange-600" />
+                      <Users className="w-4 h-4 text-[#354b60]" />
                       <span>Identificação e Contato</span>
                     </h3>
                   </div>
@@ -452,7 +452,7 @@ export const TeamModule: React.FC = () => {
 
                     <div className="flex justify-between items-center py-1.5 border-b border-neutral-50">
                       <span className="text-neutral-500 font-medium">Cargo / Função</span>
-                      <span className="font-semibold text-orange-700 bg-orange-50 px-2.5 py-0.5 rounded text-[11px] border border-orange-200/60">
+                      <span className="font-semibold text-[#354b60] bg-[#f0f5f7] px-2.5 py-0.5 rounded text-[11px] border border-[#d5dde2]/60">
                         {currentMember.role}
                       </span>
                     </div>
@@ -518,7 +518,7 @@ export const TeamModule: React.FC = () => {
                       onClick={() => openModal('editar_colaborador', currentMember)}
                       className="px-3.5 py-1.5 bg-neutral-100 hover:bg-neutral-200 text-neutral-800 rounded-lg text-xs font-semibold flex items-center gap-1.5 transition-colors cursor-pointer"
                     >
-                      <Edit className="w-3.5 h-3.5 text-orange-600" />
+                      <Edit className="w-3.5 h-3.5 text-[#354b60]" />
                       <span>Editar Identificação</span>
                     </button>
                   </div>
@@ -530,7 +530,7 @@ export const TeamModule: React.FC = () => {
                 <div className="space-y-4">
                   <div className="flex items-center justify-between pb-3.5 border-b border-neutral-100">
                     <h3 className="text-sm font-bold text-neutral-900 flex items-center gap-2">
-                      <CreditCard className="w-4 h-4 text-orange-600" />
+                      <CreditCard className="w-4 h-4 text-[#354b60]" />
                       <span>Informações Complementares & Pagamento</span>
                     </h3>
                   </div>
@@ -610,7 +610,7 @@ export const TeamModule: React.FC = () => {
                       onClick={() => openModal('editar_colaborador', currentMember)}
                       className="px-3.5 py-1.5 bg-neutral-100 hover:bg-neutral-200 text-neutral-800 rounded-lg text-xs font-semibold flex items-center gap-1.5 transition-colors cursor-pointer"
                     >
-                      <Edit className="w-3.5 h-3.5 text-orange-600" />
+                      <Edit className="w-3.5 h-3.5 text-[#354b60]" />
                       <span>Editar Complementares</span>
                     </button>
                   </div>
@@ -622,7 +622,7 @@ export const TeamModule: React.FC = () => {
             <div className="bg-white p-5 sm:p-6 rounded-xl border border-neutral-200/80 shadow-xs space-y-4">
               <div className="flex items-center justify-between pb-3.5 border-b border-neutral-100">
                 <h3 className="text-sm font-bold text-neutral-900 flex items-center gap-2">
-                  <FileText className="w-4 h-4 text-orange-600" />
+                  <FileText className="w-4 h-4 text-[#354b60]" />
                   <span>Observações Internas</span>
                 </h3>
                 <span className="text-[10px] px-2 py-0.5 rounded font-semibold bg-neutral-100 text-neutral-600">
@@ -662,7 +662,7 @@ export const TeamModule: React.FC = () => {
               {canEdit && (
                 <button
                   onClick={() => setIsAnexarModalOpen(true)}
-                  className="px-4 py-2 bg-orange-600 hover:bg-orange-700 active:scale-95 text-white rounded-lg text-xs font-semibold flex items-center gap-1.5 transition-all shadow-xs cursor-pointer self-start sm:self-auto"
+                  className="px-4 py-2 bg-[#000819] hover:bg-[#354b60] active:scale-95 text-white rounded-lg text-xs font-semibold flex items-center gap-1.5 transition-all shadow-xs cursor-pointer self-start sm:self-auto"
                 >
                   <Plus className="w-4 h-4" />
                   <span>+ Anexar Documento</span>
@@ -690,7 +690,7 @@ export const TeamModule: React.FC = () => {
                       onClick={() => setDocSubcategoryFilter(catTab.id as any)}
                       className={`px-3 py-1.5 rounded-lg font-semibold transition-all whitespace-nowrap cursor-pointer flex items-center gap-1.5 text-xs ${
                         isSelected 
-                          ? 'bg-orange-600 text-white shadow-xs' 
+                          ? 'bg-[#000819] text-white shadow-xs' 
                           : 'bg-neutral-100 hover:bg-neutral-200 text-neutral-700'
                       }`}
                     >
@@ -714,7 +714,7 @@ export const TeamModule: React.FC = () => {
                     placeholder="Buscar por título, formato ou notas..."
                     value={docSearchTerm}
                     onChange={(e) => setDocSearchTerm(e.target.value)}
-                    className="w-full pl-8.5 pr-3 py-1.5 border border-neutral-200 rounded-lg text-xs font-medium focus:outline-none focus:ring-1 focus:ring-orange-500 placeholder:text-neutral-400"
+                    className="w-full pl-8.5 pr-3 py-1.5 border border-neutral-200 rounded-lg text-xs font-medium focus:outline-none focus:ring-1 focus:ring-[#354b60] placeholder:text-neutral-400"
                   />
                 </div>
 
@@ -722,7 +722,7 @@ export const TeamModule: React.FC = () => {
                   <select
                     value={docStatusFilter}
                     onChange={(e) => setDocStatusFilter(e.target.value)}
-                    className="px-3 py-1.5 border border-neutral-200 rounded-lg text-xs font-medium bg-white text-neutral-700 focus:outline-none focus:ring-1 focus:ring-orange-500"
+                    className="px-3 py-1.5 border border-neutral-200 rounded-lg text-xs font-medium bg-white text-neutral-700 focus:outline-none focus:ring-1 focus:ring-[#354b60]"
                   >
                     <option value="todos">Todos os status</option>
                     <option value="valido">Válidos</option>
@@ -760,7 +760,7 @@ export const TeamModule: React.FC = () => {
                 {canEdit && (
                   <button
                     onClick={() => setIsAnexarModalOpen(true)}
-                    className="px-4 py-2 bg-orange-600 hover:bg-orange-700 text-white rounded-lg text-xs font-semibold inline-flex items-center gap-1.5 shadow-xs cursor-pointer active:scale-95"
+                    className="px-4 py-2 bg-[#000819] hover:bg-[#354b60] text-white rounded-lg text-xs font-semibold inline-flex items-center gap-1.5 shadow-xs cursor-pointer active:scale-95"
                   >
                     <Plus className="w-4 h-4" />
                     <span>+ Anexar Primeiro Documento</span>
@@ -787,12 +787,12 @@ export const TeamModule: React.FC = () => {
                   return (
                     <div
                       key={doc.id}
-                      className="bg-white rounded-xl border border-neutral-200/80 hover:border-orange-200 hover:shadow-xs transition-all p-4.5 flex flex-col justify-between space-y-3"
+                      className="bg-white rounded-xl border border-neutral-200/80 hover:border-[#354b60]/40 hover:shadow-xs transition-all p-4.5 flex flex-col justify-between space-y-3"
                     >
                       <div>
                         <div className="flex items-start justify-between gap-2">
                           <div className="flex items-center gap-2.5 min-w-0">
-                            <div className="w-9 h-9 rounded-lg bg-orange-50 text-orange-600 flex items-center justify-center shrink-0">
+                            <div className="w-9 h-9 rounded-lg bg-[#f0f5f7] text-[#354b60] flex items-center justify-center shrink-0">
                               {isImage ? <ImageIcon className="w-4 h-4" /> : <FileText className="w-4 h-4" />}
                             </div>
                             <div className="min-w-0">
@@ -800,7 +800,7 @@ export const TeamModule: React.FC = () => {
                                 {doc.title}
                               </h4>
                               <div className="flex items-center gap-1.5 mt-0.5 flex-wrap">
-                                <span className="text-[10px] font-semibold text-orange-700 bg-orange-50 px-1.5 py-0.2 rounded border border-orange-200/50">
+                                <span className="text-[10px] font-semibold text-[#354b60] bg-[#f0f5f7] px-1.5 py-0.2 rounded border border-[#d5dde2]/50">
                                   {catLabels[cat] || cat}
                                 </span>
                                 <span className="text-[10px] font-mono uppercase text-neutral-400">
@@ -896,7 +896,7 @@ export const TeamModule: React.FC = () => {
 
             {isLoadingMemberAlloc ? (
               <div className="bg-white p-12 rounded-xl border border-neutral-200/80 text-center space-y-3">
-                <Loader2 className="w-6 h-6 animate-spin text-orange-600 mx-auto" />
+                <Loader2 className="w-6 h-6 animate-spin text-[#354b60] mx-auto" />
                 <p className="text-xs text-neutral-500">Carregando histórico de alocações do colaborador...</p>
               </div>
             ) : memberAllocError ? (
@@ -1080,7 +1080,7 @@ export const TeamModule: React.FC = () => {
         {canEdit && (
           <button
             onClick={() => openModal('novo_operador')}
-            className="px-4 py-2 bg-orange-600 hover:bg-orange-700 active:scale-95 text-white rounded-lg text-xs font-semibold flex items-center gap-1.5 transition-all shadow-xs self-start sm:self-auto cursor-pointer"
+            className="px-4 py-2 bg-[#000819] hover:bg-[#354b60] active:scale-95 text-white rounded-lg text-xs font-semibold flex items-center gap-1.5 transition-all shadow-xs self-start sm:self-auto cursor-pointer"
           >
             <Plus className="w-4 h-4" />
             <span>Cadastrar Operador / Técnico</span>
@@ -1145,7 +1145,7 @@ export const TeamModule: React.FC = () => {
               placeholder="Buscar colaborador, telefone..."
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
-              className="pl-8 pr-3 py-1.5 rounded-lg border border-neutral-200 text-xs text-neutral-800 outline-none w-64 focus:border-orange-500"
+              className="pl-8 pr-3 py-1.5 rounded-lg border border-neutral-200 text-xs text-neutral-800 outline-none w-64 focus:border-[#000819]"
             />
           </div>
 
@@ -1182,12 +1182,12 @@ export const TeamModule: React.FC = () => {
       {/* Loading, Empty State ou Grid de Colaboradores */}
       {isLoadingTeam && team.length === 0 ? (
         <div className="bg-white rounded-xl border border-neutral-200/80 p-12 text-center space-y-3">
-          <Loader2 className="w-8 h-8 text-orange-600 animate-spin mx-auto" />
-          <p className="text-sm font-semibold text-neutral-700">Carregando colaboradores da GB Locações...</p>
+          <Loader2 className="w-8 h-8 text-[#354b60] animate-spin mx-auto" />
+          <p className="text-sm font-semibold text-neutral-700">Carregando colaboradores da SYVO Infra...</p>
         </div>
       ) : filteredTeam.length === 0 ? (
         <div className="bg-white rounded-xl border border-neutral-200/80 p-12 text-center space-y-4">
-          <div className="w-14 h-14 rounded-2xl bg-orange-50 border border-orange-200 flex items-center justify-center text-orange-600 mx-auto shadow-xs">
+          <div className="w-14 h-14 rounded-2xl bg-[#f0f5f7] border border-[#d5dde2] flex items-center justify-center text-[#354b60] mx-auto shadow-xs">
             <Users className="w-7 h-7" />
           </div>
           <div className="space-y-1">
@@ -1203,7 +1203,7 @@ export const TeamModule: React.FC = () => {
           {canEdit && team.length === 0 && (
             <button
               onClick={() => openModal('novo_operador')}
-              className="inline-flex items-center gap-2 px-4 py-2 bg-orange-600 hover:bg-orange-700 text-white rounded-lg text-xs font-semibold transition-all shadow-xs cursor-pointer active:scale-95"
+              className="inline-flex items-center gap-2 px-4 py-2 bg-[#000819] hover:bg-[#354b60] text-white rounded-lg text-xs font-semibold transition-all shadow-xs cursor-pointer active:scale-95"
             >
               <Plus className="w-4 h-4" />
               <span>Cadastrar Primeiro Colaborador</span>
@@ -1227,19 +1227,19 @@ export const TeamModule: React.FC = () => {
                     setSelectedOperatorId(member.id);
                   }
                 }}
-                className="bg-white rounded-xl border border-neutral-200/80 hover:border-orange-300 hover:shadow-md hover:-translate-y-0.5 transition-all p-5 flex flex-col justify-between cursor-pointer group outline-none focus:ring-2 focus:ring-orange-500/20 relative"
+                className="bg-white rounded-xl border border-neutral-200/80 hover:border-[#354b60]/60 hover:shadow-md hover:-translate-y-0.5 transition-all p-5 flex flex-col justify-between cursor-pointer group outline-none focus:ring-2 focus:ring-[#354b60]/20 relative"
               >
                 <div>
                   <div className="flex items-start justify-between gap-2 mb-2">
                     <div className="flex items-center gap-3 min-w-0">
-                      <div className="w-10 h-10 rounded-full bg-orange-100 text-orange-700 font-bold flex items-center justify-center text-sm shrink-0 group-hover:scale-105 transition-transform">
+                      <div className="w-10 h-10 rounded-full bg-[#f0f5f7] text-[#354b60] font-bold flex items-center justify-center text-sm shrink-0 group-hover:scale-105 transition-transform">
                         {member.name.substring(0, 2).toUpperCase()}
                       </div>
                       <div className="min-w-0">
-                        <h3 className="text-sm font-bold text-neutral-900 group-hover:text-orange-600 transition-colors truncate">
+                        <h3 className="text-sm font-bold text-neutral-900 group-hover:text-[#354b60] transition-colors truncate">
                           {member.name}
                         </h3>
-                        <span className="text-[11px] font-semibold text-orange-700 bg-orange-50 px-2 py-0.5 rounded inline-block mt-0.5">
+                        <span className="text-[11px] font-semibold text-[#354b60] bg-[#f0f5f7] px-2 py-0.5 rounded inline-block mt-0.5">
                           {member.role}
                         </span>
                       </div>
@@ -1353,9 +1353,9 @@ export const TeamModule: React.FC = () => {
                 </div>
 
                 {/* Discreet visual indicator: Ver Ficha Completa */}
-                <div className="pt-3 mt-3 border-t border-neutral-100 flex items-center justify-between text-xs text-neutral-500 group-hover:text-orange-600 transition-colors">
+                <div className="pt-3 mt-3 border-t border-neutral-100 flex items-center justify-between text-xs text-neutral-500 group-hover:text-[#354b60] transition-colors">
                   <span className="font-medium">Ver ficha completa</span>
-                  <ChevronRight className="w-4 h-4 text-neutral-400 group-hover:text-orange-600 group-hover:translate-x-0.5 transition-all" />
+                  <ChevronRight className="w-4 h-4 text-neutral-400 group-hover:text-[#354b60] group-hover:translate-x-0.5 transition-all" />
                 </div>
               </div>
             );

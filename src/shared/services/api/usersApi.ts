@@ -32,7 +32,7 @@ export interface AuthSessionData {
 }
 
 /**
- * GB Locações - Users & Auth API Service
+ * SYVO Infra - Users & Auth API Service
  * 
  * Camada de integração para autenticação e gestão de usuários via API REST em Go.
  */

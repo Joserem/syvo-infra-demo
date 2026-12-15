@@ -103,7 +103,7 @@ export const TransferirColaboradorModal: React.FC<TransferirColaboradorModalProp
                 <span className="text-neutral-500 block truncate">{allocation.projectName}</span>
               </div>
 
-              <div className="p-2 rounded-full bg-white shadow-xs text-orange-600 border border-neutral-200 shrink-0">
+              <div className="p-2 rounded-full bg-white shadow-xs text-[#354b60] border border-neutral-200 shrink-0">
                 <ArrowRight className="w-4 h-4" />
               </div>
 
@@ -142,7 +142,7 @@ export const TransferirColaboradorModal: React.FC<TransferirColaboradorModalProp
                 <select
                   value={targetProjectId}
                   onChange={(e) => setTargetProjectId(e.target.value)}
-                  className="w-full px-3 py-2.5 text-xs bg-white border border-neutral-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500 font-medium text-neutral-800"
+                  className="w-full px-3 py-2.5 text-xs bg-white border border-neutral-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#354b60]/20 focus:border-[#000819] font-medium text-neutral-800"
                   required
                 >
                   {eligibleProjects.map((p) => (
@@ -163,7 +163,7 @@ export const TransferirColaboradorModal: React.FC<TransferirColaboradorModalProp
                   value={roleOnProject}
                   onChange={(e) => setRoleOnProject(e.target.value)}
                   placeholder="Ex: Operador Titular de Retroescavadeira..."
-                  className="w-full px-3 py-2.5 text-xs bg-white border border-neutral-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500 font-medium placeholder:text-neutral-400"
+                  className="w-full px-3 py-2.5 text-xs bg-white border border-neutral-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#354b60]/20 focus:border-[#000819] font-medium placeholder:text-neutral-400"
                 />
               </div>
 
@@ -177,7 +177,7 @@ export const TransferirColaboradorModal: React.FC<TransferirColaboradorModalProp
                   onChange={(e) => setNotes(e.target.value)}
                   placeholder="Ex: Transferido para reforçar o canteiro principal..."
                   rows={2}
-                  className="w-full px-3 py-2 text-xs bg-white border border-neutral-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500 transition-all placeholder:text-neutral-400 resize-none"
+                  className="w-full px-3 py-2 text-xs bg-white border border-neutral-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#354b60]/20 focus:border-[#000819] transition-all placeholder:text-neutral-400 resize-none"
                 />
               </div>
             </>

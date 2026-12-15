@@ -87,7 +87,7 @@ export const mapDocumentDtoToAppDocument = (dto: DocumentDTO): AppDocument => {
   else if (dto.entityType === 'financeiro') relatedType = 'financeiro';
 
   const relatedId = dto.projectId || dto.machineId || dto.teamMemberId || dto.maintenanceId || dto.financialEntryId;
-  const relatedName = dto.projectName || dto.machineName || dto.teamMemberName || dto.maintenanceCode || 'Geral (GB Locações)';
+  const relatedName = dto.projectName || dto.machineName || dto.teamMemberName || dto.maintenanceCode || 'Geral (SYVO Infra)';
 
   const mb = dto.fileSizeBytes / (1024 * 1024);
   const fileSizeStr = mb >= 1 ? `${mb.toFixed(1)} MB` : `${Math.round(dto.fileSizeBytes / 1024)} KB`;
@@ -108,7 +108,7 @@ export const mapDocumentDtoToAppDocument = (dto: DocumentDTO): AppDocument => {
     uploadDate: dto.createdAt ? dto.createdAt.split('T')[0] : new Date().toISOString().split('T')[0],
     expiryDate: dto.expiryDate ? dto.expiryDate.split('T')[0] : undefined,
     status: dto.expiryStatus as any,
-    responsible: dto.responsible || dto.uploadedByName || 'GB Locações',
+    responsible: dto.responsible || dto.uploadedByName || 'SYVO Infra',
     notes: dto.notes,
     version: dto.version,
     fileName: dto.fileName,
@@ -1390,7 +1390,7 @@ const DomainProviderInner: React.FC<{ children: React.ReactNode }> = ({ children
       date: new Date().toISOString().split('T')[0],
       horimeter: machine.currentHours,
       operatorId: operatorId || machine.currentOperatorId,
-      responsibleUser: 'Central Operacional GB',
+      responsibleUser: 'Central Operacional SYVO',
       notes: notes || 'Movimentação registrada via painel'
     };
     setMovements(prev => [newMov, ...prev]);

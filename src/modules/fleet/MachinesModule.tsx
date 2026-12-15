@@ -347,7 +347,7 @@ export const MachinesModule: React.FC = () => {
 
           <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 pt-3 border-t border-neutral-100">
             <div className="flex items-start gap-3 sm:gap-4">
-              <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-orange-50 border border-orange-100 flex items-center justify-center text-orange-600 shrink-0">
+              <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-[#f0f5f7] border border-[#d5dde2] flex items-center justify-center text-[#354b60] shrink-0">
                 <Truck className="w-6 h-6 sm:w-7 sm:h-7" />
               </div>
               <div className="min-w-0">
@@ -423,7 +423,7 @@ export const MachinesModule: React.FC = () => {
                 onClick={() => setActiveMachineTab(tab.id as MachineTab)}
                 className={`px-4 py-2 rounded-t-lg transition-colors flex items-center gap-2 whitespace-nowrap cursor-pointer relative ${
                   isActive 
-                    ? 'text-orange-600 font-bold bg-orange-50/40' 
+                    ? 'text-[#354b60] font-bold bg-[#f0f5f7]/40' 
                     : 'text-neutral-600 hover:text-neutral-900 hover:bg-neutral-50'
                 }`}
               >
@@ -431,7 +431,7 @@ export const MachinesModule: React.FC = () => {
                 {typeof tab.count === 'number' && (
                   <span className={`px-1.5 py-0.2 rounded-full text-[10px] font-bold ${
                     isActive 
-                      ? 'bg-orange-600 text-white' 
+                      ? 'bg-[#000819] text-white' 
                       : tab.count > 0 ? 'bg-neutral-200 text-neutral-800' : 'bg-neutral-100 text-neutral-400'
                   }`}>
                     {tab.count}
@@ -440,7 +440,7 @@ export const MachinesModule: React.FC = () => {
                 {isActive && (
                   <motion.div
                     layoutId="machine-tab-indicator"
-                    className="absolute bottom-0 left-0 right-0 h-0.5 bg-[#FF5100]"
+                    className="absolute bottom-0 left-0 right-0 h-0.5 bg-[#000819]"
                     transition={tabIndicatorTransition}
                   />
                 )}
@@ -539,7 +539,7 @@ export const MachinesModule: React.FC = () => {
                   <div className="p-3.5 rounded-lg bg-neutral-50/80 border border-neutral-100">
                     <span className="text-neutral-500 font-medium block">Combustível & Potência</span>
                     <p className="font-bold text-neutral-900 text-sm mt-0.5 flex items-center gap-1.5">
-                      <Fuel className="w-4 h-4 text-orange-600" />
+                      <Fuel className="w-4 h-4 text-[#354b60]" />
                       <span>{currentMachine.fuelType || 'Não informado'}</span>
                     </p>
                     <p className="text-[11px] text-neutral-500 mt-0.5">
@@ -561,7 +561,7 @@ export const MachinesModule: React.FC = () => {
                       <Calendar className="w-4 h-4 text-neutral-500" />
                       <span>{currentMachine.acquisitionDate ? formatDateBR(currentMachine.acquisitionDate) : 'Não informada'}</span>
                     </p>
-                    <p className="text-[11px] text-neutral-500 mt-0.5">Ativo patrimonial GB Locações</p>
+                    <p className="text-[11px] text-neutral-500 mt-0.5">Ativo patrimonial SYVO Infra</p>
                   </div>
                 </div>
 
@@ -596,7 +596,7 @@ export const MachinesModule: React.FC = () => {
 
               {isLoadingAllocHistory ? (
                 <div className="p-12 text-center space-y-3">
-                  <Loader2 className="w-6 h-6 animate-spin text-orange-600 mx-auto" />
+                  <Loader2 className="w-6 h-6 animate-spin text-[#354b60] mx-auto" />
                   <p className="text-xs text-neutral-500">Carregando histórico de alocações da máquina...</p>
                 </div>
               ) : allocHistoryError ? (
@@ -740,7 +740,7 @@ export const MachinesModule: React.FC = () => {
                 {canCreate && (
                   <button
                     onClick={() => openModal('nova_manutencao', { machineId: currentMachine.id })}
-                    className="px-3 py-1.5 bg-[#FF5100] hover:bg-[#E84900] active:scale-95 text-white font-bold rounded-lg text-xs transition-all shadow-xs cursor-pointer flex items-center gap-1.5"
+                    className="px-3 py-1.5 bg-[#000819] hover:bg-[#354b60] active:scale-95 text-white font-bold rounded-lg text-xs transition-all shadow-xs cursor-pointer flex items-center gap-1.5"
                   >
                     <Plus className="w-3.5 h-3.5 stroke-[2.5]" />
                     <span>Nova OS</span>
@@ -750,7 +750,7 @@ export const MachinesModule: React.FC = () => {
 
               {isLoadingMaintHistory ? (
                 <div className="py-12 text-center text-neutral-400">
-                  <Loader2 className="w-6 h-6 animate-spin mx-auto mb-2 text-[#FF5100]" />
+                  <Loader2 className="w-6 h-6 animate-spin mx-auto mb-2 text-[#354b60]" />
                   <p className="text-xs font-semibold">Carregando ordens de serviço do equipamento...</p>
                 </div>
               ) : maintHistoryError ? (
@@ -778,7 +778,7 @@ export const MachinesModule: React.FC = () => {
                     >
                       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                         <div className="flex items-center gap-2">
-                          <span className="font-mono font-bold text-xs text-[#FF5100] bg-orange-50 px-2 py-0.5 rounded border border-orange-200">
+                          <span className="font-mono font-bold text-xs text-[#354b60] bg-[#f0f5f7] px-2 py-0.5 rounded border border-[#d5dde2]">
                             {maint.maintenanceCode}
                           </span>
                           <span className={`px-2 py-0.5 rounded-full text-[10px] font-bold ${
@@ -859,7 +859,7 @@ export const MachinesModule: React.FC = () => {
             <div className="bg-white p-6 rounded-xl border border-neutral-200/80 shadow-xs space-y-4">
               <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 pb-3 border-b border-neutral-100">
                 <div className="flex items-center gap-3">
-                  <div className="p-2 rounded-lg bg-orange-50 text-orange-600">
+                  <div className="p-2 rounded-lg bg-[#f0f5f7] text-[#354b60]">
                     <FileText className="w-5 h-5" />
                   </div>
                   <div>
@@ -872,7 +872,7 @@ export const MachinesModule: React.FC = () => {
                   <button
                     type="button"
                     onClick={() => setIsAttachingMachineDoc(true)}
-                    className="px-3.5 py-2 bg-orange-600 hover:bg-orange-700 text-white rounded-lg text-xs font-bold flex items-center gap-1.5 transition-all shadow-xs cursor-pointer self-start sm:self-auto"
+                    className="px-3.5 py-2 bg-[#000819] hover:bg-[#354b60] text-white rounded-lg text-xs font-bold flex items-center gap-1.5 transition-all shadow-xs cursor-pointer self-start sm:self-auto"
                   >
                     <Plus className="w-3.5 h-3.5" />
                     <span>Anexar Documento / Laudo</span>
@@ -901,7 +901,7 @@ export const MachinesModule: React.FC = () => {
                           <button
                             type="button"
                             onClick={() => setIsAttachingMachineDoc(true)}
-                            className="mt-3 px-3.5 py-1.5 bg-orange-600 hover:bg-orange-700 text-white rounded-lg text-xs font-bold inline-flex items-center gap-1.5 transition-colors cursor-pointer"
+                            className="mt-3 px-3.5 py-1.5 bg-[#000819] hover:bg-[#354b60] text-white rounded-lg text-xs font-bold inline-flex items-center gap-1.5 transition-colors cursor-pointer"
                           >
                             <Plus className="w-3.5 h-3.5" />
                             <span>Anexar Primeiro Laudo</span>
@@ -973,11 +973,11 @@ export const MachinesModule: React.FC = () => {
                                     type="button"
                                     onClick={() => handleDownloadMachineDoc(doc)}
                                     disabled={downloadingMachineDocId === doc.id}
-                                    className="p-1.5 text-neutral-500 hover:text-orange-600 rounded-lg hover:bg-neutral-100 transition-colors cursor-pointer disabled:opacity-50"
+                                    className="p-1.5 text-neutral-500 hover:text-[#354b60] rounded-lg hover:bg-neutral-100 transition-colors cursor-pointer disabled:opacity-50"
                                     title="Baixar arquivo"
                                   >
                                     {downloadingMachineDocId === doc.id ? (
-                                      <Loader2 className="w-4 h-4 animate-spin text-orange-600" />
+                                      <Loader2 className="w-4 h-4 animate-spin text-[#354b60]" />
                                     ) : (
                                       <Download className="w-4 h-4" />
                                     )}
@@ -1035,7 +1035,7 @@ export const MachinesModule: React.FC = () => {
             <div className="bg-white rounded-2xl shadow-xl border border-neutral-200 max-w-2xl w-full z-10 overflow-hidden flex flex-col max-h-[90vh]">
               <div className="flex items-center justify-between px-6 py-4 border-b border-neutral-200 bg-neutral-50/60">
                 <div className="flex items-center gap-2.5">
-                  <FileText className="w-5 h-5 text-orange-600" />
+                  <FileText className="w-5 h-5 text-[#354b60]" />
                   <div>
                     <h3 className="text-sm font-bold text-neutral-900">{previewingMachineDoc.title}</h3>
                     <p className="text-xs text-neutral-500">{previewingMachineDoc.fileType} • {previewingMachineDoc.fileSize}</p>
@@ -1052,7 +1052,7 @@ export const MachinesModule: React.FC = () => {
               <div className="p-6 flex-1 overflow-y-auto">
                 {isLoadingMachineDocPreview ? (
                   <div className="h-[350px] flex flex-col items-center justify-center gap-2 text-neutral-500">
-                    <Loader2 className="w-7 h-7 animate-spin text-orange-600" />
+                    <Loader2 className="w-7 h-7 animate-spin text-[#354b60]" />
                     <span className="text-xs">Carregando visualização...</span>
                   </div>
                 ) : machineDocBlobUrl ? (
@@ -1079,7 +1079,7 @@ export const MachinesModule: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => handleDownloadMachineDoc(previewingMachineDoc)}
-                  className="px-4 py-2 bg-orange-600 hover:bg-orange-700 text-white text-xs font-bold rounded-lg flex items-center gap-1.5 cursor-pointer"
+                  className="px-4 py-2 bg-[#000819] hover:bg-[#354b60] text-white text-xs font-bold rounded-lg flex items-center gap-1.5 cursor-pointer"
                 >
                   <Download className="w-3.5 h-3.5" />
                   <span>Baixar Arquivo</span>
@@ -1113,13 +1113,13 @@ export const MachinesModule: React.FC = () => {
             className="p-2 text-neutral-600 hover:text-neutral-900 bg-neutral-100 hover:bg-neutral-200/70 rounded-lg transition-colors cursor-pointer"
             title="Atualizar lista da API"
           >
-            <RefreshCw className={`w-4 h-4 ${isLoadingMachines ? 'animate-spin text-orange-600' : ''}`} />
+            <RefreshCw className={`w-4 h-4 ${isLoadingMachines ? 'animate-spin text-[#354b60]' : ''}`} />
           </button>
 
           {canCreate && (
             <button
               onClick={() => openModal('nova_maquina')}
-              className="px-4 py-2 bg-orange-600 hover:bg-orange-700 active:scale-95 text-white rounded-lg text-xs font-semibold flex items-center gap-1.5 transition-all shadow-xs cursor-pointer"
+              className="px-4 py-2 bg-[#000819] hover:bg-[#354b60] active:scale-95 text-white rounded-lg text-xs font-semibold flex items-center gap-1.5 transition-all shadow-xs cursor-pointer"
             >
               <Plus className="w-4 h-4" />
               <span>Cadastrar Nova Máquina</span>
@@ -1181,7 +1181,7 @@ export const MachinesModule: React.FC = () => {
               placeholder="Buscar por código, marca, modelo..."
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
-              className="pl-8 pr-3 py-1.5 rounded-lg border border-neutral-200 text-xs text-neutral-800 outline-none w-64 focus:border-orange-500"
+              className="pl-8 pr-3 py-1.5 rounded-lg border border-neutral-200 text-xs text-neutral-800 outline-none w-64 focus:border-[#000819]"
             />
           </div>
 
@@ -1225,7 +1225,7 @@ export const MachinesModule: React.FC = () => {
       {/* Loading State Discreto */}
       {isLoadingMachines && machines.length === 0 && (
         <div className="bg-white p-12 rounded-xl border border-neutral-200/80 shadow-xs text-center space-y-3">
-          <RefreshCw className="w-8 h-8 text-orange-600 animate-spin mx-auto" />
+          <RefreshCw className="w-8 h-8 text-[#354b60] animate-spin mx-auto" />
           <p className="text-sm font-semibold text-neutral-800">Carregando inventário de máquinas...</p>
           <p className="text-xs text-neutral-500">Carregando o inventário de máquinas em tempo real.</p>
         </div>
@@ -1234,7 +1234,7 @@ export const MachinesModule: React.FC = () => {
       {/* Professional Empty State quando o banco tem zero máquinas cadastradas */}
       {!isLoadingMachines && machines.length === 0 && (
         <div className="bg-white p-12 rounded-xl border border-neutral-200/80 shadow-xs text-center space-y-4 max-w-xl mx-auto">
-          <div className="w-16 h-16 rounded-2xl bg-orange-50 border border-orange-100 flex items-center justify-center text-orange-600 mx-auto">
+          <div className="w-16 h-16 rounded-2xl bg-[#f0f5f7] border border-[#d5dde2] flex items-center justify-center text-[#354b60] mx-auto">
             <Truck className="w-8 h-8" />
           </div>
           <div className="space-y-1.5">
@@ -1250,7 +1250,7 @@ export const MachinesModule: React.FC = () => {
             <div className="pt-2">
               <button
                 onClick={() => openModal('nova_maquina')}
-                className="px-5 py-2.5 bg-orange-600 hover:bg-orange-700 active:scale-95 text-white rounded-lg text-xs font-bold inline-flex items-center gap-2 shadow-xs transition-all cursor-pointer"
+                className="px-5 py-2.5 bg-[#000819] hover:bg-[#354b60] active:scale-95 text-white rounded-lg text-xs font-bold inline-flex items-center gap-2 shadow-xs transition-all cursor-pointer"
               >
                 <Plus className="w-4 h-4" />
                 <span>Cadastrar Primeiro Equipamento</span>
@@ -1291,7 +1291,7 @@ export const MachinesModule: React.FC = () => {
             return (
               <div
                 key={m.id}
-                className="bg-white rounded-xl border border-neutral-200/80 hover:border-orange-300 hover:shadow-md transition-all p-5 flex flex-col justify-between group"
+                className="bg-white rounded-xl border border-neutral-200/80 hover:border-[#354b60]/60 hover:shadow-md transition-all p-5 flex flex-col justify-between group"
               >
                 <div>
                   <div className="flex items-start justify-between gap-2 mb-2">
@@ -1301,7 +1301,7 @@ export const MachinesModule: React.FC = () => {
                       </span>
                       <h3 
                         onClick={() => setSelectedMachineId(m.id)}
-                        className="text-base font-bold text-neutral-900 group-hover:text-orange-600 transition-colors mt-1 cursor-pointer"
+                        className="text-base font-bold text-neutral-900 group-hover:text-[#354b60] transition-colors mt-1 cursor-pointer"
                       >
                         {m.name}
                       </h3>
@@ -1346,7 +1346,7 @@ export const MachinesModule: React.FC = () => {
                   <div className="flex items-center gap-2">
                     <button
                       onClick={() => setSelectedMachineId(m.id)}
-                      className="font-semibold text-orange-600 hover:text-orange-700 transition-colors flex items-center gap-0.5 cursor-pointer"
+                      className="font-semibold text-[#354b60] hover:text-[#000819] transition-colors flex items-center gap-0.5 cursor-pointer"
                     >
                       Ver Ficha <ArrowUpRight className="w-3.5 h-3.5" />
                     </button>

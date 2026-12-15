@@ -103,12 +103,12 @@ export const NovaMaquinaModal: React.FC<NovaMaquinaModalProps> = ({ onClose, onS
       {/* Header do Modal */}
       <div className="flex items-center justify-between px-6 py-4 border-b border-neutral-200">
         <div className="flex items-center gap-2.5">
-          <div className="p-2 rounded-lg bg-orange-50 text-orange-600">
+          <div className="p-2 rounded-lg bg-[#f0f5f7] text-[#354b60]">
             <Truck className="w-5 h-5" />
           </div>
           <div>
             <h3 className="text-base font-bold text-neutral-900">Cadastrar Nova Máquina</h3>
-            <p className="text-xs text-neutral-500">Adicione um equipamento ao inventário da GB Locações.</p>
+            <p className="text-xs text-neutral-500">Adicione um equipamento ao inventário da SYVO Infra.</p>
           </div>
         </div>
         <button 
@@ -155,7 +155,7 @@ export const NovaMaquinaModal: React.FC<NovaMaquinaModalProps> = ({ onClose, onS
                 placeholder="Ex.: RET-01"
                 value={form.code} 
                 onChange={e => setForm({ ...form, code: e.target.value })}
-                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs font-mono font-bold text-neutral-900 focus:border-orange-500 outline-none uppercase"
+                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs font-mono font-bold text-neutral-900 focus:border-[#000819] outline-none uppercase"
               />
             </div>
             <div>
@@ -165,7 +165,7 @@ export const NovaMaquinaModal: React.FC<NovaMaquinaModalProps> = ({ onClose, onS
               <select 
                 value={form.type} 
                 onChange={e => setForm({ ...form, type: e.target.value })}
-                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs font-medium text-neutral-900 bg-white focus:border-orange-500 outline-none"
+                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs font-medium text-neutral-900 bg-white focus:border-[#000819] outline-none"
               >
                 <option value="Retroescavadeira">Retroescavadeira</option>
                 <option value="Escavadeira Hidráulica">Escavadeira Hidráulica</option>
@@ -193,7 +193,7 @@ export const NovaMaquinaModal: React.FC<NovaMaquinaModalProps> = ({ onClose, onS
               placeholder="Ex.: Retroescavadeira Caterpillar 01"
               value={form.name} 
               onChange={e => setForm({ ...form, name: e.target.value })}
-              className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs font-medium text-neutral-900 focus:border-orange-500 outline-none"
+              className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs font-medium text-neutral-900 focus:border-[#000819] outline-none"
             />
           </div>
 
@@ -208,7 +208,7 @@ export const NovaMaquinaModal: React.FC<NovaMaquinaModalProps> = ({ onClose, onS
                 placeholder="Ex.: Caterpillar, JCB..."
                 value={form.brand} 
                 onChange={e => setForm({ ...form, brand: e.target.value })}
-                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs font-medium text-neutral-800 focus:border-orange-500 outline-none"
+                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs font-medium text-neutral-800 focus:border-[#000819] outline-none"
               />
             </div>
             <div>
@@ -220,7 +220,7 @@ export const NovaMaquinaModal: React.FC<NovaMaquinaModalProps> = ({ onClose, onS
                 placeholder="Não informado"
                 value={form.model} 
                 onChange={e => setForm({ ...form, model: e.target.value })}
-                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs font-medium text-neutral-800 focus:border-orange-500 outline-none"
+                className="w-full px-3 py-2 border border-neutral-300 rounded-lg text-xs font-medium text-neutral-800 focus:border-[#000819] outline-none"
               />
             </div>
           </div>
@@ -234,7 +234,7 @@ export const NovaMaquinaModal: React.FC<NovaMaquinaModalProps> = ({ onClose, onS
             className="w-full py-2.5 px-3 rounded-lg bg-neutral-50 hover:bg-neutral-100/80 border border-neutral-200/80 flex items-center justify-between text-xs font-semibold text-neutral-800 transition-colors cursor-pointer group"
           >
             <span className="flex items-center gap-2">
-              <span className="text-orange-600 font-bold">•</span>
+              <span className="text-[#354b60] font-bold">•</span>
               <span>Informações Complementares (Opcional)</span>
             </span>
             <div className="flex items-center gap-1.5 text-neutral-400 group-hover:text-neutral-700">
@@ -322,7 +322,7 @@ export const NovaMaquinaModal: React.FC<NovaMaquinaModalProps> = ({ onClose, onS
                           className="w-full px-3 py-1.5 border border-neutral-300 rounded-lg text-xs bg-white font-medium"
                         >
                           <option value="outro">Outro Local / A Definir</option>
-                          <option value="galpao">Galpão Matriz GB</option>
+                          <option value="galpao">Galpão Matriz SYVO</option>
                           <option value="projeto">Obra / Projeto</option>
                           <option value="oficina">Oficina Mecânica</option>
                           <option value="terceiros">Em Terceiros</option>
@@ -473,7 +473,7 @@ export const NovaMaquinaModal: React.FC<NovaMaquinaModalProps> = ({ onClose, onS
         <button
           type="submit"
           disabled={isSubmitting}
-          className="px-5 py-2 text-xs font-semibold text-white bg-orange-600 hover:bg-orange-700 active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed rounded-lg transition-all shadow-xs flex items-center gap-1.5 cursor-pointer"
+          className="px-5 py-2 text-xs font-semibold text-white bg-[#000819] hover:bg-[#354b60] active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed rounded-lg transition-all shadow-xs flex items-center gap-1.5 cursor-pointer"
         >
           {isSubmitting ? (
             <>

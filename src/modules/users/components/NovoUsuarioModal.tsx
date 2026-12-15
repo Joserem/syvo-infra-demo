@@ -74,7 +74,7 @@ export const NovoUsuarioModal: React.FC<NovoUsuarioModalProps> = ({ isOpen, onCl
         username: cleanEmail.split('@')[0],
         role,
         status,
-        department: department.trim() || 'Operações GB Locações'
+        department: department.trim() || 'Operações SYVO Infra'
       }, cleanPass);
 
       if (result.success) {
@@ -118,7 +118,7 @@ export const NovoUsuarioModal: React.FC<NovoUsuarioModalProps> = ({ isOpen, onCl
               <span>Cadastrar Novo Usuário</span>
             </h2>
             <p className="text-xs text-neutral-500 mt-1">
-              Defina as credenciais e o perfil de acesso corporativo ao sistema GB Locações.
+              Defina as credenciais e o perfil de acesso corporativo ao sistema SYVO Infra.
             </p>
           </div>
           <button
@@ -153,7 +153,7 @@ export const NovoUsuarioModal: React.FC<NovoUsuarioModalProps> = ({ isOpen, onCl
                   placeholder="Ex: João da Silva"
                   value={name}
                   onChange={(e) => setName(e.target.value)}
-                  className="w-full pl-9 pr-3 py-2.5 rounded-xl border border-neutral-200 text-xs text-neutral-900 font-medium focus:border-[#FF5100] focus:ring-2 focus:ring-[#FF5100]/20 outline-none transition-all"
+                  className="w-full pl-9 pr-3 py-2.5 rounded-xl border border-neutral-200 text-xs text-neutral-900 font-medium focus:border-[#000819] focus:ring-2 focus:ring-[#354b60]/20 outline-none transition-all"
                 />
               </div>
             </div>
@@ -167,10 +167,10 @@ export const NovoUsuarioModal: React.FC<NovoUsuarioModalProps> = ({ isOpen, onCl
                 <input
                   type="email"
                   required
-                  placeholder="colaborador@gblocacoes.com.br"
+                  placeholder="colaborador@syvoinfra.example.com"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  className="w-full pl-9 pr-3 py-2.5 rounded-xl border border-neutral-200 text-xs text-neutral-900 font-medium focus:border-[#FF5100] focus:ring-2 focus:ring-[#FF5100]/20 outline-none transition-all"
+                  className="w-full pl-9 pr-3 py-2.5 rounded-xl border border-neutral-200 text-xs text-neutral-900 font-medium focus:border-[#000819] focus:ring-2 focus:ring-[#354b60]/20 outline-none transition-all"
                 />
               </div>
             </div>
@@ -189,7 +189,7 @@ export const NovoUsuarioModal: React.FC<NovoUsuarioModalProps> = ({ isOpen, onCl
                   placeholder="Ex: Canteiro de Obras / Frota"
                   value={department}
                   onChange={(e) => setDepartment(e.target.value)}
-                  className="w-full pl-9 pr-3 py-2.5 rounded-xl border border-neutral-200 text-xs text-neutral-900 font-medium focus:border-[#FF5100] focus:ring-2 focus:ring-[#FF5100]/20 outline-none transition-all"
+                  className="w-full pl-9 pr-3 py-2.5 rounded-xl border border-neutral-200 text-xs text-neutral-900 font-medium focus:border-[#000819] focus:ring-2 focus:ring-[#354b60]/20 outline-none transition-all"
                 />
               </div>
             </div>
@@ -201,7 +201,7 @@ export const NovoUsuarioModal: React.FC<NovoUsuarioModalProps> = ({ isOpen, onCl
               <select
                 value={status}
                 onChange={(e) => setStatus(e.target.value as UserStatus)}
-                className="w-full px-3 py-2.5 rounded-xl border border-neutral-200 text-xs text-neutral-900 font-semibold focus:border-[#FF5100] focus:ring-2 focus:ring-[#FF5100]/20 outline-none transition-all cursor-pointer bg-white"
+                className="w-full px-3 py-2.5 rounded-xl border border-neutral-200 text-xs text-neutral-900 font-semibold focus:border-[#000819] focus:ring-2 focus:ring-[#354b60]/20 outline-none transition-all cursor-pointer bg-white"
               >
                 <option value="ativo">Ativo (Acesso Liberado)</option>
                 <option value="inativo">Inativo (Acesso Bloqueado)</option>
@@ -291,7 +291,7 @@ export const NovoUsuarioModal: React.FC<NovoUsuarioModalProps> = ({ isOpen, onCl
                   placeholder="Mínimo 6 dígitos"
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
-                  className="w-full pl-9 pr-10 py-2.5 rounded-xl border border-neutral-200 text-xs text-neutral-900 font-medium focus:border-[#FF5100] focus:ring-2 focus:ring-[#FF5100]/20 outline-none transition-all"
+                  className="w-full pl-9 pr-10 py-2.5 rounded-xl border border-neutral-200 text-xs text-neutral-900 font-medium focus:border-[#000819] focus:ring-2 focus:ring-[#354b60]/20 outline-none transition-all"
                 />
                 <button
                   type="button"
@@ -315,7 +315,7 @@ export const NovoUsuarioModal: React.FC<NovoUsuarioModalProps> = ({ isOpen, onCl
                   placeholder="Repita a senha"
                   value={confirmPassword}
                   onChange={(e) => setConfirmPassword(e.target.value)}
-                  className="w-full pl-9 pr-3 py-2.5 rounded-xl border border-neutral-200 text-xs text-neutral-900 font-medium focus:border-[#FF5100] focus:ring-2 focus:ring-[#FF5100]/20 outline-none transition-all"
+                  className="w-full pl-9 pr-3 py-2.5 rounded-xl border border-neutral-200 text-xs text-neutral-900 font-medium focus:border-[#000819] focus:ring-2 focus:ring-[#354b60]/20 outline-none transition-all"
                 />
               </div>
             </div>
@@ -334,7 +334,7 @@ export const NovoUsuarioModal: React.FC<NovoUsuarioModalProps> = ({ isOpen, onCl
             <button
               type="submit"
               disabled={isSubmitting}
-              className="px-5 py-2.5 rounded-xl bg-[#FF5100] hover:bg-[#E84900] disabled:opacity-50 text-white text-xs font-semibold shadow-xs flex items-center gap-2 transition-all active:scale-95 cursor-pointer"
+              className="px-5 py-2.5 rounded-xl bg-[#000819] hover:bg-[#354b60] disabled:opacity-50 text-white text-xs font-semibold shadow-xs flex items-center gap-2 transition-all active:scale-95 cursor-pointer"
             >
               {isSubmitting ? 'Salvando...' : 'Cadastrar Usuário'}
             </button>

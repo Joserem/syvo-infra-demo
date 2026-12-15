@@ -82,7 +82,7 @@ export const EditarManutencaoModal: React.FC<EditarManutencaoModalProps> = ({
       {/* Header */}
       <div className="flex items-center justify-between px-6 py-4 border-b border-neutral-200 bg-white">
         <div className="flex items-center gap-2.5">
-          <div className="p-2 rounded-xl bg-orange-50 text-[#FF5100]">
+          <div className="p-2 rounded-xl bg-[#f0f5f7] text-[#354b60]">
             <Edit3 className="w-5 h-5" />
           </div>
           <div>
@@ -123,7 +123,7 @@ export const EditarManutencaoModal: React.FC<EditarManutencaoModalProps> = ({
             disabled={isSubmitting}
             value={title}
             onChange={e => setTitle(e.target.value)}
-            className="w-full px-3 py-2 border border-neutral-300 rounded-xl text-xs font-medium text-neutral-900 outline-none focus:border-[#FF5100]"
+            className="w-full px-3 py-2 border border-neutral-300 rounded-xl text-xs font-medium text-neutral-900 outline-none focus:border-[#000819]"
           />
         </div>
 
@@ -135,7 +135,7 @@ export const EditarManutencaoModal: React.FC<EditarManutencaoModalProps> = ({
             disabled={isSubmitting}
             value={description}
             onChange={e => setDescription(e.target.value)}
-            className="w-full px-3 py-2 border border-neutral-300 rounded-xl text-xs font-medium outline-none focus:border-[#FF5100] resize-none"
+            className="w-full px-3 py-2 border border-neutral-300 rounded-xl text-xs font-medium outline-none focus:border-[#000819] resize-none"
           />
         </div>
 
@@ -147,7 +147,7 @@ export const EditarManutencaoModal: React.FC<EditarManutencaoModalProps> = ({
               checked={requiresMachineStop}
               onChange={e => setRequiresMachineStop(e.target.checked)}
               disabled={isSubmitting}
-              className="w-4 h-4 text-[#FF5100] rounded border-neutral-300 focus:ring-[#FF5100]"
+              className="w-4 h-4 text-[#354b60] rounded border-neutral-300 focus:ring-[#354b60]"
             />
             <span className="font-bold text-neutral-900 text-xs">Exige Parada Operacional do Equipamento</span>
           </label>
@@ -174,7 +174,7 @@ export const EditarManutencaoModal: React.FC<EditarManutencaoModalProps> = ({
               disabled={isSubmitting}
               value={scheduledDate}
               onChange={e => setScheduledDate(e.target.value)}
-              className="w-full px-3 py-2 border border-neutral-300 rounded-xl text-xs font-semibold outline-none focus:border-[#FF5100]"
+              className="w-full px-3 py-2 border border-neutral-300 rounded-xl text-xs font-semibold outline-none focus:border-[#000819]"
             />
           </div>
 
@@ -185,7 +185,7 @@ export const EditarManutencaoModal: React.FC<EditarManutencaoModalProps> = ({
               disabled={isSubmitting}
               value={workshopName}
               onChange={e => setWorkshopName(e.target.value)}
-              className="w-full px-3 py-2 border border-neutral-300 rounded-xl text-xs font-medium outline-none focus:border-[#FF5100]"
+              className="w-full px-3 py-2 border border-neutral-300 rounded-xl text-xs font-medium outline-none focus:border-[#000819]"
             />
           </div>
 
@@ -196,7 +196,7 @@ export const EditarManutencaoModal: React.FC<EditarManutencaoModalProps> = ({
               disabled={isSubmitting}
               value={responsibleName}
               onChange={e => setResponsibleName(e.target.value)}
-              className="w-full px-3 py-2 border border-neutral-300 rounded-xl text-xs font-medium outline-none focus:border-[#FF5100]"
+              className="w-full px-3 py-2 border border-neutral-300 rounded-xl text-xs font-medium outline-none focus:border-[#000819]"
             />
           </div>
         </div>
@@ -212,7 +212,7 @@ export const EditarManutencaoModal: React.FC<EditarManutencaoModalProps> = ({
                 onChange={setPartsCost}
                 disabled={isSubmitting}
                 placeholder="R$ 0,00"
-                className="w-full px-3 py-2 border border-neutral-300 rounded-xl text-xs font-bold text-neutral-900 bg-white outline-none focus:border-[#FF5100]"
+                className="w-full px-3 py-2 border border-neutral-300 rounded-xl text-xs font-bold text-neutral-900 bg-white outline-none focus:border-[#000819]"
               />
             </div>
 
@@ -223,7 +223,7 @@ export const EditarManutencaoModal: React.FC<EditarManutencaoModalProps> = ({
                 onChange={setLaborCost}
                 disabled={isSubmitting}
                 placeholder="R$ 0,00"
-                className="w-full px-3 py-2 border border-neutral-300 rounded-xl text-xs font-bold text-neutral-900 bg-white outline-none focus:border-[#FF5100]"
+                className="w-full px-3 py-2 border border-neutral-300 rounded-xl text-xs font-bold text-neutral-900 bg-white outline-none focus:border-[#000819]"
               />
             </div>
 
@@ -244,7 +244,7 @@ export const EditarManutencaoModal: React.FC<EditarManutencaoModalProps> = ({
             disabled={isSubmitting}
             value={notes}
             onChange={e => setNotes(e.target.value)}
-            className="w-full px-3 py-2 border border-neutral-300 rounded-xl text-xs font-medium outline-none focus:border-[#FF5100] resize-none"
+            className="w-full px-3 py-2 border border-neutral-300 rounded-xl text-xs font-medium outline-none focus:border-[#000819] resize-none"
           />
         </div>
       </div>
@@ -262,7 +262,7 @@ export const EditarManutencaoModal: React.FC<EditarManutencaoModalProps> = ({
         <button
           type="submit"
           disabled={isSubmitting}
-          className="px-5 py-2 text-xs font-bold text-white bg-[#FF5100] hover:bg-[#E84900] active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed rounded-xl transition-all shadow-xs cursor-pointer flex items-center gap-2"
+          className="px-5 py-2 text-xs font-bold text-white bg-[#000819] hover:bg-[#354b60] active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed rounded-xl transition-all shadow-xs cursor-pointer flex items-center gap-2"
         >
           {isSubmitting ? (
             <>
