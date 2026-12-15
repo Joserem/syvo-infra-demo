@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+:root {
+  --system-bg: #EFF1F4;
+  --page-bg: var(--system-bg);
+  --sidebar-bg: #111B22;
+  --sidebar-bg-alt: #15212A;
+  --brand-orange: #FF5100;
+  --brand-orange-hover: #E84900;
+  --card-bg: #FFFFFF;
+  --card-border: #E6EDF5;
+  --text-primary: #101828;
+  --text-secondary: #64748B;
+  --finance-green: #0CB889;
+  --finance-red: #F43F5E;
+  --op-blue: #3478F6;
+  --op-purple: #8B5CF6;
+}
+
+html, body, #root {
+  background-color: var(--system-bg) !important;
+  color: #101828;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+/* Sidebar flutuante com elevação sem vazamento de sombra para o lado direito */
+.sidebar-floating {
+  background-color: var(--sidebar-bg);
+  box-shadow: -10px 0 16px -6px rgba(0, 0, 0, 0.35), 0 16px 20px -6px rgba(0, 0, 0, 0.3);
+}
+
+/* Recorte curvo da aba ativa da sidebar - 100% integrado à cor do sistema */
+.sidebar-active-cutout {
+  background-color: var(--system-bg) !important;
+  will-change: transform;
+}
+
+.sidebar-active-cutout::before,
+.sidebar-active-cutout::after {
+  background-color: var(--system-bg) !important;
+}
+
+.sidebar-active-cutout svg,
+.sidebar-active-cutout svg path {
+  color: var(--system-bg) !important;
+  fill: var(--system-bg) !important;
+}
+
+/* ============================================================
+   Micro-interações e Animações Fluidas GB Locações
+   ============================================================ */
+
+/* 1. Cards clicáveis com elevação suave */
+.card-hover {
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), 
+              box-shadow 220ms cubic-bezier(0.22, 1, 0.36, 1), 
+              border-color 200ms ease;
+}
+.card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px -4px rgba(16, 24, 40, 0.08), 0 4px 6px -2px rgba(16, 24, 40, 0.03);
+}
+.card-hover:active {
+  transform: translateY(0) scale(0.995);
+}
+
+/* 2. Feedback discreto de clique em botões */
+button:active:not(:disabled) {
+  transform: scale(0.978);
+  transition: transform 80ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* 3. Tooltips com fade curto */
+[role="tooltip"] {
+  transition: opacity 140ms cubic-bezier(0.22, 1, 0.36, 1), 
+              transform 140ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* 4. Dropdowns e seletores fluidos */
+select {
+  transition: border-color 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+}
+
+/* 5. Acessibilidade: Respeito a prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
