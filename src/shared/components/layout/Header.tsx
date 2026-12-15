@@ -4,7 +4,8 @@ import {
   LogOut,
   ArrowLeft,
   UserCog,
-  ChevronDown
+  ChevronDown,
+  RotateCcw
 } from 'lucide-react';
 import { motion, useReducedMotion } from 'motion/react';
 import { useApp } from '@/context/AppContext';
@@ -12,6 +13,7 @@ import { canManageUsers } from '@/shared/security/permissions';
 import { PREMIUM_EASING } from '@/shared/animations/motionVariants';
 import logoInfra from '@/assets/logoinfra.png';
 import { BRAND } from '@/brand';
+import { resetDemoDb } from '@/mocks/db';
 
 export const Header: React.FC = () => {
   const { 
@@ -211,6 +213,23 @@ export const Header: React.FC = () => {
                   </button>
                 </div>
               )}
+
+              <div className="py-1 border-t border-neutral-100">
+                <button
+                  id="user-menu-reset-demo-btn"
+                  onClick={() => {
+                    setIsUserMenuOpen(false);
+                    if (window.confirm('Deseja restaurar todos os dados de exemplo? As alterações feitas nesta sessão serão perdidas.')) {
+                      resetDemoDb();
+                      window.location.reload();
+                    }
+                  }}
+                  className="w-full flex items-center gap-2.5 px-4 py-2 text-xs font-medium text-neutral-700 hover:bg-neutral-50 hover:text-neutral-900 transition-colors text-left cursor-pointer"
+                >
+                  <RotateCcw className="w-4 h-4 text-neutral-500" />
+                  <span>Restaurar dados de exemplo</span>
+                </button>
+              </div>
 
               <div className="pt-1 border-t border-neutral-100">
                 <button
