@@ -4,10 +4,17 @@ import { handlers } from './handlers';
 export const worker = setupWorker(...handlers);
 
 export async function startMockWorker() {
-  return worker.start({
-    onUnhandledRequest: 'warn',
-    serviceWorker: {
-      url: '/mockServiceWorker.js',
-    },
-  });
+  if (typeof window === 'undefined' || !('serviceWorker' in navigator)) {
+    return;
+  }
+  try {
+    return await worker.start({
+      onUnhandledRequest: 'warn',
+      serviceWorker: {
+        url: '/mockServiceWorker.js',
+      },
+    });
+  } catch (err) {
+    console.warn('[MSW] Failed to start service worker:', err);
+  }
 }
